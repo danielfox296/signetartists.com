@@ -605,17 +605,19 @@ const VendorList = {
                 <div className="card-grid card-grid--3 vendor-grid">
                   {rows.map((v, i) => (
                     <article className="card vendor-card" key={i}>
-                      {v.image ? (
-                        <a className="vendor-card-photo" {...(v.page ? { href: href(v.page) } : { href: v.url, target: "_blank", rel: "noopener" })}>
-                          <Pic src={href(v.image)} alt={v.imageAlt || ""} loading="lazy" decoding="async" sizes={SIZES.roster} />
-                        </a>
-                      ) : null}
-                      <div className="vendor-card-body">
-                        <h3><a href={v.url} target="_blank" rel="noopener">{v.name}</a></h3>
-                        <p className="vendor-where">{v.location}</p>
-                        <p>{v.note}</p>
-                        {v.page ? <p><a href={href(v.page)}>Read more about {v.name}</a></p> : null}
-                      </div>
+                      {/* One link per card: the vendor's page here when it has one, else their own site. */}
+                      <a className="vendor-card-link" {...(v.page ? { href: href(v.page) } : { href: v.url, target: "_blank", rel: "noopener" })}>
+                        {v.image ? (
+                          <div className="vendor-card-photo">
+                            <Pic src={href(v.image)} alt={v.imageAlt || ""} loading="lazy" decoding="async" sizes={SIZES.roster} />
+                          </div>
+                        ) : null}
+                        <div className="vendor-card-body">
+                          <h3>{v.name}</h3>
+                          <p className="vendor-where">{v.location}</p>
+                          <p>{v.note}</p>
+                        </div>
+                      </a>
                     </article>
                   ))}
                 </div>
@@ -674,7 +676,6 @@ function VenueCards({ s, venues }) {
               <h3 className="venue-card__name">{v.name}</h3>
               {v.spaces ? <p className="venue-card__spaces">{v.spaces}</p> : null}
               <H as="p" className="venue-card__acts" html={acts(v) || null} />
-              <span className="venue-card__more">{`Live music at ${v.short}`}</span>
             </div>
           </a>
         </li>

@@ -172,19 +172,6 @@
               }
              ]
             }
-           },
-           {
-            "type": "ButtonRow",
-            "props": {
-             "id": "ButtonRow-PK1",
-             "buttons": [
-              {
-               "label": "Check a Date",
-               "href": "/contact/?photo-video=yes&package=event-photos",
-               "cls": "btn"
-              }
-             ]
-            }
            }
           ]
          }
@@ -222,19 +209,6 @@
               },
               {
                "html": "Three clips sized for social media"
-              }
-             ]
-            }
-           },
-           {
-            "type": "ButtonRow",
-            "props": {
-             "id": "ButtonRow-PK2",
-             "buttons": [
-              {
-               "label": "Check a Date",
-               "href": "/contact/?photo-video=yes&package=highlight-film",
-               "cls": "btn"
               }
              ]
             }
@@ -278,19 +252,6 @@
               }
              ]
             }
-           },
-           {
-            "type": "ButtonRow",
-            "props": {
-             "id": "ButtonRow-PK3",
-             "buttons": [
-              {
-               "label": "Check a Date",
-               "href": "/contact/?photo-video=yes&package=photos-and-film",
-               "cls": "btn"
-              }
-             ]
-            }
            }
           ]
          }
@@ -331,19 +292,6 @@
               }
              ]
             }
-           },
-           {
-            "type": "ButtonRow",
-            "props": {
-             "id": "ButtonRow-PK4",
-             "buttons": [
-              {
-               "label": "Check a Date",
-               "href": "/contact/?photo-video=yes&package=culture-film",
-               "cls": "btn"
-              }
-             ]
-            }
            }
           ]
          }
@@ -357,6 +305,19 @@
        "id": "Paragraph-PK5",
        "cls": "note",
        "html": "Need more than three hours? We can add hours for a longer event."
+      }
+     },
+     {
+      "type": "ButtonRow",
+      "props": {
+       "id": "ButtonRow-PK6",
+       "buttons": [
+        {
+         "label": "Check a Date",
+         "href": "/contact/?photo-video=yes",
+         "cls": "btn"
+        }
+       ]
       }
      }
     ]
