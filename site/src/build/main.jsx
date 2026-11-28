@@ -144,6 +144,34 @@ function chatButtons(html) {
   return html.replace(CHECK_DATE, (a, href) => `${a}<button type="button" class="chat-link" data-chat="${href}">Or chat with us</button>`);
 }
 
+// A hub's page index lists each page and post once on the page: a link the
+// page already makes above or below it (in its copy, cards or idea lists)
+// comes off the index, a group left empty goes, and so does an empty article
+// row, or the whole index if nothing is left. The breadcrumb doesn't count.
+const HUB_NAV = /<nav class="hub-cards"[\s\S]*?<\/nav>/;
+const pathOf = (h) => h.split("#")[0];
+export function hubOnce(html) {
+  const nav = HUB_NAV.exec(html);
+  if (!nav) return html;
+  const navEnd = nav.index + nav[0].length;
+  const mainAt = html.indexOf("<main");
+  const mainEnd = html.indexOf("</main>");
+  if (mainAt < 0 || mainEnd < navEnd) return html;
+  const rest = (html.slice(mainAt, nav.index) + html.slice(navEnd, mainEnd)).replace(/<nav class="breadcrumb"[\s\S]*?<\/nav>/, "");
+  const linked = new Set([...rest.matchAll(/<a\b[^>]*\shref="([^"]*)"/g)].map((x) => pathOf(x[1])));
+  const out = nav[0]
+    .replace(/<li><a class="hub-chip" href="([^"]*)">[\s\S]*?<\/a><\/li>/g, (li, h) => (linked.has(pathOf(h)) ? "" : li))
+    .replace(/<li><a class="post-card" href="([^"]*)">[\s\S]*?<\/a><\/li>/g, (li, h) => (linked.has(pathOf(h)) ? "" : li))
+    .replace(/<div class="def-row hub-group"[^>]*><h3 class="hub-group__label">[^<]*<\/h3><ul class="hub-chips"><\/ul><\/div>/g, "")
+    .replace(/<div class="hub-articles">(?:(?!<div class="hub-articles">)[\s\S])*?<ul class="post-rail"><\/ul>(?:<script>[\s\S]*?<\/script>)?<\/div>/g, "");
+  if (!/<a\b/.test(out)) {
+    const from = html.lastIndexOf("<section", nav.index);
+    const to = html.indexOf("</section>", navEnd);
+    if (from > mainAt && to > 0) return html.slice(0, from) + html.slice(to + "</section>".length);
+  }
+  return html.slice(0, nav.index) + out + html.slice(navEnd);
+}
+
 const minifyCss = (css) => transformSync(css, { loader: "css", minify: true }).code;
 
 export { plan };
@@ -292,6 +320,7 @@ export function buildSite(c, out) {
       ctx
     );
     if (first) body = hero(body);
+    body = hubOnce(body);
     if (m.site.crispId) body = chatButtons(body);
     const canonical = m.canonicalFor(output);
     const ogMeta = shareImageMeta(ogImage, body, ogAlt);

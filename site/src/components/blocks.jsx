@@ -1058,7 +1058,9 @@ export const Cards = {
                 <dt>Configuration</dt>
                 <dd>{`${r.label}, ${r.pieces} ${r.pieces === 1 ? "musician" : "musicians"}`}</dd>
               </dl>
-              <a className="act-card-link" href={href(`/contact/?act=${a.id}`)}>Check a Date</a>
+              {a.status === "flagship" || a.page ? (
+                <a className="act-card-link" href={m.actUrl(a, s.prefix)}>{String(m.L.card.link || "See {name}").replace(/\{name\}/g, a.name)}</a>
+              ) : null}
             </article>
           );
         })}

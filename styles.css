@@ -996,7 +996,19 @@ img {
   transition: transform 0.5s ease;
 }
 
-.vendor-card-photo:hover img {
+.vendor-card-link {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+
+.vendor-card-link:hover h3,
+.vendor-card-link:focus-visible h3 {
+  text-decoration: underline;
+}
+
+.vendor-card-link:hover .vendor-card-photo img,
+.vendor-card-link:focus-visible .vendor-card-photo img {
   transform: scale(1.03);
 }
 
@@ -7322,27 +7334,10 @@ body {
   letter-spacing: 0.14em;
   color: var(--ink-faint);
 }
-.venue-card__more {
-  margin-top: auto;
-  padding-top: 1.1rem;
-  font-size: 0.9rem;
-  font-weight: 600;
-  color: var(--ink);
-}
-.venue-card__more::after {
-  content: " →";
-  color: var(--red);
-  display: inline-block;
-  transition: transform 0.35s ease;
-}
 .venue-card__link:hover,
 .venue-card__link:focus-visible {
   border-color: rgba(255, 255, 255, 0.14);
   box-shadow: 0 1px 0 rgba(255, 255, 255, 0.07) inset, 0 28px 60px -22px rgba(0, 0, 0, 0.85);
-}
-.venue-card__link:hover .venue-card__more::after,
-.venue-card__link:focus-visible .venue-card__more::after {
-  transform: translateX(4px);
 }
 @media (prefers-reduced-motion: no-preference) {
   .venue-card__link:hover,
