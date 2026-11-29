@@ -1,19 +1,19 @@
 {
  "root": {
   "props": {
-   "path": "/ensembles/musician-dj/",
-   "title": "Musician DJ in Denver, a DJ who plays a live instrument | Signet Artists",
-   "description": "One performer DJs your Denver wedding or party and plays a live instrument over the mix, with one booking from the ceremony to the last dance.",
+   "path": "/ensembles/dj-soloist/",
+   "title": "DJ Soloist, a Denver DJ with live guitar | Signet Artists",
+   "description": "One performer DJs your Denver wedding or party and plays live guitar over the mix, with one booking from the ceremony to the last dance.",
    "titleExact": true,
    "ogImage": "img/unsplash/photo-1660211934853-e33d8a02201d.jpg",
    "ogImageAlt": "A DJ’s hands on the mixer and decks, lit by warm stage lights.",
    "nav": "music",
-   "breadcrumb": "Musician DJ",
+   "breadcrumb": "DJ Soloist",
    "schema": {
     "service": {
-     "name": "Musician DJ for weddings and parties",
-     "serviceType": "One performer who DJs and plays a live instrument, for weddings, corporate events and private parties",
-     "description": "A DJ who also plays a live instrument over the mix, for wedding ceremonies and receptions, corporate parties and private parties across Denver and the Colorado mountain corridor.",
+     "name": "DJ Soloist for weddings and parties",
+     "serviceType": "One performer who DJs and plays live guitar, for weddings, corporate events and private parties",
+     "description": "A DJ who also plays live guitar over the mix, for wedding ceremonies and receptions, corporate parties and private parties across Denver and the Colorado mountain corridor.",
      "areaServed": [
       "Denver",
       "Boulder",
@@ -27,8 +27,9 @@
       "dj"
      ]
     },
-    "act": "musician-dj"
-   }
+    "act": "dj-soloist"
+   },
+   "heroImage": "/img/unsplash/photo-1600102975337-e66752d32557.jpg"
   }
  },
  "content": [
@@ -42,25 +43,25 @@
       "type": "Heading",
       "props": {
        "id": "Heading-1",
-       "eyebrow": "DJ and live instrument",
+       "eyebrow": "DJ and live guitar",
        "slab": true,
-       "title": "A musician DJ in Denver, for weddings and parties.",
+       "title": "DJ Soloist: a Denver DJ who plays live guitar over the mix.",
        "titleTag": "h1",
        "titleClass": "h2 display",
-       "lede": "It’s late, the floor is full, and the DJ steps out from behind the decks with a saxophone to play over the chorus everyone knows. A musician DJ plays your whole event as a DJ and picks up a live instrument over the mix a few times through the evening.",
+       "lede": "Most couples book a ceremony musician, a cocktail-hour act and a DJ, and the dance floor still sounds like every other wedding. A DJ Soloist is one performer who DJs your whole event and steps out from the decks to play live guitar over the songs your guests came to dance to.",
        "headingText": [
         {
-         "html": "It’s one performer, one booking and one setup for a wedding, a company party or a milestone birthday."
+         "html": "It’s one booking, one contact and one setup, from the ceremony to the last dance."
         }
        ],
        "buttons": [
         {
          "label": "Check a Date",
-         "href": "/contact/?act=musician-dj",
+         "href": "/contact/?act=dj-soloist",
          "cls": "btn"
         }
        ],
-       "headingNote": "Tell us which instrument you’d like to hear and the songs you can’t do without, and we’ll plan it with you. <a href=\"/planners/booking/\">Here’s how booking through Signet works</a>."
+       "headingNote": "Tell us the songs you can’t do without, and we’ll plan the live moments with you. <a href=\"/planners/booking/\">Here’s how booking through Signet works</a>."
       }
      },
      {
@@ -110,17 +111,17 @@
       "props": {
        "id": "Heading-6",
        "eyebrow": "How it works",
-       "title": "What does a musician DJ do?",
+       "title": "What does a DJ Soloist do?",
        "titleTag": "h2",
        "titleClass": "h2",
-       "lede": "The performer plays a full DJ set on their own decks, mixer and sound system. A few times through the evening, they pick up their instrument and play live over the mix for fifteen to thirty minutes, then go back to the decks."
+       "lede": "The performer plays a full open-format DJ set on their own decks. A few times through the night, they pick up a guitar and play live over the mix for fifteen to thirty minutes, then go back to the decks."
       }
      },
      {
       "type": "Paragraph",
       "props": {
        "id": "Paragraph-7",
-       "html": "Each performer plays one instrument, such as saxophone, violin, guitar, keys or hand drums, and we match you with the one you’d like to hear. The performer plays live for about a third of your event. The rest of the time, you have a DJ set with your requests and your do-not-play list.",
+       "html": "Every DJ Soloist is a working guitarist who also DJs. If you’d like a second player, a DJ Soloist can also come as a duo, depending on the instrument and who’s available. On the dance floor, you keep a DJ’s full request list and your do-not-play list.",
        "cls": "prose"
       }
      },
@@ -128,7 +129,7 @@
       "type": "Paragraph",
       "props": {
        "id": "Paragraph-8",
-       "html": "Want a second musician or a full band, too? Take a look at the <a href=\"/ensembles/dj/\">DJ</a> page or the <a href=\"/music/\">roster</a>.",
+       "html": "Want a full band, or a DJ without a live player? Take a look at the <a href=\"/music/\">roster</a> or the <a href=\"/ensembles/dj/\">DJ</a> page.",
        "cls": "note"
       }
      }
@@ -145,7 +146,7 @@
       "type": "Title",
       "props": {
        "id": "Title-10",
-       "html": "When you’ll hear the live instrument",
+       "html": "How the night runs",
        "tag": "h2",
        "cls": "h3 h3--lead"
       }
@@ -154,7 +155,7 @@
       "type": "Paragraph",
       "props": {
        "id": "Paragraph-11",
-       "html": "Pick the length that fits your event. The performer sets up before your start time and takes everything down after, outside the hours you book.",
+       "html": "Pick the length that fits your event.",
        "cls": "note"
       }
      },
@@ -207,7 +208,7 @@
            "html": "Not included"
           },
           {
-           "html": "Live instrument, solo"
+           "html": "Solo guitar"
           }
          ]
         },
@@ -218,13 +219,13 @@
            "cls": "rate-size"
           },
           {
-           "html": "Live instrument over a light DJ mix"
+           "html": "Live guitar over a light DJ mix"
           },
           {
-           "html": "Live instrument over a light DJ mix"
+           "html": "Live guitar over a light DJ mix"
           },
           {
-           "html": "Live instrument over a light DJ mix"
+           "html": "Live guitar over a light DJ mix"
           }
          ]
         },
@@ -248,7 +249,7 @@
         {
          "cells": [
           {
-           "html": "Dancing",
+           "html": "Dance floor",
            "cls": "rate-size"
           },
           {
@@ -292,11 +293,11 @@
        "rows": [
         {
          "term": "A full DJ set",
-         "text": "The performer brings their own decks, mixer and sound system."
+         "text": "The performer brings their own decks, mixer and sound."
         },
         {
-         "term": "Live playing",
-         "text": "Live passages on one instrument, fifteen to thirty minutes at a time."
+         "term": "Live guitar",
+         "text": "Live passages over the DJ set, fifteen to thirty minutes at a time."
         },
         {
          "term": "A wireless mic",
@@ -321,7 +322,7 @@
       "type": "Paragraph",
       "props": {
        "id": "Paragraph-16",
-       "html": "You can add a ceremony set, an extra hour, lighting, or a song the performer learns to play live for you. For a large venue, the performer can play through the venue’s sound system, or we can bring more sound.",
+       "html": "You can add a ceremony set, an extra hour, lighting, or a song the performer learns to play live for you.",
        "cls": "note"
       }
      }
@@ -352,19 +353,19 @@
        "rows": [
         {
          "term": "<a href=\"/weddings/\">Weddings, from the ceremony to the last dance</a>",
-         "text": "With one booking, you have music for the ceremony, the cocktail hour, dinner and the dancing. You keep a DJ’s full request list for the reception and still have a live musician for the moments you care about."
+         "text": "One booking covers the ceremony, the cocktail hour, dinner and the dancing. You keep a DJ’s full request list for the reception and still have a live guitarist for the moments you care about."
         },
         {
          "term": "<a href=\"/corporate/after-party/\">Company parties and after-parties</a>",
-         "text": "Your team dances to the songs they know, and the performer plays live over the ones they cheer loudest for."
+         "text": "Your team dances to the songs they know, and the performer plays live guitar over the ones they cheer loudest for."
         },
         {
          "term": "<a href=\"/private-parties/birthday-party/\">Milestone birthdays</a>",
-         "text": "A musician DJ is a great pick for a party at home or a restaurant buyout, where there’s no space for a band."
+         "text": "A DJ Soloist is a great pick for a party at home or a restaurant buyout, where there’s no space for a band."
         },
         {
          "term": "Smaller venues",
-         "text": "The performer needs the same floor space and power as a DJ, so you can have live music at a venue where a band won’t fit."
+         "text": "A DJ Soloist sets up like a DJ, so you can have live music at a venue where a band won’t fit."
         }
        ]
       }
@@ -394,7 +395,7 @@
        "title": "Can I choose what’s played live?",
        "titleTag": "h2",
        "titleClass": "h2",
-       "lede": "Yes. Give us a few songs you’d love to hear on the instrument, and the performer will plan the live passages around them. If there’s a song they don’t play yet, they can learn it for you."
+       "lede": "Yes. Give us a few songs you’d love to hear on guitar, and the performer will plan the live passages around them. If there’s a song they don’t play yet, they can learn it for you."
       }
      },
      {
@@ -403,6 +404,55 @@
        "id": "Paragraph-23",
        "html": "The DJ set is open format, so the performer plays all kinds of music, and you can mix as many styles as you’d like.",
        "cls": "prose"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Videos",
+   "props": {
+    "id": "Videos-tabla",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-tabla",
+       "eyebrow": "Live drums",
+       "title": "Prefer live drums to guitar?",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "lede": "Our Afro house DJ trained in Indian classical music on the tabla, a pair of hand drums, and plays them live over Afro house, deep house and amapiano (a style of house music built around piano)."
+      }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-tabla",
+       "html": "Book the same way, with the same planning call. See the set and the music on the <a href=\"/ensembles/afro-house-dj/\">Afro house DJ</a> page.",
+       "cls": "prose"
+      }
+     },
+     {
+      "type": "MediaGrid",
+      "props": {
+       "id": "MediaGrid-tabla",
+       "single": false,
+       "images": [
+        {
+         "src": "/img/acts/afro-house-dj-decks.jpg",
+         "alt": "A DJ at a pair of Pioneer decks on a club stage, a big monstera plant in the foreground, in black and white.",
+         "loading": "lazy",
+         "decoding": "async"
+        },
+        {
+         "src": "/img/acts/afro-house-dj-portrait.jpg",
+         "alt": "The DJ in sunglasses, a backwards cap and a white T-shirt under a steel canopy.",
+         "loading": "lazy",
+         "decoding": "async"
+        }
+       ]
       }
      }
     ]
@@ -436,7 +486,7 @@
       "type": "Title",
       "props": {
        "id": "Title-25",
-       "html": "Musician DJ questions",
+       "html": "DJ Soloist questions",
        "tag": "h2",
        "cls": "h3"
       }
@@ -445,7 +495,7 @@
       "type": "Paragraph",
       "props": {
        "id": "Paragraph-26",
-       "html": "Have a question about curfews or volume limits? You can find more answers on our <a href=\"/planners/faq/\">full question list</a>.",
+       "html": "Have another question? You can find more answers on our <a href=\"/planners/faq/\">full question list</a>.",
        "cls": "note"
       }
      },
@@ -456,20 +506,20 @@
        "schema": true,
        "items": [
         {
-         "q": "What instrument does the performer play?",
-         "a": "Each performer plays one instrument, such as saxophone, violin, guitar, keys or hand drums. Tell us what you’d like to hear, and we’ll match you with the right performer."
+         "q": "What instrument does a DJ Soloist play?",
+         "a": "Guitar. A DJ Soloist can also come as a duo with a second player, depending on the instrument and who’s available. If you’d like live drums instead, our <a href=\"/ensembles/afro-house-dj/\">Afro house DJ</a> plays tabla over the set."
         },
         {
-         "q": "How loud is it?",
-         "a": "As loud as your venue allows. The performer keeps the music low during dinner so your guests can talk, then turns it up for dancing. If your venue has a sound limit, let us know and the performer will work within it."
+         "q": "Can the DJ Soloist play our ceremony?",
+         "a": "Yes. On a full wedding day, the performer plays solo guitar for the ceremony, then plays live over a light DJ mix through cocktail hour."
         },
         {
-         "q": "Does the musician DJ take requests?",
+         "q": "Does a DJ Soloist take requests?",
          "a": "Yes. The performer plays your requests, and guests’ requests when they fit, and works from your do-not-play list."
         },
         {
-         "q": "How much space does the performer need?",
-         "a": "About the same as a DJ: a table, power nearby and a little space to stand and play. So a musician DJ is a good choice for a venue where a band won’t fit."
+         "q": "How is a DJ Soloist different from booking a DJ and a guitarist?",
+         "a": "You book one performer, who plans the whole night with you and moves between the decks and the guitar. You have one contact and one setup for the entire event."
         }
        ]
       }
@@ -490,15 +540,18 @@
        "buttons": [
         {
          "label": "Check a Date",
-         "href": "/contact/?act=musician-dj",
+         "href": "/contact/?act=dj-soloist",
          "cls": "btn"
         }
        ],
        "boxed": true,
        "boxStyle": "max-width: 32rem;",
-       "title": "Want a DJ who plays live, too? Send us the date and the venue, and tell us which instrument you’d like to hear.",
+       "title": "Want a DJ who plays live guitar, too? Send us the date and the venue.",
        "lede": "We’ll match you with a performer and reply with availability and costs.",
-       "note": "Want photos or video of your event? <a href=\"/event-photo-video/\">Add them to your booking</a>."
+       "note": "Want photos or video of your event? <a href=\"/event-photo-video/\">Add them to your booking</a>.",
+       "image": {
+        "src": "/img/unsplash/photo-1714972383570-44ddc9738355.jpg"
+       }
       }
      }
     ]

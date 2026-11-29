@@ -15,7 +15,7 @@ Photos added to pages through CopyDesk, copied from Unsplash at 1600px wide. One
 - Added: 2026-10-08 with CopyDesk
 
 ## photo-1714972383570-44ddc9738355.jpg
-- Used on: the blog › how to get people to dance at a wedding page; the weddings page
+- Used on: the blog › how to get people to dance at a wedding page; the weddings page; the ensembles › dj soloist page (closing photo)
 - Source: https://images.unsplash.com/photo-1714972383570-44ddc9738355
 - Licence: Unsplash License (https://unsplash.com/license)
 - Added: 2026-10-08 with CopyDesk
@@ -27,13 +27,13 @@ Photos added to pages through CopyDesk, copied from Unsplash at 1600px wide. One
 - Added: 2026-10-08 with CopyDesk
 
 ## photo-1660211934853-e33d8a02201d.jpg
-- Used on: the blog › band or dj denver page; the ensembles › musician dj page
+- Used on: the blog › band or dj denver page; the ensembles › dj soloist page (intro photo)
 - Source: https://images.unsplash.com/photo-1660211934853-e33d8a02201d
 - Licence: Unsplash License (https://unsplash.com/license)
 - Added: 2026-10-08 with CopyDesk
 
 ## photo-1600102975337-e66752d32557.jpg
-- Used on: the blog › what a dj costs denver page
+- Used on: the blog › what a dj costs denver page; the ensembles › dj soloist page (hero)
 - Source: https://images.unsplash.com/photo-1600102975337-e66752d32557
 - Licence: Unsplash License (https://unsplash.com/license)
 - Added: 2026-10-08 with CopyDesk
