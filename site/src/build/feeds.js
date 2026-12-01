@@ -146,6 +146,14 @@ export function llmsIndex(m, built) {
     const b = byUrl.get(m.SITE_URL + path);
     if (b) lines.push(`- [${b.title}](${m.SITE_URL + path}): ${b.description || ""}`);
   }
+  const mountain = [...byUrl.keys()].filter((u) => u.startsWith(m.SITE_URL + "/corporate/retreats/") || u === m.SITE_URL + "/planners/mountain/").sort();
+  if (mountain.length) {
+    lines.push("", "## Mountain retreats", "");
+    for (const url of mountain) {
+      const b = byUrl.get(url);
+      lines.push(`- [${b.title}](${url}): ${b.description || ""}`);
+    }
+  }
   lines.push("", "## Acts", "");
   for (const a of m.ACTS) {
     const url = `${m.SITE_URL}/${m.actUrl(a)}`;

@@ -2,8 +2,8 @@
  "root": {
   "props": {
    "path": "/planners/mountain/",
-   "title": "Live music logistics in Vail, Aspen, Breckenridge and Telluride",
-   "description": "Planning live music at a Colorado mountain venue in Vail, Beaver Creek, Aspen or Breckenridge? Here's what to know about noise caps, curfews and altitude.",
+   "title": "Live music logistics at Colorado mountain venues",
+   "description": "Planning live music at a mountain venue in Vail, Beaver Creek, Aspen or Breckenridge? Here's what to know about setup, noise caps, curfews and altitude.",
    "titleExact": true,
    "nav": "planners",
    "breadcrumb": "The mountain corridor",
@@ -27,7 +27,7 @@
        "title": "Live music at Colorado's mountain venues.",
        "titleTag": "h1",
        "titleClass": "h2 display",
-       "lede": "You've found a beautiful venue in the mountains, and then someone mentions the noise cap. Here's what to know about noise caps, curfews, altitude and travel for a band playing Vail, Beaver Creek, Breckenridge, Aspen, Telluride or Steamboat. We've listed our sources for every number below, and we'll tell you where we couldn't confirm a town's rules."
+       "lede": "You've found a beautiful venue in the mountains, and then someone mentions the noise cap. Here's what to know about setup, noise caps, curfews, altitude and travel for a band playing Vail, Beaver Creek, Breckenridge, Aspen, Telluride or Steamboat. We've listed our sources for every number below, and we'll tell you where we couldn't confirm a town's rules."
       }
      }
     ],
@@ -319,6 +319,66 @@
      }
     ],
     "_file": "02-towns.html"
+   }
+  },
+  {
+   "type": "Rows",
+   "props": {
+    "id": "Rows-SU1",
+    "band": "sunk",
+    "blocks": [
+     {
+      "type": "Title",
+      "props": {
+       "id": "Title-SU2",
+       "html": "Setup at mountain venues, town by town",
+       "tag": "h2",
+       "cls": "h3"
+      }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-SU3",
+       "html": "Anywhere in the mountains, setup usually takes 45 to 90 minutes and packing up 30 to 60, depending on the size of the band. The band will usually need one or two dedicated 20-amp outlets near the performance area, and the most common setup problem we plan around is a band sharing power with catering warmers or lighting.",
+       "cls": "prose"
+      }
+     },
+     {
+      "type": "DefRows",
+      "props": {
+       "id": "DefRows-SU4",
+       "rows": [
+        {
+         "term": "Vail",
+         "text": "The town keeps cars out of Vail Village and Lionshead, so hotels receive vendors at loading docks and move gear by freight elevator. We work out the dock time, the freight elevator, the route to the stage and where the cases go during the event with the venue ahead of time."
+        },
+        {
+         "term": "Beaver Creek",
+         "text": "The village is pedestrian and its escalators are for guests, so the band comes in through the dock and service routes at a time the hotel schedules. In winter, we take the band’s gear up to on-mountain venues like Beano’s Cabin by sleigh, snowcat or gondola, and in summer usually by vehicle, on the venue’s schedule. We couldn’t confirm a published noise cap for Beaver Creek, so we confirm the number with each venue."
+        },
+        {
+         "term": "Breckenridge",
+         "text": "Ten Mile Station sits mid-mountain, and in winter we take the band’s gear up over snow on the venue’s schedule. At 9,600 feet, we plan on the longer end of setup and set the dock or door time with the venue in advance."
+        },
+        {
+         "term": "Aspen",
+         "text": "Most Aspen venues ask for a certificate of insurance and expect the band to set up on the venue’s schedule. Many dining spaces are small. A duo can usually fit in a corner of about 8 by 6 feet, and a quartet might need about 14 by 10 feet."
+        }
+       ],
+       "cls": "def-list def-list--stack"
+      }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-SU5",
+       "html": "Planning a company retreat? Take a look at our pages for <a href=\"/corporate/retreats/vail/\">Vail</a>, <a href=\"/corporate/retreats/beaver-creek/\">Beaver Creek</a>, <a href=\"/corporate/retreats/breckenridge/\">Breckenridge</a> and <a href=\"/corporate/retreats/aspen/\">Aspen</a>.",
+       "cls": "prose"
+      }
+     }
+    ],
+    "_file": "05b-setup.html"
    }
   },
   {

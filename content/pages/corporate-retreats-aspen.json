@@ -2,15 +2,15 @@
  "root": {
   "props": {
    "path": "/corporate/retreats/aspen/",
-   "title": "Live music for Aspen corporate retreat evenings",
-   "description": "Looking for evening activities for an Aspen corporate retreat? We can plan the travel and lodging for a solo musician, a quartet or anything in between.",
+   "title": "Aspen corporate retreat entertainment: jazz and dance bands",
+   "description": "Signet Artists books live music for corporate retreats in Aspen, from a jazz duo at a hotel dinner to a soul band for the night everyone dances.",
    "titleExact": true,
    "nav": "corporate",
    "schema": {
     "service": {
      "name": "Corporate retreat entertainment in Aspen",
      "serviceType": "Live music for corporate retreats and incentive events",
-     "description": "We book solo musicians, duos, trios and quartets for corporate retreats and private celebrations at Aspen venues, with travel and lodging.",
+     "description": "We book solo musicians, duos, trios and quartets for corporate retreats and private celebrations at Aspen venues.",
      "areaServed": [
       "Aspen"
      ],
@@ -35,15 +35,15 @@
       "type": "Heading",
       "props": {
        "id": "Heading-1",
-       "eyebrow": "In the Colorado mountains",
+       "eyebrow": "Corporate retreats in Aspen",
        "slab": true,
-       "title": "Live music for your Aspen corporate retreat",
+       "title": "Corporate retreat entertainment in Aspen",
        "titleTag": "h1",
        "titleClass": "h2 display",
-       "lede": "The meetings are on the calendar and the hotel is booked, and now someone has to figure out what everyone’s doing in the evenings. In Aspen, that can mean a welcome night, a dinner where everyone can talk, and one evening with dancing, and we’d love to help you find the right live entertainment for each of them.",
+       "lede": "Signet Artists books live music for corporate retreats in Aspen, from a jazz duo at a hotel dinner to a soul band for the night everyone dances. We’re a Denver live music company, and we bring anything from one musician to a quartet to Aspen retreats.",
        "headingText": [
         {
-         "html": "Aspen is about four hours from Denver when the roads cooperate. It can take longer in winter, when Independence Pass closes and the drive goes the long way through Glenwood Springs, so an Aspen event is usually a two-day trip for a band. Still deciding what to plan? Take a look at these eight <a href=\"/blog/corporate-retreat-evening-ideas-vail/\">corporate retreat evening ideas</a>, or learn more about how we work on our <a href=\"/corporate/retreats/\">corporate retreats page</a>."
+         "html": "The meetings are on the calendar and the hotel is booked, and now someone has to figure out what everyone’s doing in the evenings. We’d love to help with each one. Still deciding what to plan? Take a look at these eight <a href=\"/blog/corporate-retreat-evening-ideas-vail/\">corporate retreat evening ideas</a>, or learn more about how we work on our <a href=\"/corporate/retreats/\">corporate retreats page</a>."
         }
        ],
        "buttons": [
@@ -73,7 +73,7 @@
        "title": "Live music outdoors in Aspen",
        "titleTag": "h2",
        "titleClass": "h2",
-       "lede": "Here’s an acoustic act playing outdoors, and a look at the gear that comes along for the drive."
+       "lede": "Here’s an acoustic act playing outdoors, and a look at the gear the band brings for the drive."
       }
      },
      {
@@ -106,60 +106,6 @@
    }
   },
   {
-   "type": "Rows",
-   "props": {
-    "id": "Rows-12",
-    "band": "sunk",
-    "blocks": [
-     {
-      "type": "Heading",
-      "props": {
-       "id": "Heading-8",
-       "eyebrow": "Budget",
-       "title": "What to budget for live music in Aspen",
-       "titleTag": "h2",
-       "titleClass": "h2",
-       "lede": "Compared with an event in Denver, an Aspen event adds travel and lodging for the band."
-      }
-     },
-     {
-      "type": "DefRows",
-      "props": {
-       "id": "DefRows-9",
-       "rows": [
-        {
-         "term": "The music",
-         "text": "We’ll usually recommend a duo for cocktails and dinner, or a quartet if you want people dancing."
-        },
-        {
-         "term": "Travel",
-         "text": "The drive can take up most of a working day for the band on each side of your event, so travel will be a bigger part of your budget than it would be in Denver."
-        },
-        {
-         "term": "Lodging",
-         "text": "After a late set, we can’t ask a band to drive four hours of mountain highway home, so they’ll need somewhere to stay that night."
-        },
-        {
-         "term": "For your finance team",
-         "text": "Retreat budgets often go through finance, so just let us know what they need from us."
-        }
-       ],
-       "cls": "def-list def-list--stack"
-      }
-     },
-     {
-      "type": "Paragraph",
-      "props": {
-       "id": "Paragraph-10",
-       "html": "Curious how the mountain towns compare with the rest of Colorado? Take a look at our <a href=\"/guides/live-music-cost-colorado/\">Colorado cost guide</a>.",
-       "cls": "note"
-      }
-     }
-    ],
-    "_file": "02-math.html"
-   }
-  },
-  {
    "type": "Text",
    "props": {
     "id": "Text-17",
@@ -182,60 +128,53 @@
        "html": "The Little Nell at the base of Aspen Mountain and the Hotel Jerome in the center of town are both lovely choices for a corporate dinner. The St. Regis Aspen is a great fit if you need a ballroom, and Aspen Meadows is a campus where you can hold sessions during the day and have dinner on the property at night. The Limelight is a more casual option for welcome nights and closing parties.",
        "cls": "prose"
       }
-     },
-     {
-      "type": "Paragraph",
-      "props": {
-       "id": "Paragraph-15",
-       "html": "If you’d like one act for the whole evening, <a href=\"/artists/tejas-singh/\">Tejas Singh</a> can start as a duo and finish as a quartet. If all you need is dinner music, a <a href=\"/ensembles/jazz-duo-trio/\">jazz duo</a> of upright bass and guitar is a lovely choice, and everyone at the table can still hear each other. On the evening with dancing, our <a href=\"/ensembles/soul-band/\">Soul and R&amp;B Band</a> can play Stevie Wonder, Aretha Franklin and the Motown songbook.",
-       "cls": "prose"
-      }
      }
     ],
     "_file": "03-venues.html"
    }
   },
   {
-   "type": "Text",
+   "type": "Rows",
    "props": {
-    "id": "Text-23",
-    "band": "sunk",
+    "id": "Rows-NA",
+    "band": "ruled",
     "blocks": [
      {
       "type": "Title",
       "props": {
-       "id": "Title-18",
-       "html": "Live music for an Aspen corporate dinner",
+       "id": "Title-NA1",
+       "html": "Live music for each night of an Aspen retreat",
        "tag": "h2",
-       "cls": "h3 h3--lead"
+       "cls": "h3"
       }
      },
      {
-      "type": "Paragraph",
+      "type": "DefRows",
       "props": {
-       "id": "Paragraph-19",
-       "html": "Many Aspen dining spaces are on the small side, so you may not need more than a trio.",
-       "cls": "prose"
-      }
-     },
-     {
-      "type": "Paragraph",
-      "props": {
-       "id": "Paragraph-20",
-       "html": "Learn more about <a href=\"/planners/mountain/\">planning live music in the Colorado mountains</a>.",
-       "cls": "prose"
-      }
-     },
-     {
-      "type": "Paragraph",
-      "props": {
-       "id": "Paragraph-21",
-       "html": "At 7,908 feet the altitude is gentler than Vail’s and well under Breckenridge’s, and we still plan a longer sound check for it.",
-       "cls": "prose"
+       "id": "DefRows-NA2",
+       "rows": [
+        {
+         "term": "The welcome reception",
+         "text": "People are arriving from the airport and the drive, and they want a drink and a conversation. A solo guitarist or an <a href=\"/ensembles/acoustic-duo/\">acoustic duo</a> can play while everyone talks."
+        },
+        {
+         "term": "The dinners",
+         "text": "Many Aspen dining spaces are on the small side, so you might not need more than a trio. A <a href=\"/ensembles/jazz-duo-trio/\">jazz duo</a> of upright bass and guitar is a good choice, and everyone at the table can still hear each other."
+        },
+        {
+         "term": "The program night",
+         "text": "This is the night for awards, remarks and maybe a look back at the year. We’ll plan the music around your program, so the band plays into and out of each part and nobody has to speak over it."
+        },
+        {
+         "term": "The night everyone dances",
+         "text": "Our <a href=\"/ensembles/soul-band/\">Soul and R&amp;B Band</a> can play Stevie Wonder, Aretha Franklin and the Motown songbook. If you’d like one act all evening, <a href=\"/artists/tejas-singh/\">Tejas Singh</a> can start as a duo and finish as a quartet."
+        }
+       ],
+       "cls": "def-list def-list--stack"
       }
      }
     ],
-    "_file": "04-format.html"
+    "_file": "02-nights.html"
    }
   },
   {
@@ -257,7 +196,7 @@
       "type": "Paragraph",
       "props": {
        "id": "Paragraph-25",
-       "html": "We also play milestone birthdays, anniversaries and family gatherings in Aspen, and the travel and lodging work the same way. Learn more about live music for <a href=\"/private-parties/\">private parties</a>.",
+       "html": "We also play milestone birthdays, anniversaries and family gatherings in Aspen. Learn more about live music for <a href=\"/private-parties/\">private parties</a>.",
        "cls": "prose"
       }
      },
@@ -265,7 +204,7 @@
       "type": "Paragraph",
       "props": {
        "id": "Paragraph-26",
-       "html": "If the drive is a concern, the towns along I-70 are a shorter trip and often don’t need lodging for the band, so take a look at <a href=\"/corporate/retreats/vail/\">Vail</a>.",
+       "html": "Planning more than one mountain stop? Take a look at <a href=\"/corporate/retreats/vail/\">Vail</a> and <a href=\"/corporate/retreats/beaver-creek/\">Beaver Creek</a>, too.",
        "cls": "prose"
       }
      }
@@ -296,7 +235,7 @@
       "props": {
        "id": "Heading-29",
        "eyebrow": "Questions",
-       "title": "Booking live music in Aspen",
+       "title": "Questions about live music for an Aspen retreat",
        "titleTag": "h2",
        "titleClass": "h2"
       }
@@ -305,7 +244,7 @@
       "type": "Paragraph",
       "props": {
        "id": "Paragraph-30",
-       "html": "Need stage sizes and power for your venue? Take a look at our <a href=\"/planners/technical/\">technical page</a>.",
+       "html": "Working out the venue details? You’ll find them in our <a href=\"/planners/mountain/\">mountain planning guide</a> and on our <a href=\"/planners/technical/\">technical page</a>.",
        "cls": "note"
       }
      },
@@ -315,16 +254,20 @@
        "id": "Faq-31",
        "items": [
         {
-         "q": "Can a band play outdoors in Aspen?",
-         "a": "Yes, though amplified music may need to stop by eight in the evening. When we last checked, the town allowed outdoor amplified sound at a private event between 9am and 8pm, at a limited volume. Neighbors within 250 feet also had to get seven days’ notice. After that, the music will need to move indoors, and we’ll check the current rules with your venue."
+         "q": "What live music works for each night of an Aspen retreat?",
+         "a": "Most groups like something easy to talk over for the welcome reception and the dinners, like a solo guitarist or a jazz duo, and a full band for the night everyone dances. We can book every evening on one contract, with one person to call."
         },
         {
-         "q": "What do Aspen venues need from the band?",
-         "a": "Most will ask for a certificate of insurance, and they’ll expect the band to set up on the venue’s schedule and stick to any sound limits and curfew. We’ll work all of that out with your venue."
+         "q": "Which band do you recommend for dancing in Aspen?",
+         "a": "Our Soul and R&B Band is a great fit for a dance floor, with Stevie Wonder, Aretha Franklin and the Motown songbook. Tejas Singh is a good choice if you’d like one act from dinner through the last song."
         },
         {
-         "q": "How much space and power does the band need?",
-         "a": "A duo can usually fit in a corner of about 8 by 6 feet, and a quartet may need about 14 by 10 feet. We’ll sort out the electrical concerns with your venue. Setup can take 45 to 90 minutes, with bigger bands taking longer, and we’ll plan the drive so there’s plenty of time for it."
+         "q": "How far ahead should we book?",
+         "a": "Whenever you’re ready. Send us the dates and we’ll check the booking calendar. If your retreat is coming up soon, send the dates anyway. We can often still make it work."
+        },
+        {
+         "q": "What do you need from us for a price?",
+         "a": "The dates, the venue and a rough plan for each evening. We reply within 24 hours, and we’ll put together a recommendation and a price from there."
         }
        ],
        "schema": true
@@ -354,7 +297,7 @@
        "boxed": true,
        "boxStyle": "max-width: 32rem;",
        "title": "Planning a retreat in Aspen? Send us your dates and we’ll come back with a recommendation and a price.",
-       "lede": "We’re based in Denver, and we can bring anything from a solo musician to a full band to your Aspen retreat, with a sound system sized to the venue and a single point of contact."
+       "lede": "We’re based in Denver, and we can bring anything from a solo musician to a full band to your Aspen retreat, with a single point of contact."
       }
      }
     ],
