@@ -243,6 +243,7 @@ export function makeSchema(m) {
       about: { "@id": `${SITE_URL}/#business` },
       primaryImageOfPage: { "@type": "ImageObject", url: ogFor(p) },
     };
+    if (dates.modified) webpage.dateModified = dates.modified;
     // A preferred vendor's page is about them, not us. Their node keeps the
     // @id their own site gives the business, so the two read as one entity.
     if (sc.vendor) pageEntity = { "@type": ["ProfessionalService", "Organization"], ...sc.vendor };

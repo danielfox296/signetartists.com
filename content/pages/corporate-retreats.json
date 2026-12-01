@@ -2,8 +2,8 @@
  "root": {
   "props": {
    "path": "/corporate/retreats/",
-   "title": "Corporate retreat evening activities in the Colorado mountains",
-   "description": "Evening activities and entertainment for corporate retreats and company offsites in Vail, Aspen, Beaver Creek and Breckenridge.",
+   "title": "Corporate retreat entertainment in the Colorado mountains",
+   "description": "Signet Artists books live music for corporate retreats and company offsites in Vail, Beaver Creek, Breckenridge and Aspen, from dinner music to a dance band.",
    "titleExact": true,
    "nav": "corporate",
    "breadcrumb": "Corporate retreats",
@@ -14,9 +14,10 @@
      "description": "Live music for corporate retreats and incentive events in the Colorado mountain corridor, with anything from one musician to a quartet.",
      "areaServed": [
       "Vail",
-      "Aspen",
       "Beaver Creek",
-      "Breckenridge"
+      "Avon",
+      "Breckenridge",
+      "Aspen"
      ],
      "configs": [
       "solo",
@@ -41,13 +42,13 @@
        "id": "Heading-1",
        "eyebrow": "Live music for company offsites",
        "slab": true,
-       "title": "Corporate retreat evenings in the Colorado mountains.",
+       "title": "Corporate retreat entertainment in the Colorado mountains",
        "titleTag": "h1",
        "titleClass": "h2 display",
-       "lede": "By the last night of a retreat, the meetings are over and everyone’s ready to let loose a little. We can bring the right band for that party, plus different music for the welcome dinner and the program night earlier in the stay, all on one contract.",
+       "lede": "Signet Artists books live music for corporate retreats and company offsites in Vail, Beaver Creek, Breckenridge and Aspen, from a duo at the welcome dinner to a dance band on the last night. We’re a Denver live music company, and we can book every evening of your stay on one contract.",
        "headingText": [
         {
-         "html": "Planning something closer to Denver? Learn more about <a href=\"/corporate/retreats/boulder/\">a corporate offsite in Boulder</a>, or take a look at our <a href=\"/corporate/\">corporate events</a>."
+         "html": "By the last night of a retreat, the meetings are over and everyone’s ready to let loose a little. Planning something closer to Denver? Learn more about <a href=\"/corporate/retreats/boulder/\">a corporate offsite in Boulder</a>, or take a look at our <a href=\"/corporate/\">corporate events</a>."
         }
        ],
        "buttons": [
@@ -149,7 +150,7 @@
         },
         {
          "term": "The last night",
-         "text": "This is the night to turn the music up. A quartet can get people dancing and still stay inside the resort’s sound limit and curfew. If you’d like a Featured Artist out front, consider <a href=\"/artists/tejas-singh/\">Tejas Singh</a>."
+         "text": "This is the night to turn the music up, and a quartet can get people dancing. If you’d like a Featured Artist out front, consider <a href=\"/artists/tejas-singh/\">Tejas Singh</a>."
         }
        ],
        "cls": "def-list def-list--stack"
@@ -214,43 +215,6 @@
    }
   },
   {
-   "type": "Text",
-   "props": {
-    "id": "Text-26",
-    "band": "sunk",
-    "blocks": [
-     {
-      "type": "Heading",
-      "props": {
-       "id": "Heading-21",
-       "eyebrow": "Resort dates",
-       "title": "Bringing live music to a mountain resort.",
-       "titleTag": "h2",
-       "titleClass": "h2",
-       "lede": "A date at a resort can take a little more planning than one in Denver, and it mostly comes down to travel."
-      }
-     },
-     {
-      "type": "Paragraph",
-      "props": {
-       "id": "Paragraph-22",
-       "html": "Vail and Beaver Creek are a straight drive up I-70 from Denver, while Aspen can take most of a working day each way. Just let us know where the retreat is and we’ll work out the travel with you.",
-       "cls": "prose"
-      }
-     },
-     {
-      "type": "Paragraph",
-      "props": {
-       "id": "Paragraph-23",
-       "html": "A band that finishes late in Aspen may need to stay the night, so we’ll plan for lodging there. The towns along I-70 are close enough that lodging usually isn’t needed.",
-       "cls": "prose"
-      }
-     }
-    ],
-    "_file": "03-rates.html"
-   }
-  },
-  {
    "type": "Rows",
    "props": {
     "id": "Rows-30",
@@ -261,7 +225,7 @@
       "props": {
        "id": "Heading-27",
        "eyebrow": "The resort towns",
-       "title": "Corporate retreats in Vail, Aspen, Beaver Creek and Breckenridge.",
+       "title": "Corporate retreats in Vail, Beaver Creek, Breckenridge and Aspen.",
        "titleTag": "h2",
        "titleClass": "h2",
        "lede": "Every mountain town works a little differently, so take a look at the one you’re considering."
@@ -274,19 +238,19 @@
        "rows": [
         {
          "term": "<a href=\"/corporate/retreats/vail/\">Vail</a>",
-         "text": "Vail is a popular place for incentive events, and venues there have their own way of handling setup."
+         "text": "A favorite for incentive trips, with ballroom hotels in Vail Village and Lionshead. One of our bands, Quadrasonic, is from the Vail Valley."
+        },
+        {
+         "term": "<a href=\"/corporate/retreats/beaver-creek/\">Beaver Creek and Avon</a>",
+         "text": "Village hotels, plus dinners up the mountain at Beano’s Cabin and Saddle Ridge, with the town of Avon at the base of the resort."
+        },
+        {
+         "term": "<a href=\"/corporate/retreats/breckenridge/\">Breckenridge</a>",
+         "text": "A historic town with distillery dinners and resort ballrooms, and many events here happen in the historic district rather than in hotels."
         },
         {
          "term": "<a href=\"/corporate/retreats/aspen/\">Aspen</a>",
          "text": "Many corporate dinners in Aspen happen in smaller, more intimate spaces, so a duo or a trio is often plenty."
-        },
-        {
-         "term": "<a href=\"/corporate/retreats/beaver-creek/\">Beaver Creek</a>",
-         "text": "Many of the venues here are up the mountain above the village hotels, and the village is gated, so we’ll plan load-in around its access times."
-        },
-        {
-         "term": "<a href=\"/corporate/retreats/breckenridge/\">Breckenridge</a>",
-         "text": "Breckenridge is the highest of the four towns, and many events here happen in the historic district rather than in hotels."
         }
        ],
        "cls": "def-list def-list--stack"
@@ -354,7 +318,7 @@
       "type": "Paragraph",
       "props": {
        "id": "Paragraph-32",
-       "html": "Want more detail? Check out our <a href=\"/planners/mountain/\">mountain page</a> for sound limits and curfews in each town, our <a href=\"/planners/technical/\">technical page</a> for stage sizes and power, and our <a href=\"/planners/faq/\">planners question list</a> for more booking questions.",
+       "html": "Working out the venue details? Our <a href=\"/planners/mountain/\">mountain planning guide</a> covers each town, and our <a href=\"/planners/faq/\">planners question list</a> has more booking answers.",
        "cls": "note"
       }
      },
@@ -364,20 +328,28 @@
        "id": "Faq-33",
        "items": [
         {
-         "q": "What does the resort need to provide?",
-         "a": "We’ll usually need one or two dedicated 20-amp outlets near the performance area, and they shouldn’t share power with catering warmers or lighting, since that’s the most common cause of a setup problem. Setup can take 45 to 90 minutes and packing up can take 30 to 60, depending on how big the band is, and we’ll time both around the venue’s dock and elevator schedule."
+         "q": "What live music works for each night of a retreat?",
+         "a": "Most groups like something easy to talk over for the welcome dinner, like a duo, music planned around the speeches on the program night, and a full band for the last night. We can book every evening on one contract, with one person to call."
         },
         {
-         "q": "How loud is it, and do you honor sound caps and curfews?",
-         "a": "We can adjust the volume to suit each night of your retreat. And yes, we’ll honor both. Each mountain venue has its own rules, so just let us know the sound limit and the curfew when you book, and we’ll plan the setlist around them."
+         "q": "Can one band play the dinner and the closing party?",
+         "a": "Yes. Tejas Singh can start as a duo during dinner and grow into a quartet when it’s time to dance, so your group hears one band all night."
         },
         {
-         "q": "Can the band play outdoors at altitude?",
-         "a": "Yes, as long as the band is on a covered, level and dry stage with power. Mountain temperatures can drop fast in the evening, so we’ll also decide with you ahead of time when to move indoors. These towns sit from about 7,900 feet in Aspen to roughly 9,600 in Breckenridge. At that altitude, singers and horn players may need to pace themselves, and the temperature swing means a bit more retuning."
+         "q": "Which mountain towns do you play?",
+         "a": "We book corporate retreats in Vail, Beaver Creek and Avon, Breckenridge and Aspen, and in Boulder closer to Denver. Planning somewhere else in Colorado? Send us the town and we’ll let you know."
         },
         {
          "q": "Do you play company offsites for remote and hybrid teams?",
          "a": "Yes, and in our experience, offsites are one of the most common reasons companies book live music in the mountains. Just tell us the dates, the venue and roughly how many people are flying in, and we’ll help you plan every evening of the stay."
+        },
+        {
+         "q": "How far ahead should we book?",
+         "a": "Whenever you’re ready. Send us the dates and we’ll check the booking calendar. If your retreat is coming up soon, no worries, we can often still make something great work."
+        },
+        {
+         "q": "What do you need from us for a price?",
+         "a": "The dates, the venue and a rough plan for each evening. We reply within 24 hours, and we’ll put together a recommendation and a price from there."
         }
        ],
        "schema": true
@@ -415,7 +387,7 @@
        "boxed": true,
        "boxStyle": "max-width: 32rem;",
        "title": "Send us the retreat dates and we'll plan the evenings with you.",
-       "lede": "Whether you want one musician or a full band, we’ll size the sound to your venue, and you’ll have a personal contact for the whole stay."
+       "lede": "Whether you want one musician or a full band, you’ll have a personal contact for the whole stay."
       }
      }
     ],

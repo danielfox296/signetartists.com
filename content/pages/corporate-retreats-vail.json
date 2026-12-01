@@ -2,15 +2,15 @@
  "root": {
   "props": {
    "path": "/corporate/retreats/vail/",
-   "title": "Live music for Vail corporate retreat evenings",
-   "description": "Planning evening activities for a Vail corporate retreat? We can bring a duo or a quartet, and we'll plan around the pedestrian village and the altitude.",
+   "title": "Corporate retreat entertainment in Vail: bands and musicians",
+   "description": "Signet Artists books live music for corporate retreats in Vail, from a guitarist at the welcome reception to a dance band on the closing night.",
    "titleExact": true,
    "nav": "corporate",
    "schema": {
     "service": {
      "name": "Corporate retreat entertainment in Vail",
      "serviceType": "Live music for corporate retreats and incentive events",
-     "description": "We bring live music to corporate retreats, incentive events and private celebrations at Vail venues, whether you need one musician or a quartet.",
+     "description": "We book live music for corporate retreats, incentive trips and private celebrations at Vail hotels and venues, from one musician to a quartet.",
      "areaServed": [
       "Vail"
      ],
@@ -35,15 +35,15 @@
       "type": "Heading",
       "props": {
        "id": "Heading-1",
-       "eyebrow": "In the Colorado mountains",
+       "eyebrow": "Corporate retreats in Vail",
        "slab": true,
-       "title": "Live music for corporate retreats in Vail",
+       "title": "Corporate retreat entertainment in Vail",
        "titleTag": "h1",
        "titleClass": "h2 display",
-       "lede": "The daytime sessions are easy enough to plan, but it’s the closing night in Vail that’s been on your mind. We’d love to help you get people dancing that night, and we can play your welcome reception and dinners, too, with as few as one musician or as many as four.",
+       "lede": "Signet Artists books live music for corporate retreats in Vail, from a guitarist at the welcome reception to a dance band on the closing night. We’re a Denver live music company working the I-70 mountain towns, and one of our bands, Quadrasonic, is from the Vail Valley.",
        "headingText": [
         {
-         "html": "Vail is a favorite for Colorado incentive trips and leadership offsites. With its pedestrian village centers and 8,150 feet of altitude, it takes some extra planning, and we’ll take care of that with you. You can learn more about how we work on our <a href=\"/corporate/retreats/\">corporate retreats page</a>, or browse eight <a href=\"/blog/corporate-retreat-evening-ideas-vail/\">corporate retreat evening ideas in Vail</a>, from the welcome reception to the closing night."
+         "html": "Vail is a favorite for Colorado incentive trips and leadership offsites. If your retreat has a few evenings to fill, we’d love to help with each one. Browse eight <a href=\"/blog/corporate-retreat-evening-ideas-vail/\">corporate retreat evening ideas in Vail</a>, or see how we work across the mountains on our <a href=\"/corporate/retreats/\">corporate retreats page</a>."
         }
        ],
        "buttons": [
@@ -106,6 +106,58 @@
    }
   },
   {
+   "type": "Rows",
+   "props": {
+    "id": "Rows-NV",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "Title",
+      "props": {
+       "id": "Title-NV1",
+       "html": "Live music for each night of a Vail retreat",
+       "tag": "h2",
+       "cls": "h3"
+      }
+     },
+     {
+      "type": "DefRows",
+      "props": {
+       "id": "DefRows-NV2",
+       "rows": [
+        {
+         "term": "The welcome reception",
+         "text": "People are arriving from the airport and the drive, and they want a drink and a conversation. A solo guitarist or an <a href=\"/ensembles/acoustic-duo/\">acoustic duo</a> keeps the music easy, and everyone can still talk."
+        },
+        {
+         "term": "The dinners",
+         "text": "A <a href=\"/ensembles/jazz-duo-trio/\">jazz duo</a> of upright bass and guitar can play the whole meal at a level that’s easy to talk over, and it’s a lovely fit for private dining at the village hotels."
+        },
+        {
+         "term": "The program night",
+         "text": "This is the night for awards, remarks and maybe a look back at the year. We’ll plan the music around your program, so the band plays into and out of each part and nobody has to speak over it."
+        },
+        {
+         "term": "The closing night",
+         "text": "This is the night to dance. <a href=\"/artists/quadrasonic/\">Quadrasonic</a> is a rock band from the Vail Valley, and <a href=\"/artists/tejas-singh/\">Tejas Singh</a> can start as a duo at dinner and finish as a quartet on the dance floor."
+        }
+       ],
+       "cls": "def-list def-list--stack"
+      }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-NV3",
+       "html": "Looking for something calmer between sessions? <a href=\"/artists/firstwater/\">Firstwater</a> leads a seventy-five-minute sound bath for your whole group, and it’s a lovely way to open a morning.",
+       "cls": "prose"
+      }
+     }
+    ],
+    "_file": "02-nights.html"
+   }
+  },
+  {
    "type": "Text",
    "props": {
     "id": "Text-13",
@@ -137,62 +189,9 @@
        "html": "Donovan Pavilion is the town's own event venue on Gore Creek, and it’s a great choice if you’d like one open space with your own vendors and your own flow of the evening, rather than a hotel package.",
        "cls": "prose"
       }
-     },
-     {
-      "type": "Paragraph",
-      "props": {
-       "id": "Paragraph-11",
-       "html": "<a href=\"/artists/tejas-singh/\">Tejas Singh</a> can start as a duo and finish as a quartet, so you’ll have one band that simply gets bigger as your event goes on. If you just want dinner music, a <a href=\"/ensembles/jazz-duo-trio/\">jazz duo</a> is a sophisticated choice that’s easy to talk over. For the closing night, <a href=\"/artists/quadrasonic/\">Quadrasonic</a> is a rock band based right there in the Vail Valley.",
-       "cls": "prose"
-      }
      }
     ],
     "_file": "02-venues.html"
-   }
-  },
-  {
-   "type": "Text",
-   "props": {
-    "id": "Text-19",
-    "band": "sunk",
-    "blocks": [
-     {
-      "type": "Heading",
-      "props": {
-       "id": "Heading-14",
-       "eyebrow": "Travel",
-       "title": "Getting a band to Vail",
-       "titleTag": "h2",
-       "titleClass": "h2",
-       "lede": "A few things make a Vail event different from one in Denver."
-      }
-     },
-     {
-      "type": "Paragraph",
-      "props": {
-       "id": "Paragraph-15",
-       "html": "Vail is up I-70, which is a mountain highway with its share of weather, so we’ll plan the drive around the time your hotel gives us at the loading dock. It’s a longer day for the band than a Denver event, so we’ll talk that through with you.",
-       "cls": "prose"
-      }
-     },
-     {
-      "type": "Paragraph",
-      "props": {
-       "id": "Paragraph-16",
-       "html": "A late curfew or a long closing night may mean a night of lodging for the band, and we’ll let you know up front.",
-       "cls": "prose"
-      }
-     },
-     {
-      "type": "Paragraph",
-      "props": {
-       "id": "Paragraph-17",
-       "html": "Curious about prices? Our <a href=\"/guides/live-music-cost-colorado/\">cost guide</a> covers the whole Colorado market.",
-       "cls": "prose"
-      }
-     }
-    ],
-    "_file": "04-rates.html"
    }
   },
   {
@@ -222,7 +221,7 @@
       "type": "Paragraph",
       "props": {
        "id": "Paragraph-22",
-       "html": "Staying down the valley? <a href=\"/corporate/retreats/beaver-creek/\">Beaver Creek</a> is just down the road, and we can play there, too, even at the venues where the gear has to travel over snow.",
+       "html": "Staying down the valley? <a href=\"/corporate/retreats/beaver-creek/\">Beaver Creek and Avon</a> are just down the road, and we play there, too. Planning a wedding in Vail instead? Take a look at <a href=\"/weddings/vail/\">live music for Vail weddings</a>.",
        "cls": "prose"
       }
      }
@@ -253,7 +252,7 @@
       "props": {
        "id": "Heading-25",
        "eyebrow": "Questions",
-       "title": "Booking a band in Vail",
+       "title": "Questions about live music for a Vail retreat",
        "titleTag": "h2",
        "titleClass": "h2"
       }
@@ -262,7 +261,7 @@
       "type": "Paragraph",
       "props": {
        "id": "Paragraph-26",
-       "html": "Need details for your venue? Check out our <a href=\"/planners/mountain/\">mountain corridor page</a> for sound limits and our <a href=\"/planners/technical/\">technical page</a> for stage sizes and power.",
+       "html": "Working out the venue details? Our <a href=\"/planners/mountain/\">mountain planning guide</a> and <a href=\"/planners/technical/\">technical page</a> have them.",
        "cls": "note"
       }
      },
@@ -272,20 +271,24 @@
        "id": "Faq-27",
        "items": [
         {
-         "q": "How does setup work at a Vail hotel?",
-         "a": "The band comes in through the dock at a scheduled time. Vail Village and Lionshead keep cars out of their cores, so hotels receive vendors at loading docks and move gear by freight elevator. We’ll work out the dock time, the freight elevator, the route to the stage and where the cases go during your event with the venue ahead of time."
+         "q": "What live music works for each night of a Vail retreat?",
+         "a": "Most groups like something easy to talk over for the welcome reception and the dinners, like a solo guitarist or a jazz duo, and a full band for the closing night. We can book every evening on one contract, with one person to call."
         },
         {
-         "q": "What power does the band need?",
-         "a": "Depending on its size, the band will usually need one or two power sources that aren’t shared with anything else, and we’ll sort that out with your venue."
+         "q": "Can one band play the dinner and the closing party?",
+         "a": "Yes. Tejas Singh can start as a duo during dinner and grow into a quartet when it’s time to dance, so your group hears one band all night."
         },
         {
-         "q": "Does the altitude change the performance?",
-         "a": "It can, a little, and it mostly changes how we plan. At 8,150 feet, singers and horn players have to pace themselves in the thin, dry air, and instruments can go out of tune as the temperature changes. That’s why we plan a longer sound check."
+         "q": "Do you have musicians based near Vail?",
+         "a": "Yes. Quadrasonic, one of our rock bands, is from the Vail Valley. Most of our other artists come up from Denver."
         },
         {
-         "q": "How loud can the band be, indoors and out?",
-         "a": "At dinner, the band can stay quiet enough for easy conversation, and on your closing night they can turn it up and get people dancing, up to what the venue allows. You can also have part of your event outdoors, as long as we have a covered, level and dry performance area with power. The town has a reported limit on outdoor sound in the resort villages, and it was reviewing its rules when we checked, so we’ll confirm the current number with your venue. That limit matters more for a late set than it does for dinner."
+         "q": "How far ahead should we book?",
+         "a": "Whenever you’re ready. Send us the dates and we’ll check the booking calendar. If your retreat is coming up soon, no worries, we can often still make something great work."
+        },
+        {
+         "q": "What do you need from us for a price?",
+         "a": "The dates, the venue and a rough plan for each evening. We reply within 24 hours, and we’ll put together a recommendation and a price from there."
         }
        ],
        "schema": true
@@ -314,8 +317,8 @@
        ],
        "boxed": true,
        "boxStyle": "max-width: 32rem;",
-       "title": "Tell us the Vail dates and we'll plan the closing night with you.",
-       "lede": "Our artists come up from Denver, whether you book one musician or a full band, and you’ll have a sound system sized to your venue and a single point of contact."
+       "title": "Tell us the Vail dates and we'll plan the evenings with you.",
+       "lede": "Whether you book one musician or a full band, you’ll have a single point of contact for the whole retreat."
       }
      }
     ],
