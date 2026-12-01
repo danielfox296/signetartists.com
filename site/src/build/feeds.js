@@ -11,14 +11,14 @@ export { isoSeconds };
 
 const noindex = (r) => (r || "").startsWith("noindex");
 
-// The watch pages are listed in video-sitemap.xml, with their videos and
-// their lastmod, and nowhere else: no URL is in two sitemaps. Both sitemaps
-// carry lastmod because scripts/indexnow.py reads both after a deploy and
-// pings only the URLs whose date moved.
+// sitemap.xml lists every indexed page, the watch pages included;
+// video-sitemap.xml lists the watch pages again with their videos. Both
+// sitemaps carry the same lastmod because scripts/indexnow.py reads both
+// after a deploy and pings only the URLs whose date moved.
 export function sitemap(m, built, lastmod, postModified) {
   const urls = [];
   for (const b of built) {
-    if (noindex(b.robots) || b.watch) continue;
+    if (noindex(b.robots)) continue;
     const loc = esc(m.canonicalFor(b.output));
     const d = lastmod(b);
     urls.push(d ? `  <url><loc>${loc}</loc><lastmod>${d}</lastmod></url>` : `  <url><loc>${loc}</loc></url>`);
@@ -113,7 +113,7 @@ export function llmsFull(m, built) {
     "",
   ];
   for (const b of built) {
-    if (noindex(b.robots) || b.watch) continue;
+    if (noindex(b.robots)) continue;
     lines.push(`- [${b.title}](${m.canonicalFor(b.output)}): ${b.description || ""}`);
   }
   lines.push("", "## Video clips", "", fill(t.videos), "");
