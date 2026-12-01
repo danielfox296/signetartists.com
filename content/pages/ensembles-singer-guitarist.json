@@ -30,6 +30,13 @@
     "act": "singer-guitarist",
     "videos": [
      {
+      "id": "RWHPoeQfutU",
+      "name": "Singer and guitarist playing Better Together",
+      "description": "One singer and an acoustic guitar on Better Together, the Jack Johnson song.",
+      "uploadDate": "2026-12-01",
+      "duration": "PT1M22S"
+     },
+     {
       "id": "nzVtbiEF5ak",
       "name": "Acoustic singer and guitarist for a private party: Last Dance With Mary Jane",
       "description": "An acoustic singer and guitarist playing a Tom Petty song live.",
@@ -43,7 +50,13 @@
       "uploadDate": "2026-09-06",
       "duration": "PT5M20S"
      }
-    ]
+    ],
+    "video": {
+     "name": "Singer and guitarist playing (Sittin' On) The Dock of the Bay",
+     "description": "One singer and an acoustic guitar on (Sittin' On) The Dock of the Bay, the Otis Redding song.",
+     "uploadDate": "2026-12-01",
+     "duration": "PT1M37S"
+    }
    }
   }
  },
@@ -84,8 +97,8 @@
       "props": {
        "id": "ActVideo-2",
        "kind": "iframe",
-       "src": "https://www.youtube-nocookie.com/embed/nzVtbiEF5ak?rel=0",
-       "title": "An acoustic singer and guitarist playing Last Dance With Mary Jane at a private party",
+       "src": "https://www.youtube-nocookie.com/embed/z0rPD5NOBds?rel=0",
+       "title": "A singer and guitarist playing (Sittin' On) The Dock of the Bay",
        "loading": "lazy"
       }
      }
@@ -260,12 +273,24 @@
        "videos": [
         {
          "kind": "iframe",
+         "src": "https://www.youtube-nocookie.com/embed/RWHPoeQfutU?rel=0",
+         "title": "A singer and guitarist playing Better Together, the Jack Johnson song",
+         "loading": "lazy"
+        },
+        {
+         "kind": "iframe",
+         "src": "https://www.youtube-nocookie.com/embed/nzVtbiEF5ak?rel=0",
+         "title": "An acoustic singer and guitarist playing Last Dance With Mary Jane at a private party",
+         "loading": "lazy"
+        },
+        {
+         "kind": "iframe",
          "src": "https://www.youtube-nocookie.com/embed/wt2SnYjWxKs?rel=0",
          "title": "Tony Medina singing his own song Headline with an acoustic guitar",
          "loading": "lazy"
         }
        ],
-       "single": true
+       "single": false
       }
      },
      {

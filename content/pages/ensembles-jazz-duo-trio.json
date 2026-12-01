@@ -32,10 +32,17 @@
     "video": {
      "name": "Jazz duo playing There Will Never Be Another You on guitar and upright bass",
      "description": "Our jazz duo plays There Will Never Be Another You on guitar and upright bass.",
-     "uploadDate": "2026-11-20",
-     "duration": "PT1M3S"
+     "uploadDate": "2026-12-01",
+     "duration": "PT1M45S"
     },
     "videos": [
+     {
+      "id": "9OQuzySLntw",
+      "name": "Jazz duo playing Blue Bossa on guitar and upright bass",
+      "description": "Our jazz duo plays Blue Bossa, a bossa nova jazz standard, on guitar and upright bass.",
+      "uploadDate": "2026-12-01",
+      "duration": "PT1M"
+     },
      {
       "id": "O2A0PKE7CXE",
       "name": "Jazz duo for a cocktail hour: Autumn Leaves on guitar and upright bass",
@@ -83,10 +90,10 @@
       "type": "ActVideo",
       "props": {
        "id": "ActVideo-2",
-       "kind": "video",
-       "src": "/media/jazz-duo-there-will-never-be-another-you.mp4",
+       "kind": "iframe",
+       "src": "https://www.youtube-nocookie.com/embed/zw6UykewGx0?rel=0",
        "title": "Jazz duo playing There Will Never Be Another You on guitar and upright bass",
-       "poster": "/media/jazz-duo-there-will-never-be-another-you-poster.jpg"
+       "loading": "lazy"
       }
      }
     ],
@@ -136,10 +143,10 @@
        "id": "VideoGrid-29",
        "videos": [
         {
-         "kind": "video",
-         "src": "/media/jazz-duo-blue-bossa.mp4",
+         "kind": "iframe",
+         "src": "https://www.youtube-nocookie.com/embed/9OQuzySLntw?rel=0",
          "title": "Jazz duo playing Blue Bossa on guitar and upright bass",
-         "poster": "/media/jazz-duo-blue-bossa-poster.jpg"
+         "loading": "lazy"
         },
         {
          "kind": "iframe",
