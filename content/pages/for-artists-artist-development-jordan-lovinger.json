@@ -65,7 +65,7 @@
        "id": "Heading-302",
        "eyebrow": "Artist development case study",
        "slab": true,
-       "title": "Jordan Lovinger: photos and video for the events he wants to play.",
+       "title": "Jordan Lovinger: seen where he wants to play.",
        "titleTag": "h1",
        "titleClass": "h2 display",
        "lede": "We start by getting specific about where an artist wants to go, and when. Jordan Lovinger, a guitarist and singer in Denver, wanted private events and weddings around Denver, solo and as a jazz duo. So we made photos and video that let a planner hiring for an upscale event picture Jordan there.",
@@ -381,7 +381,7 @@
         {
          "term": "One studio session",
          "text": "We shot both acts in two hours at Void Studios and coached Jordan's performance between takes.",
-         "art": "spotlight"
+         "art": "microphone"
         },
         {
          "term": "Finished in three weeks",
@@ -408,8 +408,36 @@
        "eyebrow": "The result",
        "title": "Jordan raised his rate, and more people ask to hire him.",
        "titleTag": "h2",
-       "titleClass": "h2",
-       "lede": "Planners now see Jordan in the setting they picture for their event, and he books them at the higher rate."
+       "titleClass": "h2"
+      }
+     },
+     {
+      "type": "DefRows",
+      "props": {
+       "id": "DefRows-325",
+       "rows": [
+        {
+         "term": "The right picture",
+         "text": "Planners now see Jordan in the setting they picture for their event.",
+         "art": "glass"
+        },
+        {
+         "term": "A higher rate",
+         "text": "Jordan raised what he charges.",
+         "art": "tag"
+        },
+        {
+         "term": "More inquiries",
+         "text": "More people reach out to hire him than before.",
+         "art": "phone"
+        },
+        {
+         "term": "Booked at the new rate",
+         "text": "He books those inquiries at the higher rate.",
+         "art": "calendar"
+        }
+       ],
+       "cls": "def-list def-list--cards"
       }
      }
     ]
