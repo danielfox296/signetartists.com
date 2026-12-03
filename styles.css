@@ -4110,6 +4110,21 @@ main:focus {
   aspect-ratio: auto;
 }
 
+/* A captioned photo keeps its caption inside its own frame, under the
+   picture, so a stacked grid on a phone shows every caption. */
+.media-grid figure:has(> figcaption) {
+  display: flex;
+  flex-direction: column;
+}
+.media-grid figure:has(> figcaption) img {
+  height: auto;
+}
+.media-grid figcaption {
+  padding: 0.65rem 0.85rem 0.8rem;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
 /* The "where it lands" column is prose inside a numeric table, so it is the
    one cell allowed to wrap. Without this the ladder forces a horizontal
    scroll on every phone. */
@@ -4690,6 +4705,13 @@ main:focus {
 .def-list--cards dt {
   text-transform: uppercase;
   letter-spacing: var(--track-caps);
+}
+/* A stacked or carded row's text reads left on a phone, like its headline. */
+@media (max-width: 640px) {
+  .def-list--stack dd,
+  .def-list--cards dd {
+    text-align: left;
+  }
 }
 @media (min-width: 768px) {
   .def-list--stack .def-row {
