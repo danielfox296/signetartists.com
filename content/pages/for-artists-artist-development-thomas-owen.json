@@ -1,0 +1,442 @@
+{
+ "root": {
+  "props": {
+   "path": "/for-artists/artist-development/thomas-owen/",
+   "title": "Artist Development Case Study: Thomas Owen",
+   "titleExact": true,
+   "description": "How outlaw Americana songwriter Thomas Owen got photos for his album After the Dark, with hard desert light, cowboy hats and a tintype finish.",
+   "breadcrumb": "Thomas Owen",
+   "heroImage": "img/for-artists/studio-alti-115.jpg",
+   "ogImage": "img/for-artists/thomas-owen-hard-light.jpg",
+   "ogImageAlt": "Thomas Owen in a tan cowboy hat and an embroidered western shirt, with a band of hard sunlight across his face.",
+   "schemaArticle": "on",
+   "published": "2026-12-03"
+  }
+ },
+ "content": [
+  {
+   "type": "Intro",
+   "props": {
+    "id": "Intro-501",
+    "band": "top",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-502",
+       "titleTag": "h1",
+       "titleClass": "h2 display",
+       "eyebrow": "Artist development case study",
+       "slab": true,
+       "title": "Thomas Owen: dressed for the album.",
+       "lede": "We start by getting specific about where an artist wants to go. Thomas Owen, an outlaw Americana singer-songwriter in Colorado, was getting ready to release his album After the Dark, inspired by Johnny Cash, Marty Robbins and the outlaw Americana greats. So we made photos of him in that world.",
+       "buttons": [
+        {
+         "label": "Talk to us about your act",
+         "href": "/for-artists/artist-development/#form",
+         "cls": "btn"
+        }
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Rows",
+   "props": {
+    "id": "Rows-504",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-505",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "eyebrow": "At a glance",
+       "title": "The project at a glance"
+      }
+     },
+     {
+      "type": "DefRows",
+      "props": {
+       "id": "DefRows-506",
+       "rows": [
+        {
+         "term": "The artist",
+         "text": "Thomas Owen, an outlaw Americana singer-songwriter in Colorado.",
+         "art": "guitar"
+        },
+        {
+         "term": "The goal",
+         "text": "Photos for his album After the Dark and his single Station.",
+         "art": "notes"
+        },
+        {
+         "term": "The influences",
+         "text": "Johnny Cash, Marty Robbins and the outlaw Americana greats.",
+         "art": "microphone"
+        },
+        {
+         "term": "One shoot",
+         "text": "Hard light like the high desert sun, cowboy hats, part of it on white and a tintype finish.",
+         "art": "camera"
+        },
+        {
+         "term": "The result",
+         "text": "Fans see the same artist on his album cover, online and at his shows.",
+         "art": "phone"
+        }
+       ],
+       "cls": "def-list def-list--cards"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Images",
+   "props": {
+    "id": "Images-507",
+    "band": "sunk",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-508",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "eyebrow": "Before and after",
+       "title": "Where Thomas started",
+       "lede": "On his 2023 album, Different Ways of Leaving, Thomas stands small in a wide, dry landscape.",
+       "headingText": [
+        {
+         "html": "After the Dark is darker. The music is mysterious and emotional, so we came in close, in black and white, with deep shadow under a hat brim.",
+         "cls": "prose"
+        }
+       ]
+      }
+     },
+     {
+      "type": "MediaGrid",
+      "props": {
+       "id": "MediaGrid-509",
+       "tall": false,
+       "single": false,
+       "images": [
+        {
+         "src": "/img/for-artists/thomas-owen-2023-album-cover.jpg",
+         "alt": "Thomas Owen's 2023 album cover, Different Ways of Leaving: Thomas standing small in a wide field below a rocky ridge",
+         "width": "813",
+         "height": "813",
+         "loading": "lazy",
+         "caption": "<strong>Before:</strong> Different Ways of Leaving, 2023."
+        },
+        {
+         "src": "/img/for-artists/thomas-owen-after-the-dark-cover.jpg",
+         "alt": "Thomas Owen's album cover for After the Dark: a black and white portrait from our shoot in an ornate oval frame",
+         "width": "813",
+         "height": "813",
+         "loading": "lazy",
+         "caption": "<strong>After:</strong> After the Dark, Jan 2025, with a portrait from our shoot."
+        }
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Rows",
+   "props": {
+    "id": "Rows-510",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-511",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "eyebrow": "The photos",
+       "title": "Four looks from one shoot",
+       "lede": "Thomas brought great wardrobe of his own. We built the light, the settings and the finish around it."
+      }
+     },
+     {
+      "type": "Stories",
+      "props": {
+       "id": "Stories-512",
+       "small": false,
+       "stories": [
+        {
+         "type": "Story",
+         "props": {
+          "id": "Story-513",
+          "name": "Harsh high desert sun",
+          "text": "We lit Thomas with hard light, like midday sun in the high desert, and left the rest of the frame dark. He wore his cowboy hats.",
+          "images": [
+           {
+            "src": "/img/for-artists/thomas-owen-hard-light.jpg",
+            "alt": "Thomas Owen in a tan cowboy hat and an embroidered western shirt, a band of hard light across his face",
+            "width": "1335",
+            "height": "2000",
+            "row": 1
+           },
+           {
+            "src": "/img/for-artists/thomas-owen-hard-light-close.jpg",
+            "alt": "Close-up of Thomas Owen under a black cowboy hat, hard light across one eye",
+            "width": "1335",
+            "height": "2000",
+            "row": 1
+           },
+           {
+            "src": "/img/for-artists/studio-alti-1-2.jpg",
+            "alt": "Thomas Owen in a cowboy hat and shearling coat, black and white",
+            "width": "1429",
+            "height": "2000",
+            "row": 1
+           }
+          ],
+          "small": false
+         }
+        },
+        {
+         "type": "Story",
+         "props": {
+          "id": "Story-514",
+          "name": "The traveler, for Station",
+          "text": "For his single Station, we styled Thomas as a traveler: a shearling coat, gloves, a guitar case and a leather bag.",
+          "images": [
+           {
+            "src": "/img/for-artists/thomas-owen-traveler-coat.jpg",
+            "alt": "Thomas Owen in a cowboy hat and shearling coat, holding a guitar case and a leather bag",
+            "width": "1428",
+            "height": "2000",
+            "row": 1
+           },
+           {
+            "src": "/img/for-artists/thomas-owen-traveler-bw.jpg",
+            "alt": "Thomas Owen carrying a guitar case and a duffel bag, black and white",
+            "width": "1429",
+            "height": "2000",
+            "row": 1
+           },
+           {
+            "src": "/img/for-artists/thomas-owen-traveler-guitar-case.jpg",
+            "alt": "Thomas Owen sitting on a guitar case beside a leather duffel, on a white background",
+            "width": "2000",
+            "height": "1428",
+            "row": 2
+           }
+          ],
+          "small": false
+         }
+        },
+        {
+         "type": "Story",
+         "props": {
+          "id": "Story-515",
+          "name": "On white, for the album",
+          "text": "Thomas had album ideas that needed a plain white background, so we shot part of the day on white.",
+          "images": [
+           {
+            "src": "/img/for-artists/thomas-owen-white-guitar-bw.jpg",
+            "alt": "Thomas Owen in a cowboy hat and vest with an acoustic guitar on his knee, black and white",
+            "width": "2000",
+            "height": "1602",
+            "row": 1
+           },
+           {
+            "src": "/img/for-artists/thomas-owen-dance-step.jpg",
+            "alt": "Thomas Owen in a cowboy hat and suede vest, mid dance step on a white background",
+            "width": "1521",
+            "height": "2000",
+            "row": 2
+           },
+           {
+            "src": "/img/for-artists/studio-alti-86.jpg",
+            "alt": "Thomas Owen crouched mid-step in a flat-brim hat, black and white",
+            "width": "1429",
+            "height": "2000",
+            "row": 2
+           },
+           {
+            "src": "/img/for-artists/thomas-owen-sofa-bw.jpg",
+            "alt": "Thomas Owen sitting on a white sofa with his hands behind his head, black and white",
+            "width": "2000",
+            "height": "1553",
+            "row": 3
+           }
+          ],
+          "small": false
+         }
+        },
+        {
+         "type": "Story",
+         "props": {
+          "id": "Story-516",
+          "name": "A tintype finish",
+          "text": "We finished some frames to look like old tintype plates.",
+          "images": [
+           {
+            "src": "/img/for-artists/studio-alti-2-2.jpg",
+            "alt": "Thomas Owen in a cowboy hat and vest with a guitar, finished like an old tintype plate",
+            "width": "2000",
+            "height": "1535",
+            "row": 1
+           },
+           {
+            "src": "/img/for-artists/studio-alti-7.jpg",
+            "alt": "Thomas Owen in a hat and blanket coat holding a small guitar, finished like an old plate photo",
+            "width": "1577",
+            "height": "2000",
+            "row": 2
+           },
+           {
+            "src": "/img/for-artists/thomas-owen-plate-guitar.jpg",
+            "alt": "Thomas Owen playing guitar in a flat-brim hat, finished like a scratched old plate photo",
+            "width": "2000",
+            "height": "1575",
+            "row": 2
+           }
+          ],
+          "small": false
+         }
+        }
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Rows",
+   "props": {
+    "id": "Rows-517",
+    "band": "sunk",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-518",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "eyebrow": "The process",
+       "title": "How we got there",
+       "lede": "Every choice came back to one question: would a fan of Johnny Cash and Marty Robbins see Thomas and know where he belongs?"
+      }
+     },
+     {
+      "type": "DefRows",
+      "props": {
+       "id": "DefRows-519",
+       "rows": [
+        {
+         "term": "Start with the album",
+         "text": "We planned the shoot around After the Dark and the songs on it.",
+         "art": "notes"
+        },
+        {
+         "term": "His own wardrobe",
+         "text": "Thomas styled himself well: cowboy hats, a shearling coat, western shirts and a bolo tie.",
+         "art": "bowtie"
+        },
+        {
+         "term": "Hard light",
+         "text": "We lit him like harsh high desert sun and kept the shadows dark.",
+         "art": "sun"
+        },
+        {
+         "term": "A character for Station",
+         "text": "For the single, Thomas became a traveler with a guitar case and a bag.",
+         "art": "car"
+        },
+        {
+         "term": "An old finish",
+         "text": "We gave some frames a tintype finish in post-processing.",
+         "art": "camera"
+        }
+       ],
+       "cls": "def-list def-list--stack"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Rows",
+   "props": {
+    "id": "Rows-520",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-521",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "eyebrow": "The result",
+       "title": "What changed for Thomas"
+      }
+     },
+     {
+      "type": "DefRows",
+      "props": {
+       "id": "DefRows-522",
+       "rows": [
+        {
+         "term": "The album cover",
+         "text": "After the Dark came out Jan 24, 2025, with a portrait from the shoot on the cover.",
+         "art": "notes"
+        },
+        {
+         "term": "Show promotion",
+         "text": "A venue promoted his June 2025 show with a photo from the shoot.",
+         "art": "calendar"
+        },
+        {
+         "term": "One clear brand",
+         "text": "Fans see the same artist online and at his shows.",
+         "art": "phone"
+        }
+       ],
+       "cls": "def-list def-list--cards"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "CallToAction",
+   "props": {
+    "id": "CallToAction-523",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "CloseRow",
+      "props": {
+       "id": "CloseRow-524",
+       "boxed": true,
+       "image": {
+        "src": "/img/for-artists/studio-alti-115.jpg",
+        "alt": "Close black and white portrait of Thomas Owen with a handlebar mustache and a bolo tie"
+       },
+       "boxStyle": "max-width: 32rem;",
+       "title": "Where do you want your act to go?",
+       "lede": "Tell us the gigs you want and by when, and we'll talk through how to get you there.",
+       "buttons": [
+        {
+         "label": "Talk to us about artist development",
+         "href": "/for-artists/artist-development/#form",
+         "cls": "btn"
+        }
+       ]
+      }
+     }
+    ]
+   }
+  }
+ ]
+}
