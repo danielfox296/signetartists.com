@@ -6,7 +6,7 @@
    "titleExact": true,
    "description": "How Denver guitarist Jordan Lovinger got one clear look for two acts, the Grand Guitarist and the Dapper Duo, from a single two-hour studio shoot.",
    "breadcrumb": "Jordan Lovinger",
-   "heroImage": "none",
+   "heroImage": "img/acts/singer-guitarist-portrait.jpg",
    "ogImage": "img/for-artists/jordan-lovinger-grand-guitarist.jpg",
    "ogImageAlt": "Jordan Lovinger smiling in a tan suit, playing an acoustic guitar.",
    "schemaArticle": "on",
@@ -64,27 +64,19 @@
       "props": {
        "id": "Heading-302",
        "eyebrow": "Artist development case study",
-       "title": "Jordan Lovinger: the Grand Guitarist and the Dapper Duo.",
+       "slab": true,
+       "title": "Jordan Lovinger: two acts, one clear look each.",
        "titleTag": "h1",
        "titleClass": "h2 display",
-       "lede": "Jordan Lovinger is a guitarist and singer in Denver with two acts. We gave each act one clear look, shot both in a single two-hour studio session and delivered the photos and video three weeks later.",
-       "headingText": [
-        {
-         "html": "The Grand Guitarist is Jordan solo, on guitar and vocals. The Dapper Duo is Jordan with an upright bass player, playing jazz standards. Jordan owns every file we made, including for paid ads.",
-         "cls": "prose"
-        },
-        {
-         "html": "Here's where Jordan started, what we planned together and what came out of the shoot.",
-         "cls": "prose"
-        }
-       ],
+       "lede": "Jordan Lovinger is a guitarist and singer in Denver with a solo act, the Grand Guitarist, and a jazz act, the Dapper Duo. We set a look for each act, shot both in one two-hour studio session and delivered the photos and video three weeks later.",
        "buttons": [
         {
          "label": "Talk to us about your act",
          "href": "/for-artists/artist-development/#form",
          "cls": "btn"
         }
-       ]
+       ],
+       "headingNote": "Jordan owns every file we made, including for paid ads."
       }
      },
      {
@@ -122,31 +114,31 @@
        "id": "DefRows-306",
        "rows": [
         {
-         "term": "Artist",
-         "text": "Jordan Lovinger, a guitarist and singer in Denver"
+         "term": "The artist",
+         "text": "Jordan Lovinger, a guitarist and singer in Denver."
         },
         {
-         "term": "Acts",
-         "text": "The Grand Guitarist (solo guitar and vocals) and the Dapper Duo (jazz on guitar and upright bass)"
+         "term": "Two acts",
+         "text": "The Grand Guitarist, solo guitar and vocals, and the Dapper Duo, jazz standards on guitar and upright bass."
         },
         {
-         "term": "Shoot",
-         "text": "Two hours at Void Studios in Denver on Nov 12, 2026, on a white backdrop"
+         "term": "One shoot",
+         "text": "Two hours at Void Studios in Denver on Nov 12, 2026."
         },
         {
          "term": "What Jordan got",
-         "text": "One feature video, five short clips, three silent loops for a website and more than 40 edited photos"
+         "text": "A feature video, five short clips, three silent website loops and more than 40 edited photos."
         },
         {
-         "term": "Turnaround",
-         "text": "Three weeks from the shoot, delivered on Dec 3, 2026"
+         "term": "Three weeks",
+         "text": "From the shoot to the finished files, delivered on Dec 3, 2026."
         },
         {
-         "term": "Ownership",
-         "text": "Jordan owns every file, including for paid ads"
+         "term": "Jordan's files",
+         "text": "Jordan owns every photo and clip, including for paid ads."
         }
        ],
-       "cls": "def-list def-list--stack"
+       "cls": "def-list def-list--cards"
       }
      }
     ]
@@ -162,7 +154,7 @@
       "type": "Heading",
       "props": {
        "id": "Heading-308",
-       "eyebrow": "Before",
+       "eyebrow": "Before and after",
        "title": "Where Jordan started",
        "titleTag": "h2",
        "titleClass": "h2",
@@ -187,120 +179,22 @@
        "single": false,
        "images": [
         {
-         "src": "img/for-artists/jordan-lovinger-before.jpg",
+         "src": "/img/for-artists/jordan-lovinger-before.jpg",
          "alt": "Jordan Lovinger in a newsboy cap playing an acoustic guitar at an outdoor gig, with an upright bass player behind",
          "width": "404",
          "height": "720",
          "loading": "lazy",
-         "caption": "Before: a still from a phone video at an outdoor gig."
+         "caption": "<strong>Before:</strong> a still from a phone video at an outdoor gig."
         },
         {
-         "src": "img/acts/jazz-duo-hero.jpg",
+         "src": "/img/acts/jazz-duo-hero.jpg",
          "alt": "The Dapper Duo in black suits on a white backdrop, Jordan Lovinger on archtop guitar beside an upright bass player",
          "width": "1200",
          "height": "1420",
          "loading": "lazy",
-         "caption": "After: the Dapper Duo at Void Studios, Nov 12, 2026."
+         "caption": "<strong>After:</strong> the Dapper Duo at Void Studios, Nov 12, 2026."
         }
        ]
-      }
-     }
-    ]
-   }
-  },
-  {
-   "type": "Rows",
-   "props": {
-    "id": "Rows-310",
-    "band": "ruled",
-    "blocks": [
-     {
-      "type": "Heading",
-      "props": {
-       "id": "Heading-311",
-       "eyebrow": "The plan",
-       "title": "Two acts, each with one clear look",
-       "titleTag": "h2",
-       "titleClass": "h2",
-       "lede": "Jordan came in with two acts. Together we set a look and a song list for each, so a planner can tell them apart at a glance."
-      }
-     },
-     {
-      "type": "DefRows",
-      "props": {
-       "id": "DefRows-312",
-       "rows": [
-        {
-         "term": "The Grand Guitarist",
-         "text": "Solo guitar and vocals for cocktail hours, dinners and small weddings. Jordan wears a tan suit with a striped tie and plays acoustic guitar."
-        },
-        {
-         "term": "The Dapper Duo",
-         "text": "Jazz standards on archtop guitar and upright bass, in matching black suits, for cocktail hours and client dinners."
-        }
-       ],
-       "cls": "def-list def-list--stack"
-      }
-     },
-     {
-      "type": "Paragraph",
-      "props": {
-       "id": "Paragraph-313",
-       "html": "The act names and the Grand Guitarist logo are Jordan's. We built the styling and the shoot around them, and we put the logo on the finished clips.",
-       "cls": "prose"
-      }
-     }
-    ]
-   }
-  },
-  {
-   "type": "Rows",
-   "props": {
-    "id": "Rows-314",
-    "band": "sunk",
-    "blocks": [
-     {
-      "type": "Heading",
-      "props": {
-       "id": "Heading-315",
-       "eyebrow": "The shoot",
-       "title": "We planned every shot for where Jordan would use it",
-       "titleTag": "h2",
-       "titleClass": "h2",
-       "lede": "Then we shot both acts in one two-hour session at Void Studios."
-      }
-     },
-     {
-      "type": "DefRows",
-      "props": {
-       "id": "DefRows-316",
-       "rows": [
-        {
-         "term": "Feature video",
-         "text": "A longer performance for a website or a booking page, cut wide and vertical."
-        },
-        {
-         "term": "Short clips",
-         "text": "One song each, for social posts and booking listings."
-        },
-        {
-         "term": "Website loops",
-         "text": "Silent loops of 8 to 12 seconds, framed with clean white space for a headline."
-        },
-        {
-         "term": "Photos",
-         "text": "Wide and tall frames, a black and white set, and a straight-to-camera headshot for marketplace profiles."
-        }
-       ],
-       "cls": "def-list def-list--stack"
-      }
-     },
-     {
-      "type": "Paragraph",
-      "props": {
-       "id": "Paragraph-317",
-       "html": "Jordan supplied the final audio, and we cut every clip to it.",
-       "cls": "prose"
       }
      }
     ]
@@ -319,7 +213,8 @@
        "eyebrow": "The results",
        "title": "What we made",
        "titleTag": "h2",
-       "titleClass": "h2"
+       "titleClass": "h2",
+       "lede": "A look, a set of photos and a set of clips for each act, all from the same two-hour session."
       }
      },
      {
@@ -333,7 +228,7 @@
          "props": {
           "id": "Story-321",
           "name": "The Grand Guitarist",
-          "text": "Jordan solo, in a tan suit on a white backdrop, playing Better Together and (Sittin' On) The Dock of the Bay. You can see the act on our <a href=\"/ensembles/singer-guitarist/\">singer and guitarist page</a>.",
+          "text": "Solo guitar and vocals for cocktail hours, dinners and small weddings. Jordan wears a tan suit with a striped tie and plays acoustic guitar, here on Better Together and (Sittin' On) The Dock of the Bay. The act is live on our <a href=\"/ensembles/singer-guitarist/\">singer and guitarist page</a>.",
           "images": [
            {
             "src": "/img/for-artists/jordan-lovinger-grand-guitarist.jpg",
@@ -343,10 +238,10 @@
             "row": 1
            },
            {
-            "src": "/img/acts/singer-guitarist-portrait.jpg",
-            "alt": "Jordan Lovinger standing in a tan suit, smiling, holding an acoustic guitar by the neck",
-            "width": "1602",
-            "height": "2400",
+            "src": "/img/acts/singer-guitarist-dock-of-the-bay-poster.jpg",
+            "alt": "Jordan Lovinger singing in a tan suit with an acoustic guitar, with the Grand Guitarist logo in the corner",
+            "width": "1280",
+            "height": "720",
             "row": 1
            }
           ],
@@ -368,7 +263,7 @@
          "props": {
           "id": "Story-322",
           "name": "The Dapper Duo",
-          "text": "Jordan on archtop guitar with an upright bass player, both in black suits, playing Blue Bossa and There Will Never Be Another You. You can hear the duo on our <a href=\"/ensembles/jazz-duo-trio/\">jazz duo and trio page</a>.",
+          "text": "Jazz standards on archtop guitar and upright bass, in matching black suits, for cocktail hours and client dinners. Here the duo plays Blue Bossa and There Will Never Be Another You. The act is live on our <a href=\"/ensembles/jazz-duo-trio/\">jazz duo and trio page</a>.",
           "images": [
            {
             "src": "/img/acts/jazz-duo-card.jpg",
@@ -407,34 +302,55 @@
   {
    "type": "Rows",
    "props": {
-    "id": "Rows-323",
+    "id": "Rows-310",
     "band": "sunk",
     "blocks": [
      {
       "type": "Heading",
       "props": {
-       "id": "Heading-324",
-       "eyebrow": "Live now",
-       "title": "Where Jordan uses the media now",
+       "id": "Heading-311",
+       "eyebrow": "The process",
+       "title": "How we got there",
        "titleTag": "h2",
-       "titleClass": "h2"
+       "titleClass": "h2",
+       "lede": "Jordan came in with two acts and no clear picture of either one. Here's the order we worked in."
       }
      },
      {
       "type": "DefRows",
       "props": {
-       "id": "DefRows-325",
+       "id": "DefRows-312",
        "rows": [
         {
-         "term": "On Signet",
-         "text": "The Dapper Duo clips are on our <a href=\"/ensembles/jazz-duo-trio/\">jazz duo and trio page</a>, and the Grand Guitarist clips are on our <a href=\"/ensembles/singer-guitarist/\">singer and guitarist page</a>."
+         "term": "One look per act",
+         "text": "We gave each act its own clothes, guitar and feel, so a planner can tell the two apart at a glance."
         },
         {
-         "term": "On Jordan's own site",
-         "text": "Jordan is putting the photos, clips and loops on the Grand Guitarist website."
+         "term": "A song list for each",
+         "text": "Together we picked the songs for each act. Jordan supplied the final audio, and we cut every clip to it."
+        },
+        {
+         "term": "A job for every shot",
+         "text": "We planned each shot for the place Jordan would use it: a feature video for a website, short clips for social posts and listings, silent loops framed with white space for a headline, and a straight-to-camera headshot for marketplace profiles."
+        },
+        {
+         "term": "One studio session",
+         "text": "We shot both acts in two hours at Void Studios, on a white backdrop."
+        },
+        {
+         "term": "Finished in three weeks",
+         "text": "Jordan got the edited photos, the clips and the loops three weeks after the shoot."
         }
        ],
        "cls": "def-list def-list--stack"
+      }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-313",
+       "html": "The act names and the Grand Guitarist logo are Jordan's. We built the styling and the shoot around them, and we put the logo on the finished clips.",
+       "cls": "note"
       }
      }
     ]
