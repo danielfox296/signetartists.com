@@ -94,9 +94,17 @@
          "type": "Story",
          "props": {
           "id": "Story-233",
-          "name": "",
-          "text": "",
+          "name": "The Grand Guitarist",
+          "text": "Jordan plays this solo act for ceremonies, on acoustic guitar and voice, in a tan three-piece suit.",
           "images": [
+           {
+            "src": "/img/for-artists/jordan-lovinger-grand-guitarist-standing.jpg",
+            "alt": "Jordan Lovinger in a tan three-piece suit, smiling, an acoustic guitar standing at his side",
+            "width": "1335",
+            "height": "2000",
+            "row": 1,
+            "focus": "50% 0%"
+           },
            {
             "src": "/img/for-artists/jordan-lovinger-grand-guitarist.jpg",
             "alt": "Jordan Lovinger, the Grand Guitarist, smiling in a tan suit and playing an acoustic guitar",
@@ -105,11 +113,93 @@
             "row": 1
            },
            {
-            "src": "/img/acts/jazz-duo-hero.jpg",
-            "alt": "The Dapper Duo in black suits on a white backdrop, Jordan Lovinger on archtop guitar beside an upright bass player",
-            "width": "1200",
-            "height": "1420",
+            "src": "/img/for-artists/jordan-lovinger-grand-guitarist-smile.jpg",
+            "alt": "Jordan Lovinger in a tan suit and gray vest, holding an acoustic guitar low by the neck",
+            "width": "1335",
+            "height": "2000",
             "row": 1
+           },
+           {
+            "src": "/img/for-artists/jordan-lovinger-grand-guitarist-walking.jpg",
+            "alt": "Jordan Lovinger mid-step in a tan suit, carrying an acoustic guitar across his body",
+            "width": "1335",
+            "height": "2000",
+            "row": 2
+           },
+           {
+            "src": "/img/for-artists/jordan-lovinger-grand-guitarist-bw.jpg",
+            "alt": "Black and white photo of Jordan Lovinger playing an acoustic guitar in a light suit",
+            "width": "2000",
+            "height": "1335",
+            "row": 2
+           },
+           {
+            "src": "/img/for-artists/jordan-lovinger-tan-suit-bw.jpg",
+            "alt": "Black and white photo of Jordan Lovinger standing in a three-piece suit, hands in his pockets",
+            "width": "1335",
+            "height": "2000",
+            "row": 2
+           }
+          ],
+          "videos": [
+           {
+            "src": "https://www.youtube-nocookie.com/embed/RWHPoeQfutU?rel=0",
+            "title": "The Grand Guitarist playing Better Together",
+            "full": true
+           }
+          ],
+          "small": false
+         }
+        },
+        {
+         "type": "Story",
+         "props": {
+          "id": "Story-234",
+          "name": "The Dapper Duo",
+          "text": "Jordan brings this jazz act to cocktail hour, on archtop guitar with an upright bass player, both in black suits.",
+          "images": [
+           {
+            "src": "/img/for-artists/jordan-lovinger-dapper-duo.jpg",
+            "alt": "The Dapper Duo in black suits on a white backdrop, Jordan Lovinger on archtop guitar beside an upright bass player",
+            "width": "900",
+            "height": "1200",
+            "row": 1
+           },
+           {
+            "src": "/img/for-artists/jordan-lovinger-archtop-close.jpg",
+            "alt": "Jordan Lovinger in a black suit playing archtop guitar, leaning toward the camera",
+            "width": "2000",
+            "height": "1600",
+            "row": 1,
+            "focus": "50% 0%"
+           },
+           {
+            "src": "/img/for-artists/jordan-lovinger-archtop-standing.jpg",
+            "alt": "Jordan Lovinger in a black suit, holding his archtop guitar upright at his side",
+            "width": "1335",
+            "height": "2000",
+            "row": 1
+           },
+           {
+            "src": "/img/for-artists/jordan-lovinger-archtop-laughing.jpg",
+            "alt": "Jordan Lovinger laughing as he plays archtop guitar in a black suit",
+            "width": "1500",
+            "height": "2000",
+            "row": 2
+           },
+           {
+            "src": "/img/for-artists/jordan-lovinger-archtop-profile.jpg",
+            "alt": "Jordan Lovinger in profile, laughing as he plays archtop guitar",
+            "width": "2000",
+            "height": "1335",
+            "row": 2
+           },
+           {
+            "src": "/img/for-artists/jordan-lovinger-archtop-over-shoulder.jpg",
+            "alt": "Jordan Lovinger in a black suit looking back over his shoulder, archtop guitar held behind him",
+            "width": "1335",
+            "height": "2000",
+            "row": 2
            }
           ],
           "videos": [
@@ -617,31 +707,6 @@
             "src": "/img/for-artists/dcf-3125-enhanced-nr.jpg",
             "alt": "Dan Steel in a cap with an electric guitar, standing beside a white wall",
             "width": "1644",
-            "height": "2000",
-            "row": 1
-           }
-          ],
-          "small": true
-         }
-        },
-        {
-         "type": "Story",
-         "props": {
-          "id": "Story-220",
-          "name": "Jordan Lovinger",
-          "text": "Jordan Lovinger is a jazz guitar teacher and influencer. The look is simple and clean, with a white studio, a stool, a light blue shirt and an easy smile. <a href=\"/for-artists/artist-development/jordan-lovinger/\">Read Jordan's case study</a>.",
-          "images": [
-           {
-            "src": "/img/for-artists/studio-alti-13.jpg",
-            "alt": "Jordan Lovinger on a stool in a white studio, playing an electric guitar",
-            "width": "1428",
-            "height": "2000",
-            "row": 1
-           },
-           {
-            "src": "/img/for-artists/studio-alti-14.jpg",
-            "alt": "Jordan Lovinger in a light blue shirt smiling, with an electric guitar on a cream strap",
-            "width": "1429",
             "height": "2000",
             "row": 1
            }
