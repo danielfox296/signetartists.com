@@ -1,0 +1,403 @@
+{
+ "root": {
+  "props": {
+   "path": "/for-artists/artist-development/val-vampola/",
+   "title": "Artist Development Case Study: Val Vampola",
+   "titleExact": true,
+   "description": "How Colorado singer and pianist Val Vampola got a lounge singer look for the high-end private events she wants, then rebuilt her whole presence around it.",
+   "breadcrumb": "Val Vampola",
+   "heroImage": "img/for-artists/dcf-7258.jpg",
+   "ogImage": "img/for-artists/dcf-7258.jpg",
+   "ogImageAlt": "Val Vampola laughing at a grand piano in a black dress, in a pool of light.",
+   "schemaArticle": "on",
+   "published": "2026-12-02"
+  }
+ },
+ "content": [
+  {
+   "type": "Intro",
+   "props": {
+    "id": "Intro-401",
+    "band": "top",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-402",
+       "titleTag": "h1",
+       "titleClass": "h2 display",
+       "eyebrow": "Artist development case study",
+       "slab": true,
+       "title": "Val Vampola: a lounge singer for the events she wants.",
+       "lede": "We start by getting specific about where an artist wants to go. Val Vampola, a singer and pianist in Colorado, wanted high-end private events along the Front Range and in mountain towns like Vail, Aspen, Breckenridge and Winter Park. So we made photos that let a planner hiring for one of those events picture Val there.",
+       "buttons": [
+        {
+         "label": "Talk to us about your act",
+         "href": "/for-artists/artist-development/#form",
+         "cls": "btn"
+        }
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Rows",
+   "props": {
+    "id": "Rows-404",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-405",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "eyebrow": "At a glance",
+       "title": "The project at a glance"
+      }
+     },
+     {
+      "type": "DefRows",
+      "props": {
+       "id": "DefRows-406",
+       "rows": [
+        {
+         "term": "The artist",
+         "text": "Val Vampola, a singer and pianist in Colorado.",
+         "art": "musicians"
+        },
+        {
+         "term": "The goal",
+         "text": "High-end private events along the Front Range and in Vail, Aspen, Breckenridge and Winter Park.",
+         "art": "mountain"
+        },
+        {
+         "term": "Her sound",
+         "text": "Classy, vocal-forward takes on pop songs everyone loves.",
+         "art": "microphone"
+        },
+        {
+         "term": "Two shoots",
+         "text": "A quick, playful studio shoot first, then a lounge shoot in a church we turned into a dark venue.",
+         "art": "camera"
+        },
+        {
+         "term": "The result",
+         "text": "Val rebuilt her Instagram, website, newsletter and promo materials around one clear look.",
+         "art": "phone"
+        }
+       ],
+       "cls": "def-list def-list--cards"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Images",
+   "props": {
+    "id": "Images-407",
+    "band": "sunk",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-408",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "eyebrow": "Two shoots",
+       "title": "Where Val started",
+       "lede": "Our first shoot with Val was quick, fun and playful, and we built it around her personality.",
+       "headingText": [
+        {
+         "html": "By the next shoot, Val saw where she wanted to go: deeper into what she loved, with classy, vocal-forward takes on pop songs everyone loves.",
+         "cls": "prose"
+        },
+        {
+         "html": "She was ready to position herself for the market she wanted, so we aimed the second shoot at one person: a planner hiring for a high-end private event.",
+         "cls": "prose"
+        }
+       ]
+      }
+     },
+     {
+      "type": "MediaGrid",
+      "props": {
+       "id": "MediaGrid-409",
+       "tall": true,
+       "single": false,
+       "images": [
+        {
+         "src": "/img/for-artists/1-33.jpg",
+         "alt": "Val Vampola laughing in a gold shopping cart with a red keyboard, one arm in the air",
+         "width": "1428",
+         "height": "2000",
+         "loading": "lazy",
+         "caption": "<strong>First shoot:</strong> fun and playful, in a white studio."
+        },
+        {
+         "src": "/img/for-artists/dcf-7202.jpg",
+         "alt": "Val Vampola in silhouette at a grand piano under a single light",
+         "width": "1429",
+         "height": "2000",
+         "loading": "lazy",
+         "caption": "<strong>Second shoot:</strong> the lounge singer, December 2025."
+        }
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Rows",
+   "props": {
+    "id": "Rows-410",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-411",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "eyebrow": "The setting",
+       "title": "A church, made into a lounge",
+       "lede": "We wanted a lounge singer: moody, smoky and distant, slow time in a fast-paced world."
+      }
+     },
+     {
+      "type": "DefRows",
+      "props": {
+       "id": "DefRows-412",
+       "rows": [
+        {
+         "term": "The space we had",
+         "text": "An available setting, a suburban church.",
+         "art": "building"
+        },
+        {
+         "term": "What we made of it",
+         "text": "We took the light down to one pool around Val and the grand piano, so anyone looking sees a dark, mysterious venue.",
+         "art": "spotlight"
+        },
+        {
+         "term": "What a planner sees",
+         "text": "A singer at a grand piano late in the evening, the setting Val wants to be hired for.",
+         "art": "glass"
+        }
+       ],
+       "cls": "def-list def-list--stack"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Rows",
+   "props": {
+    "id": "Rows-413",
+    "band": "sunk",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-414",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "eyebrow": "The photos",
+       "title": "Two sides, one direction",
+       "lede": "In the first shoot, we showed who Val is. In the second, we put her in front of the buyers she wants."
+      }
+     },
+     {
+      "type": "Stories",
+      "props": {
+       "id": "Stories-415",
+       "small": false,
+       "stories": [
+        {
+         "type": "Story",
+         "props": {
+          "id": "Story-416",
+          "name": "The first shoot",
+          "text": "A white studio, a red keyboard and a gold shopping cart. Val laughs, plays to the camera and has fun with it, so anyone looking at the photos sees her personality.",
+          "images": [
+           {
+            "src": "/img/for-artists/1-07.jpg",
+            "alt": "Val Vampola standing against a white backdrop, holding a red keyboard",
+            "width": "1364",
+            "height": "2000",
+            "row": 1
+           },
+           {
+            "src": "/img/for-artists/1-29.jpg",
+            "alt": "Val Vampola with both hands in her hair, leaning over the keys of a red keyboard",
+            "width": "2000",
+            "height": "1336",
+            "row": 1
+           }
+          ],
+          "small": false
+         }
+        },
+        {
+         "type": "Story",
+         "props": {
+          "id": "Story-417",
+          "name": "The second shoot",
+          "text": "A black dress, a grand piano and one light. Val looks away from the camera more than at it, distant and unhurried.",
+          "images": [
+           {
+            "src": "/img/for-artists/dcf-7133.jpg",
+            "alt": "Val Vampola resting folded arms on a grand piano in near darkness",
+            "width": "2000",
+            "height": "1335",
+            "row": 1
+           }
+          ],
+          "small": false
+         }
+        }
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Rows",
+   "props": {
+    "id": "Rows-418",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-419",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "eyebrow": "The process",
+       "title": "How we got there",
+       "lede": "With every choice, we asked one question: would a planner hiring for a high-end private event picture Val there?"
+      }
+     },
+     {
+      "type": "DefRows",
+      "props": {
+       "id": "DefRows-420",
+       "rows": [
+        {
+         "term": "Personality first",
+         "text": "We started with a quick, playful shoot to show who Val is.",
+         "art": "camera"
+        },
+        {
+         "term": "A clear direction",
+         "text": "Val chose her direction: classy, vocal-forward takes on pop songs everyone loves.",
+         "art": "notes"
+        },
+        {
+         "term": "A clear market",
+         "text": "High-end private events along the Front Range and in the mountain towns.",
+         "art": "mountain"
+        },
+        {
+         "term": "Clothes for the evening",
+         "text": "A simple black dress to match the lounge singer.",
+         "art": "bowtie"
+        },
+        {
+         "term": "A setting we built",
+         "text": "We turned a suburban church into a dark, quiet venue for the look we wanted.",
+         "art": "spotlight"
+        }
+       ],
+       "cls": "def-list def-list--stack"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Rows",
+   "props": {
+    "id": "Rows-421",
+    "band": "sunk",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-422",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "eyebrow": "The result",
+       "title": "What changed for Val"
+      }
+     },
+     {
+      "type": "DefRows",
+      "props": {
+       "id": "DefRows-423",
+       "rows": [
+        {
+         "term": "Instagram",
+         "text": "Val overhauled her Instagram posts and stories around the new look.",
+         "art": "video"
+        },
+        {
+         "term": "Her website",
+         "text": "Val overhauled her website and the rest of her web presence.",
+         "art": "pin"
+        },
+        {
+         "term": "Newsletter and promo",
+         "text": "Val brought her email newsletter and promotional materials into the same look.",
+         "art": "document"
+        },
+        {
+         "term": "The right choice",
+         "text": "Venues she wants to work with see a focused, clear, iconic act that's easy to book, and see Val as the right choice.",
+         "art": "calendar"
+        }
+       ],
+       "cls": "def-list def-list--cards"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "CallToAction",
+   "props": {
+    "id": "CallToAction-424",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "CloseRow",
+      "props": {
+       "id": "CloseRow-425",
+       "boxed": true,
+       "image": {
+        "src": "/img/for-artists/dcf-7100.jpg",
+        "alt": "Val Vampola in profile, seen through soft warm lights"
+       },
+       "boxStyle": "max-width: 32rem;",
+       "title": "Where do you want your act to go?",
+       "lede": "Tell us the gigs you want and by when, and we'll talk through how to get you there.",
+       "buttons": [
+        {
+         "label": "Talk to us about artist development",
+         "href": "/for-artists/artist-development/#form",
+         "cls": "btn"
+        }
+       ]
+      }
+     }
+    ]
+   }
+  }
+ ]
+}
