@@ -115,27 +115,33 @@
        "rows": [
         {
          "term": "The artist",
-         "text": "Jordan Lovinger, a guitarist and singer in Denver."
+         "text": "Jordan Lovinger, a guitarist and singer in Denver.",
+         "art": "guitar"
         },
         {
          "term": "Two acts",
-         "text": "The Grand Guitarist, solo guitar and vocals, and the Dapper Duo, jazz standards on guitar and upright bass."
+         "text": "The Grand Guitarist, solo guitar and vocals, and the Dapper Duo, jazz standards on guitar and upright bass.",
+         "art": "musicians"
         },
         {
          "term": "One shoot",
-         "text": "Two hours at Void Studios in Denver on Nov 12, 2026."
+         "text": "Two hours at Void Studios in Denver on Nov 12, 2026.",
+         "art": "camera"
         },
         {
          "term": "What Jordan got",
-         "text": "A feature video, five short clips, three silent website loops and more than 40 edited photos."
+         "text": "A feature video, five short clips, three silent website loops and more than 40 edited photos.",
+         "art": "box"
         },
         {
          "term": "Three weeks",
-         "text": "From the shoot to the finished files, delivered on Dec 3, 2026."
+         "text": "From the shoot to the finished files, delivered on Dec 3, 2026.",
+         "art": "calendar"
         },
         {
          "term": "Jordan's files",
-         "text": "Jordan owns every photo and clip, including for paid ads."
+         "text": "Jordan owns every photo and clip, including for paid ads.",
+         "art": "document"
         }
        ],
        "cls": "def-list def-list--cards"
@@ -323,23 +329,28 @@
        "rows": [
         {
          "term": "One look per act",
-         "text": "We gave each act its own clothes, guitar and feel, so a planner can tell the two apart at a glance."
+         "text": "We gave each act its own clothes, guitar and feel, so a planner can tell the two apart at a glance.",
+         "art": "bowtie"
         },
         {
          "term": "A song list for each",
-         "text": "Together we picked the songs for each act. Jordan supplied the final audio, and we cut every clip to it."
+         "text": "Together we picked the songs for each act, and we cut every clip to the final audio Jordan supplied.",
+         "art": "notes"
         },
         {
          "term": "A job for every shot",
-         "text": "We planned each shot for the place Jordan would use it: a feature video for a website, short clips for social posts and listings, silent loops framed with white space for a headline, and a straight-to-camera headshot for marketplace profiles."
+         "text": "We planned each shot for the place Jordan would use it: a feature video for a website, short clips for social posts and listings, silent loops framed with white space for a headline, and a straight-to-camera headshot for marketplace profiles.",
+         "art": "video"
         },
         {
          "term": "One studio session",
-         "text": "We shot both acts in two hours at Void Studios, on a white backdrop."
+         "text": "We shot both acts in two hours at Void Studios, on a white backdrop.",
+         "art": "spotlight"
         },
         {
          "term": "Finished in three weeks",
-         "text": "Jordan got the edited photos, the clips and the loops three weeks after the shoot."
+         "text": "Jordan got the edited photos, the clips and the loops three weeks after the shoot.",
+         "art": "clock"
         }
        ],
        "cls": "def-list def-list--stack"
@@ -367,6 +378,10 @@
       "props": {
        "id": "CloseRow-327",
        "boxed": true,
+       "image": {
+        "src": "/img/acts/singer-guitarist-card.jpg",
+        "alt": "Jordan Lovinger as the Grand Guitarist, in a tan suit with an acoustic guitar"
+       },
        "boxStyle": "max-width: 32rem;",
        "title": "Want this kind of clarity for your act?",
        "lede": "Tell us about your act and what you want from it, and we'll talk it through with you.",
