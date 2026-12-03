@@ -84,6 +84,11 @@
          "art": "camera"
         },
         {
+         "term": "His wardrobe",
+         "text": "Thomas brought his own: cowboy hats, a shearling coat, western shirts and a bolo tie.",
+         "art": "bowtie"
+        },
+        {
          "term": "The result",
          "text": "Fans see the same artist on his album cover, online and at his shows.",
          "art": "phone"
@@ -131,6 +136,7 @@
          "width": "813",
          "height": "813",
          "loading": "lazy",
+         "style": "aspect-ratio: 1 / 1;",
          "caption": "<strong>Before:</strong> Different Ways of Leaving, 2023."
         },
         {
@@ -139,7 +145,8 @@
          "width": "813",
          "height": "813",
          "loading": "lazy",
-         "caption": "<strong>After:</strong> After the Dark, Jan 2025, with a portrait from our shoot."
+         "style": "aspect-ratio: 1 / 1;",
+         "caption": "<strong>After:</strong> After the Dark, January 2025, with a portrait from our shoot."
         }
        ]
       }
@@ -161,7 +168,7 @@
        "titleClass": "h2",
        "eyebrow": "The photos",
        "title": "Four looks from one shoot",
-       "lede": "Thomas brought great wardrobe of his own. We built the light, the settings and the finish around it."
+       "lede": "We built the light, the settings and the finish around the wardrobe Thomas brought."
       }
      },
      {
@@ -219,7 +226,7 @@
            {
             "src": "/img/for-artists/thomas-owen-traveler-bw.jpg",
             "alt": "Thomas Owen carrying a guitar case and a duffel bag, black and white",
-            "width": "1429",
+            "width": "1418",
             "height": "2000",
             "row": 1
            },
@@ -242,24 +249,24 @@
           "text": "Thomas had album ideas that needed a plain white background, so we shot part of the day on white.",
           "images": [
            {
-            "src": "/img/for-artists/thomas-owen-white-guitar-bw.jpg",
-            "alt": "Thomas Owen in a cowboy hat and vest with an acoustic guitar on his knee, black and white",
-            "width": "2000",
-            "height": "1602",
-            "row": 1
-           },
-           {
             "src": "/img/for-artists/thomas-owen-dance-step.jpg",
             "alt": "Thomas Owen in a cowboy hat and suede vest, mid dance step on a white background",
             "width": "1521",
             "height": "2000",
-            "row": 2
+            "row": 1
            },
            {
             "src": "/img/for-artists/studio-alti-86.jpg",
             "alt": "Thomas Owen crouched mid-step in a flat-brim hat, black and white",
             "width": "1429",
             "height": "2000",
+            "row": 1
+           },
+           {
+            "src": "/img/for-artists/thomas-owen-white-guitar-bw.jpg",
+            "alt": "Thomas Owen in a cowboy hat and vest with an acoustic guitar on his knee, black and white",
+            "width": "2000",
+            "height": "1602",
             "row": 2
            },
            {
@@ -267,7 +274,7 @@
             "alt": "Thomas Owen sitting on a white sofa with his hands behind his head, black and white",
             "width": "2000",
             "height": "1553",
-            "row": 3
+            "row": 2
            }
           ],
           "small": false
@@ -281,18 +288,18 @@
           "text": "We finished some frames to look like old tintype plates.",
           "images": [
            {
+            "src": "/img/for-artists/studio-alti-7.jpg",
+            "alt": "Thomas Owen in a hat and blanket coat holding a small guitar, finished like an old plate photo",
+            "width": "1577",
+            "height": "2000",
+            "row": 1
+           },
+           {
             "src": "/img/for-artists/studio-alti-2-2.jpg",
             "alt": "Thomas Owen in a cowboy hat and vest with a guitar, finished like an old tintype plate",
             "width": "2000",
             "height": "1535",
             "row": 1
-           },
-           {
-            "src": "/img/for-artists/studio-alti-7.jpg",
-            "alt": "Thomas Owen in a hat and blanket coat holding a small guitar, finished like an old plate photo",
-            "width": "1577",
-            "height": "2000",
-            "row": 2
            },
            {
             "src": "/img/for-artists/thomas-owen-plate-guitar.jpg",
@@ -340,7 +347,7 @@
         },
         {
          "term": "His own wardrobe",
-         "text": "Thomas styled himself well: cowboy hats, a shearling coat, western shirts and a bolo tie.",
+         "text": "Thomas styled himself well, so we built the looks around what he brought.",
          "art": "bowtie"
         },
         {
@@ -420,8 +427,8 @@
        "id": "CloseRow-524",
        "boxed": true,
        "image": {
-        "src": "/img/for-artists/studio-alti-115.jpg",
-        "alt": "Close black and white portrait of Thomas Owen with a handlebar mustache and a bolo tie"
+        "src": "/img/for-artists/studio-alti-106.jpg",
+        "alt": "Thomas Owen seated in profile in a flat-brim hat, black and white"
        },
        "boxStyle": "max-width: 32rem;",
        "title": "Where do you want your act to go?",
