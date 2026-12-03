@@ -4,7 +4,7 @@
    "path": "/for-artists/artist-development/jordan-lovinger/",
    "title": "Artist Development Case Study: Jordan Lovinger",
    "titleExact": true,
-   "description": "How Denver guitarist Jordan Lovinger got one clear look for two acts, the Grand Guitarist and the Dapper Duo, from a single two-hour studio shoot.",
+   "description": "How Denver guitarist Jordan Lovinger got photos and video made for the private events and weddings he wants, then raised his rate and got more inquiries.",
    "breadcrumb": "Jordan Lovinger",
    "heroImage": "img/acts/singer-guitarist-portrait.jpg",
    "ogImage": "img/for-artists/jordan-lovinger-grand-guitarist.jpg",
@@ -65,10 +65,10 @@
        "id": "Heading-302",
        "eyebrow": "Artist development case study",
        "slab": true,
-       "title": "Jordan Lovinger: two acts, one clear look each.",
+       "title": "Jordan Lovinger: seen where he wants to play.",
        "titleTag": "h1",
        "titleClass": "h2 display",
-       "lede": "Jordan Lovinger is a guitarist and singer in Denver with a solo act, the Grand Guitarist, and a jazz act, the Dapper Duo. We set a look for each act, shot both in one two-hour studio session and delivered the photos and video three weeks later.",
+       "lede": "We start by getting specific about where an artist wants to go, and when. Jordan Lovinger, a guitarist and singer in Denver, wanted private events and weddings around Denver, solo and as a jazz duo. So we made photos and video that let a planner hiring for an upscale event picture Jordan there.",
        "buttons": [
         {
          "label": "Talk to us about your act",
@@ -118,13 +118,18 @@
          "art": "guitar"
         },
         {
+         "term": "The goal",
+         "text": "Private events and weddings around Denver, as a solo act and as a jazz duo.",
+         "art": "rings"
+        },
+        {
          "term": "Two acts",
          "text": "The Grand Guitarist, solo guitar and vocals, and the Dapper Duo, jazz standards on guitar and upright bass.",
          "art": "musicians"
         },
         {
          "term": "One shoot",
-         "text": "Two hours at Void Studios in Denver on Nov 12, 2026.",
+         "text": "Two hours at Void Studios in Denver on Nov 12, 2026, with finished files three weeks later.",
          "art": "camera"
         },
         {
@@ -133,14 +138,9 @@
          "art": "box"
         },
         {
-         "term": "Three weeks",
-         "text": "From the shoot to the finished files, delivered on Dec 3, 2026.",
-         "art": "calendar"
-        },
-        {
-         "term": "Jordan's files",
-         "text": "Jordan owns every photo and clip, including for paid ads.",
-         "art": "document"
+         "term": "The result",
+         "text": "Jordan raised his rate, gets more inquiries than before and books them at the higher rate.",
+         "art": "tag"
         }
        ],
        "cls": "def-list def-list--cards"
@@ -163,14 +163,14 @@
        "title": "Where Jordan started",
        "titleTag": "h2",
        "titleClass": "h2",
-       "lede": "Jordan had great reviews and steady gigs, but nobody could tell from the photos online what Jordan sounds like.",
+       "lede": "Jordan already had steady gigs, but nothing in his photos or video looked like the upscale events he wanted to play.",
        "headingText": [
         {
-         "html": "On the booking marketplaces, Jordan had 27 five-star reviews and 47 hires. Jordan was listed as a multi-instrumentalist on one site and under more than 12 genres on another, with a different act name on each.",
+         "html": "Most of his media came from dive bars or a phone. The video looked amateur, and the audio sounded worse.",
          "cls": "prose"
         },
         {
-         "html": "Planners sort acts fast. When they can't tell from one photo what they're hiring, they keep scrolling. The best photo Jordan had was a still from a phone video at an outdoor gig.",
+         "html": "Even at beautiful venues, he filmed from a corner, so the space looked small and odd. A planner watching saw no grandeur, no luxury and no reason to pay more.",
          "cls": "prose"
         }
        ]
@@ -208,18 +208,62 @@
   {
    "type": "Rows",
    "props": {
-    "id": "Rows-318",
+    "id": "Rows-314",
     "band": "ruled",
     "blocks": [
      {
       "type": "Heading",
       "props": {
-       "id": "Heading-319",
-       "eyebrow": "The results",
-       "title": "What we made",
+       "id": "Heading-315",
+       "eyebrow": "The setting",
+       "title": "A studio, not a venue",
        "titleTag": "h2",
        "titleClass": "h2",
-       "lede": "A look, a set of photos and a set of clips for each act, all from the same two-hour session."
+       "lede": "We weighed two settings for the shoot, and either one could have worked."
+      }
+     },
+     {
+      "type": "DefRows",
+      "props": {
+       "id": "DefRows-316",
+       "rows": [
+        {
+         "term": "An upscale venue",
+         "text": "It looks like the events Jordan wants, but a full venue is hard to film on a small budget, and an empty one leaves viewers expecting a crowd we can't show them.",
+         "art": "building"
+        },
+        {
+         "term": "A plain studio",
+         "text": "Nothing pulls the eye away from Jordan, and this early in his career we had the time and freedom in a studio to coach his performance take by take.",
+         "art": "spotlight"
+        },
+        {
+         "term": "Our choice",
+         "text": "We shot in the studio on a white backdrop, so Jordan and his playing fill the frame.",
+         "art": "camera"
+        }
+       ],
+       "cls": "def-list def-list--stack"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Rows",
+   "props": {
+    "id": "Rows-318",
+    "band": "sunk",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-319",
+       "eyebrow": "The acts",
+       "title": "Two acts, named by Jordan",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "lede": "Jordan brought both act names to the project. His own research into other performers showed that catchy, memorable names stick with planners."
       }
      },
      {
@@ -233,7 +277,7 @@
          "props": {
           "id": "Story-321",
           "name": "The Grand Guitarist",
-          "text": "Solo guitar and vocals for cocktail hours, dinners and small weddings. Jordan wears a tan suit with a striped tie and plays acoustic guitar, here on Better Together and (Sittin' On) The Dock of the Bay. The act is live on our <a href=\"/ensembles/singer-guitarist/\">singer and guitarist page</a>.",
+          "text": "Solo guitar and vocals for ceremonies, cocktail hours and dinners. The name plays on grand piano: plenty of planners picture a pianist for a ceremony, and Jordan wants them to see his guitar as an equal choice. Here he wears a tan suit and striped tie and plays Better Together and (Sittin' On) The Dock of the Bay, with his Grand Guitarist logo on the clips. The act is live on our <a href=\"/ensembles/singer-guitarist/\">singer and guitarist page</a>.",
           "images": [
            {
             "src": "/img/for-artists/jordan-lovinger-grand-guitarist.jpg",
@@ -261,7 +305,7 @@
          "props": {
           "id": "Story-322",
           "name": "The Dapper Duo",
-          "text": "Jazz standards on archtop guitar and upright bass, in matching black suits, for cocktail hours and client dinners. Here the duo plays Blue Bossa and There Will Never Be Another You. The act is live on our <a href=\"/ensembles/jazz-duo-trio/\">jazz duo and trio page</a>.",
+          "text": "Jazz standards on archtop guitar and upright bass, the jazz add-on Jordan offers for cocktail hour. Jordan picked \"dapper\" because it's easy to remember and sounds like the jazz era. Here the duo wears matching black suits and plays Blue Bossa and There Will Never Be Another You. The act is live on our <a href=\"/ensembles/jazz-duo-trio/\">jazz duo and trio page</a>.",
           "images": [
            {
             "src": "/img/acts/jazz-duo-card.jpg",
@@ -301,7 +345,7 @@
    "type": "Rows",
    "props": {
     "id": "Rows-310",
-    "band": "sunk",
+    "band": "ruled",
     "blocks": [
      {
       "type": "Heading",
@@ -311,7 +355,7 @@
        "title": "How we got there",
        "titleTag": "h2",
        "titleClass": "h2",
-       "lede": "Jordan came in with two acts and no clear picture of either one. Here's the order we worked in."
+       "lede": "Every choice came back to one question: would a planner hiring for an upscale event picture Jordan there?"
       }
      },
      {
@@ -320,13 +364,13 @@
        "id": "DefRows-312",
        "rows": [
         {
-         "term": "One look per act",
-         "text": "We gave each act its own clothes, guitar and feel, so a planner can tell the two apart at a glance.",
+         "term": "Clothes planners expect",
+         "text": "Planners hiring for an upscale event expect a sharp suit, so we put both acts in one.",
          "art": "bowtie"
         },
         {
-         "term": "A song list for each",
-         "text": "Together we picked the songs for each act, and we cut every clip to the final audio Jordan supplied.",
+         "term": "Range inside each style",
+         "text": "We picked songs that show variety inside each act's style, on the instruments that fit it.",
          "art": "notes"
         },
         {
@@ -336,24 +380,64 @@
         },
         {
          "term": "One studio session",
-         "text": "We shot both acts in two hours at Void Studios, on a white backdrop.",
-         "art": "spotlight"
+         "text": "We shot both acts in two hours at Void Studios and coached Jordan's performance between takes.",
+         "art": "microphone"
         },
         {
          "term": "Finished in three weeks",
-         "text": "Jordan got the edited photos, the clips and the loops three weeks after the shoot.",
+         "text": "Jordan got the edited photos, the clips and the loops three weeks after the shoot, each clip cut to the final audio he supplied.",
          "art": "clock"
         }
        ],
        "cls": "def-list def-list--stack"
       }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Rows",
+   "props": {
+    "id": "Rows-323",
+    "band": "sunk",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-324",
+       "eyebrow": "The result",
+       "title": "What changed for Jordan",
+       "titleTag": "h2",
+       "titleClass": "h2"
+      }
      },
      {
-      "type": "Paragraph",
+      "type": "DefRows",
       "props": {
-       "id": "Paragraph-313",
-       "html": "The act names and the Grand Guitarist logo are Jordan's. We built the styling and the shoot around them, and we put the logo on the finished clips.",
-       "cls": "note"
+       "id": "DefRows-325",
+       "rows": [
+        {
+         "term": "The right picture",
+         "text": "Planners now see Jordan in the setting they picture for their event.",
+         "art": "glass"
+        },
+        {
+         "term": "A higher rate",
+         "text": "Jordan raised what he charges.",
+         "art": "tag"
+        },
+        {
+         "term": "More inquiries",
+         "text": "More people reach out to hire him than before.",
+         "art": "phone"
+        },
+        {
+         "term": "Booked at the new rate",
+         "text": "He books those inquiries at the higher rate.",
+         "art": "calendar"
+        }
+       ],
+       "cls": "def-list def-list--cards"
       }
      }
     ]
@@ -375,8 +459,8 @@
         "alt": "Jordan Lovinger as the Grand Guitarist, in a tan suit with an acoustic guitar"
        },
        "boxStyle": "max-width: 32rem;",
-       "title": "Want this kind of clarity for your act?",
-       "lede": "Tell us about your act and what you want from it, and we'll talk it through with you.",
+       "title": "Where do you want your act to go?",
+       "lede": "Tell us the gigs you want and by when, and we'll talk through how to get you there.",
        "buttons": [
         {
          "label": "Talk to us about artist development",
