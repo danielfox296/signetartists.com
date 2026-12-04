@@ -269,3 +269,53 @@ document.querySelectorAll('.vspaces').forEach(function (root) {
     b.setAttribute('aria-label', pause ? 'Play video' : 'Pause video');
   });
 })();
+
+// Page not found: look the address up in the sitemap. One page whose address
+// ends the same way: go there. A few: list them under the heading.
+(function () {
+  var canon = document.querySelector('link[rel="canonical"]');
+  if (!canon || !/\/404\.html$/.test(canon.getAttribute('href') || '')) { return; }
+  if (/\/404\.html$/.test(location.pathname) || !window.fetch) { return; }
+  var want;
+  try { want = decodeURIComponent(location.pathname); } catch (e) { want = location.pathname; }
+  want = want.toLowerCase().replace(/(index)?\.html?$/, '').replace(/\/+$/, '');
+  if (!want) { return; }
+  var tail = want.split('/').pop();
+  fetch('/sitemap.xml').then(function (r) { return r.ok ? r.text() : ''; }).then(function (xml) {
+    var paths = [];
+    xml.replace(/<loc>([^<]+)<\/loc>/g, function (m, loc) {
+      try { paths.push(new URL(loc).pathname); } catch (e) { /* skip */ }
+      return m;
+    });
+    var ends = function (suffix) {
+      return paths.filter(function (p) { return p.replace(/\/+$/, '').slice(-suffix.length) === suffix; });
+    };
+    var hits = ends(want);
+    if (!hits.length) { hits = ends('/' + tail); }
+    if (hits.length === 1) {
+      location.replace(hits[0] + location.search + location.hash);
+      return;
+    }
+    if (hits.length < 2 || hits.length > 5) { return; }
+    var main = document.querySelector('main .spec-list');
+    if (!main) { return; }
+    var p = document.createElement('p');
+    p.textContent = 'Were you looking for one of these?';
+    var ul = document.createElement('ul');
+    ul.className = 'spec-list';
+    hits.forEach(function (h) {
+      var li = document.createElement('li');
+      var dash = document.createElement('span');
+      dash.className = 'dash';
+      dash.setAttribute('aria-hidden', 'true');
+      var a = document.createElement('a');
+      a.href = h;
+      a.textContent = h;
+      li.appendChild(dash);
+      li.appendChild(a);
+      ul.appendChild(li);
+    });
+    main.parentNode.insertBefore(p, main);
+    main.parentNode.insertBefore(ul, main);
+  }).catch(function () {});
+})();

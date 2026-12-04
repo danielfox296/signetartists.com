@@ -428,6 +428,16 @@ export function buildSite(c, out) {
     });
   }
 
+  // Every post also answers at its bare slug: /<slug>/ moves to /blog/<slug>/.
+  // GitHub Pages adds the trailing slash, so /<slug> lands here too.
+  const redirected = new Set(c.redirects.map((r) => r.from));
+  for (const d of m.published) {
+    const slug = d.root.props.slug;
+    const rel = `${slug}/index.html`;
+    if (rel in files || redirected.has(`/${slug}/`) || fs.existsSync(path.join(REPO, slug))) continue;
+    write(rel, redirectStub(m.site, `${m.SITE_URL}/blog/${slug}/`));
+  }
+
   const blogIndex = c.pages.find((d) => d.slug === "blog-index");
   write("sitemap.xml", sitemap(m, built, lastmod, postModified));
   write("video-sitemap.xml", videoSitemap(m, built, lastmod));
