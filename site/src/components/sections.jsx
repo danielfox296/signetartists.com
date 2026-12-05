@@ -885,6 +885,13 @@ const ContactForm = {
                     <input type="hidden" name={h.name} value={h.value} />
                   </Fragment>
                 ))}
+                {/* A field people never see; a form that fills it is not sent (enquiry.js, and FormSubmit's _honey). */}
+                <div className="hp" aria-hidden="true">
+                  <label>
+                    Leave this empty
+                    <input type="text" name="_honey" tabIndex={-1} autoComplete="off" defaultValue="" />
+                  </label>
+                </div>
                 <div className="form-grid">
                   {(p.fields || []).map((f, i) =>
                     f.kind === "acts" ? (
