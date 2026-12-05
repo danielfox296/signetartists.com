@@ -6,7 +6,10 @@
    FormSubmit action stays as the fallback: it is used when the endpoint
    can't be reached, answers with an error or takes longer than 15 seconds,
    and when this script doesn't load. A visitor who came to the form from
-   another page of the same site sends that page's path as "Came from". */
+   another page of the same site sends that page's path as "Came from".
+   A form whose hidden _honey field is filled in, or that is sent less than
+   three seconds after the page opened, goes to the thanks page and is not
+   sent: people never see that field and can't fill a form that fast. */
 (function () {
   "use strict";
 
@@ -14,6 +17,8 @@
   var me = document.currentScript;
   var endpoint = (me && me.getAttribute("data-endpoint")) || ENDPOINT;
   if (!window.fetch || !window.FormData || !window.URLSearchParams) return;
+  var opened = Date.now();
+  var MIN_MS = 3000;
 
   // A polite live region in the form, so a screen reader hears "Sending".
   // Made on first use; its text is set a moment later so it is announced.
@@ -72,6 +77,14 @@
     if (form.getAttribute("data-sending")) return;
     form.setAttribute("data-sending", "1");
 
+    var nextField = form.querySelector('input[name="_next"]');
+    var next = (nextField && nextField.value) || "/thanks/";
+    var honey = form.querySelector('input[name="_honey"]');
+    if ((honey && honey.value) || Date.now() - opened < MIN_MS) {
+      location.href = next;
+      return;
+    }
+
     var button = form.querySelector('[type="submit"]');
     var label = button ? button.textContent : "";
     if (button) {
@@ -83,13 +96,11 @@
 
     var data = new URLSearchParams();
     new FormData(form).forEach(function (v, k) {
-      if (typeof v === "string") data.append(k, v);
+      if (typeof v === "string" && k !== "_honey") data.append(k, v);
     });
     data.append("_page", location.href);
     var from = cameFrom();
     if (from) data.append("Came from", from);
-    var nextField = form.querySelector('input[name="_next"]');
-    var next = (nextField && nextField.value) || "/thanks/";
 
     var settled = false;
     function fallback() {
