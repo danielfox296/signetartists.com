@@ -433,6 +433,33 @@
    }
   },
   {
+   "type": "Text",
+   "props": {
+    "id": "Text-900",
+    "band": "ruled",
+    "label": "What Jordan Lovinger says",
+    "blocks": [
+     {
+      "type": "PullQuote",
+      "props": {
+       "id": "PullQuote-901",
+       "review": "jordan-lovinger-2026-12",
+       "html": "“Signet went above and beyond to not just get me the assets I needed but also coach me through the process of preparing for our shoot.”",
+       "byline": false
+      }
+     },
+     {
+      "type": "Review",
+      "props": {
+       "id": "Review-902",
+       "review": "jordan-lovinger-2026-12",
+       "withAct": false
+      }
+     }
+    ]
+   }
+  },
+  {
    "type": "Rows",
    "props": {
     "id": "Rows-323",
