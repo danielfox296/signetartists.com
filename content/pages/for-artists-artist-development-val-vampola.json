@@ -370,6 +370,26 @@
    }
   },
   {
+   "type": "Text",
+   "props": {
+    "id": "Text-900",
+    "band": "ruled",
+    "label": "What Jordan Lovinger says",
+    "blocks": [
+     {
+      "type": "PullQuote",
+      "props": {
+       "id": "PullQuote-901",
+       "review": "jordan-lovinger-2026-12",
+       "html": "“To get to the next level of my career and private events business I needed another level of professional assets but had no idea where to start.”",
+       "link": "/for-artists/artist-development/jordan-lovinger/",
+       "linkLabel": "Read Jordan's case study"
+      }
+     }
+    ]
+   }
+  },
+  {
    "type": "CallToAction",
    "props": {
     "id": "CallToAction-424",

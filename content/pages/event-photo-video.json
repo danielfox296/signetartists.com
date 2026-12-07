@@ -397,6 +397,25 @@
    }
   },
   {
+   "type": "Text",
+   "props": {
+    "id": "Text-900",
+    "band": "ruled",
+    "label": "What Jordan Lovinger says",
+    "blocks": [
+     {
+      "type": "PullQuote",
+      "props": {
+       "id": "PullQuote-901",
+       "review": "jordan-lovinger-2026-12",
+       "html": "“Once shoots were completed assets were turned around incredibly fast for a production job with deliverables matching the SOW we agreed on to a ‘T’.”",
+       "note": "on the photos and video we made for his act"
+      }
+     }
+    ]
+   }
+  },
+  {
    "type": "Questions",
    "props": {
     "id": "Questions-141",

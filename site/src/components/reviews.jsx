@@ -130,4 +130,28 @@ export const Review = {
   },
 };
 
+// A pull quote: a few words lifted from a testimonial in the store, set large,
+// with the person who said them and an optional note and link after the name.
+export const PullQuote = {
+  label: "Pull quote",
+  fields: { review: text("Testimonial id"), html: rich("Words from the testimonial"), note: text("After the name"), link: text("Link"), linkLabel: text("Link text"), byline: { type: "radio", label: "Name who said it", options: [{ label: "Yes", value: true }, { label: "No (the whole testimonial follows)", value: false }] } },
+  defaultProps: { html: "Quote", byline: true },
+  render: function PullQuoteRender({ review: id, html, note, link, linkLabel, byline }) {
+    const s = useSite();
+    const t = s.model.REVIEW_BY_ID[id];
+    const parts = byline === false ? [] : [
+      t && t.author ? `<span class="review-by">${esc(t.author)}</span>` : "",
+      note ? `<span>${esc(note)}</span>` : "",
+      link && linkLabel ? `<a href="${esc(link)}">${esc(linkLabel)}</a>` : "",
+    ].filter(Boolean);
+    const cap = parts.length ? `<span class="review-who">${parts.join('<span class="review-sep" aria-hidden="true"> · </span>')}</span>` : "";
+    return (
+      <figure className="review-feature pull-quote">
+        <H as="blockquote" html={html} />
+        {cap ? <H as="figcaption" html={cap} /> : null}
+      </figure>
+    );
+  },
+};
+
 const list = (v) => (Array.isArray(v) ? v : String(v || "").split(",")).map((x) => String(x).trim()).filter(Boolean);

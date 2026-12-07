@@ -3,9 +3,9 @@
 import { blockComponents } from "./blocks.jsx";
 import { components as sectionComponents } from "./sections.jsx";
 import { BlogPosts, CustomHtml, PageIndex, VideoIndex } from "./generated.jsx";
-import { ActReviews, Review, Reviews } from "./reviews.jsx";
+import { ActReviews, PullQuote, Review, Reviews } from "./reviews.jsx";
 
-export const blocks = { ...blockComponents, BlogPosts, PageIndex, Review };
+export const blocks = { ...blockComponents, BlogPosts, PageIndex, Review, PullQuote };
 export const sections = { ...sectionComponents, CustomHtml, VideoIndex, ActReviews, Reviews };
 export const registry = { ...sections, ...blocks };
 

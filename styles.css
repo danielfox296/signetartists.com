@@ -7900,3 +7900,38 @@ body {
 .def-list + h3 {
   margin-top: clamp(3rem, 2.5rem + 2vw, 4.5rem);
 }
+
+/* ---------------------------------------------- pull quote (2026-12-07)
+   A few words from a testimonial set large under a short red rule; when the
+   whole testimonial follows, it sits under a hairline in body type. */
+.pull-quote {
+  max-width: 52rem;
+}
+.pull-quote::before {
+  content: "";
+  display: block;
+  width: 3rem;
+  height: 2px;
+  margin-bottom: 1.75rem;
+  background: var(--red);
+}
+.pull-quote blockquote {
+  font-size: clamp(1.6rem, 1rem + 2vw, 2.6rem);
+  line-height: 1.22;
+}
+.pull-quote figcaption {
+  margin-top: 1.75rem;
+}
+.pull-quote + .review-pull {
+  max-width: 44rem;
+  margin-top: 2.75rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--rule);
+}
+.pull-quote + .review-pull blockquote {
+  font-family: inherit;
+  font-weight: 400;
+  font-size: 1.125rem;
+  line-height: 1.65;
+  color: var(--ink-soft);
+}

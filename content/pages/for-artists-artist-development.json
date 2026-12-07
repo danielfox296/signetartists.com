@@ -219,6 +219,33 @@
    }
   },
   {
+   "type": "Text",
+   "props": {
+    "id": "Text-900",
+    "band": "ruled",
+    "label": "What Jordan Lovinger says",
+    "blocks": [
+     {
+      "type": "PullQuote",
+      "props": {
+       "id": "PullQuote-901",
+       "review": "jordan-lovinger-2026-12",
+       "html": "“To get to the next level of my career and private events business I needed another level of professional assets but had no idea where to start.”",
+       "byline": false
+      }
+     },
+     {
+      "type": "Review",
+      "props": {
+       "id": "Review-902",
+       "review": "jordan-lovinger-2026-12",
+       "withAct": false
+      }
+     }
+    ]
+   }
+  },
+  {
    "type": "Rows",
    "props": {
     "id": "Rows-203",
