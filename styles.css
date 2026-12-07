@@ -7925,6 +7925,7 @@ body {
 .pull-quote + .review-pull {
   max-width: 44rem;
   margin-top: 2.75rem;
+  margin-left: 0;
   padding-top: 2rem;
   border-top: 1px solid var(--rule);
 }
