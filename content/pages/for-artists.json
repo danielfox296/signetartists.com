@@ -123,6 +123,38 @@
    }
   },
   {
+   "type": "Rows",
+   "props": {
+    "id": "Rows-120",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-121",
+       "title": "The Signet Artists Network",
+       "titleTag": "h2",
+       "titleClass": "h3",
+       "lede": "Play shows in Colorado and send us your music, and you're part of our community of musicians, with a profile page on our site and a graphic to share."
+      }
+     },
+     {
+      "type": "ButtonRow",
+      "props": {
+       "id": "ButtonRow-122",
+       "buttons": [
+        {
+         "label": "About the network",
+         "href": "/for-artists/network/",
+         "cls": "btn btn--outline"
+        }
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
    "type": "LogoStrip",
    "props": {
     "id": "LogoStrip-9",

@@ -247,6 +247,8 @@ export function makeSchema(m) {
     // A preferred vendor's page is about them, not us. Their node keeps the
     // @id their own site gives the business, so the two read as one entity.
     if (sc.vendor) pageEntity = { "@type": ["ProfessionalService", "Organization"], ...sc.vendor };
+    // A network member's page is about the artist; their node can carry its own @type (Person for a solo act).
+    if (sc.member) pageEntity = { "@type": "MusicGroup", ...sc.member };
     if (pageEntity) {
       graph.push(pageEntity);
       webpage.about = { "@id": pageEntity["@id"] };
