@@ -1,0 +1,197 @@
+{
+ "root": {
+  "props": {
+   "path": "/for-artists/network/",
+   "title": "Signet Artists Network for Colorado Musicians",
+   "titleExact": true,
+   "description": "Colorado musicians who play shows and send Signet their music can join the Signet Artists Network, with a profile page on our site and a graphic to share.",
+   "breadcrumb": "Signet Artists Network",
+   "heroImage": "img/for-artists/studio-alti-34.jpg",
+   "ogImage": "img/for-artists/studio-alti-34.jpg",
+   "ogImageAlt": "Three musicians standing against a white wall with an electric guitar, drumsticks and an acoustic guitar."
+  }
+ },
+ "content": [
+  {
+   "type": "Intro",
+   "props": {
+    "id": "Intro-1",
+    "band": "top",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-1",
+       "eyebrow": "For Artists",
+       "slab": true,
+       "title": "The Signet Artists Network.",
+       "titleTag": "h1",
+       "titleClass": "h2 display",
+       "lede": "The Signet Artists Network is our community of musicians across Colorado, in every style. If you play shows here, send us your music, and we'd love to offer you a membership.",
+       "headingText": [
+        {
+         "html": "Most of what we do is book live music for weddings, private parties and corporate events. The network is how we stay connected with the musicians we hear from, and how we help people find you.",
+         "cls": "prose"
+        }
+       ],
+       "buttons": [
+        {
+         "label": "Send us your music",
+         "href": "mailto:hello@signetartists.com?subject=Signet%20Artists%20Network",
+         "cls": "btn"
+        }
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Rows",
+   "props": {
+    "id": "Rows-2",
+    "band": "sunk",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-2",
+       "title": "What members get",
+       "titleTag": "h2",
+       "titleClass": "h2"
+      }
+     },
+     {
+      "type": "DefRows",
+      "props": {
+       "id": "DefRows-2",
+       "cls": "def-list def-list--cards",
+       "rows": [
+        {
+         "term": "A profile page",
+         "text": "We write a page about your music on signetartists.com, with your photos, a video and a link to your own website. Share it anywhere, and people searching for you have one more place to find you."
+        },
+        {
+         "term": "A member graphic",
+         "text": "We make you a Signet Artists Network graphic sized for Instagram, so you can post that you're in."
+        },
+        {
+         "term": "First word on house acts",
+         "text": "When we put a house act together or need a sub for a gig, the network is where we look first."
+        }
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Rows",
+   "props": {
+    "id": "Rows-3",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-3",
+       "title": "How you join",
+       "titleTag": "h2",
+       "titleClass": "h2"
+      }
+     },
+     {
+      "type": "DefRows",
+      "props": {
+       "id": "DefRows-3",
+       "bare": true,
+       "cls": "def-list def-list--stack",
+       "rows": [
+        {
+         "term": "Send us your music",
+         "text": "Email us a live video, a link to your website or socials, and a few places you've played. A phone video from a show is fine."
+        },
+        {
+         "term": "We listen",
+         "text": "We go through everything you send, then write back and offer you a membership."
+        },
+        {
+         "term": "We build your page",
+         "text": "Once you say yes, we put your profile page together from your own site and socials, and send you the link and your member graphic. If there's a photo or video you'd love on it, just send it."
+        }
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Text",
+   "props": {
+    "id": "Text-4",
+    "band": "sunk",
+    "blocks": [
+     {
+      "type": "Title",
+      "props": {
+       "id": "Title-4",
+       "html": "Playing events with Signet",
+       "tag": "h2",
+       "cls": "h3"
+      }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-4a",
+       "cls": "prose",
+       "html": "Some members go on to play events with us, in a house act or as a featured act. A house act is a band we put together for an event from players we know. A featured act is your own act, under your own name, on our roster. The two count the same with us."
+      }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-4b",
+       "cls": "prose",
+       "html": "To play events with your own act, take a look at <a href=\"/for-artists/join/\">what we look for in an act</a>."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "CallToAction",
+   "props": {
+    "id": "CallToAction-5",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "CloseRow",
+      "props": {
+       "id": "CloseRow-5",
+       "boxed": true,
+       "boxStyle": "max-width: 32rem;",
+       "title": "Want to join?",
+       "lede": "Send us a live video, a link to your music and a few places you've played. We'll write back about a membership.",
+       "buttons": [
+        {
+         "label": "Send us your music",
+         "href": "mailto:hello@signetartists.com?subject=Signet%20Artists%20Network",
+         "cls": "btn"
+        }
+       ]
+      }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-5",
+       "cls": "note",
+       "html": "You can also email us at <a href=\"mailto:hello@signetartists.com\">hello@signetartists.com</a>."
+      }
+     }
+    ]
+   }
+  }
+ ]
+}
