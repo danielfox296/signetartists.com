@@ -1,0 +1,216 @@
+{
+ "root": {
+  "props": {
+   "path": "/preferred-vendors/woody-creek-distillers/",
+   "title": "Woody Creek Distillers: Airstream Bar for Weddings in the Roaring Fork Valley",
+   "description": "Woody Creek Distillers brings its mobile Airstream bar to weddings in the Roaring Fork Valley, with TIPS-certified bartenders and cocktails made with spirits from its Basalt distillery.",
+   "titleExact": true,
+   "nav": "planners",
+   "breadcrumb": "Woody Creek Distillers",
+   "schema": {
+    "vendor": {
+     "@id": "https://woodycreekdistillers.com/#organization",
+     "name": "Woody Creek Distillers",
+     "url": "https://woodycreekdistillers.com/",
+     "description": "Woody Creek Distillers is a craft distillery in Basalt, Colorado, with a mobile Airstream bar for weddings and private events.",
+     "foundingDate": "2012",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "60 Sunset Drive",
+      "addressLocality": "Basalt",
+      "addressRegion": "CO",
+      "postalCode": "81621",
+      "addressCountry": "US"
+     },
+     "areaServed": [
+      {
+       "@type": "Place",
+       "name": "Roaring Fork Valley"
+      },
+      {
+       "@type": "Place",
+       "name": "Colorado"
+      }
+     ],
+     "knowsAbout": [
+      "Mobile bar service",
+      "Craft cocktails",
+      "Bourbon",
+      "Gin",
+      "Vodka"
+     ],
+     "sameAs": [
+      "https://www.instagram.com/woodycreekdistillers",
+      "https://www.facebook.com/WoodyCreekDistillers/"
+     ]
+    }
+   },
+   "heroImage": "none"
+  }
+ },
+ "content": [
+  {
+   "type": "Intro",
+   "props": {
+    "id": "Intro-1",
+    "band": "top",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-1",
+       "eyebrow": "On our Preferred Vendor List",
+       "slab": true,
+       "title": "Woody Creek Distillers: an Airstream bar for your wedding.",
+       "titleTag": "h1",
+       "titleClass": "h2 display",
+       "lede": "<a href=\"https://woodycreekdistillers.com/offsite-events/\" target=\"_blank\" rel=\"noopener\">Woody Creek Distillers</a> brings their Airstream bar to your reception and serves cocktails made with spirits from their own distillery.",
+       "headingText": [
+        {
+         "html": "Woody Creek Distillers has been making spirits in Basalt, just outside Aspen, since 2012. Their Airstream bar brings the bar, the bartenders and the cocktail know-how to your wedding."
+        }
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Rows",
+   "props": {
+    "id": "Rows-2",
+    "band": "sunk",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-2",
+       "title": "Woody Creek Distillers at a glance",
+       "titleTag": "h2",
+       "titleClass": "h2"
+      }
+     },
+     {
+      "type": "DefRows",
+      "props": {
+       "id": "DefRows-2",
+       "cls": "def-list def-list--cards",
+       "rows": [
+        {
+         "term": "What they bring",
+         "text": "The Airstream bar, TIPS-certified bartenders, ice, mixers and garnishes, and setup and breakdown."
+        },
+        {
+         "term": "The drinks",
+         "text": "You supply the alcohol, and it has to include Woody Creek spirits. They help you plan the menu with a custom cocktail consultation."
+        },
+        {
+         "term": "Where they work",
+         "text": "They’re based in Basalt, and the Airstream serves weddings in the Roaring Fork Valley."
+        },
+        {
+         "term": "Their packages",
+         "text": "Service runs four hours, and most couples customize their package to fit the day."
+        }
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Text",
+   "props": {
+    "id": "Text-3",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "Title",
+      "props": {
+       "id": "Title-3",
+       "html": "A distillery bar at your reception",
+       "tag": "h2",
+       "cls": "h3"
+      }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-3a",
+       "cls": "prose",
+       "html": "Woody Creek makes its spirits start to finish in Basalt, and nearly all of the ingredients are grown in Colorado, within 250 miles of the distillery. The lineup includes a straight bourbon, a rye whiskey, gins and a 100% potato vodka."
+      }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-3b",
+       "cls": "prose",
+       "html": "The Airstream is a full bar on wheels. Their team helps you build a cocktail menu around their spirits, then sets up, serves drinks for four hours and packs everything away when the night is over."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Text",
+   "props": {
+    "id": "Text-4",
+    "band": "sunk",
+    "blocks": [
+     {
+      "type": "Title",
+      "props": {
+       "id": "Title-4",
+       "html": "Checking your date",
+       "tag": "h2",
+       "cls": "h3"
+      }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-4a",
+       "cls": "prose",
+       "html": "To check your date, use the inquiry form on their <a href=\"https://woodycreekdistillers.com/offsite-events/\" target=\"_blank\" rel=\"noopener\">private and offsite events page</a>. Share your date, where the wedding is and how many guests you expect, and they’ll get back to you within a couple of business days."
+      }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-4b",
+       "cls": "prose",
+       "html": "You can see the Airstream and their cocktails on <a href=\"https://www.instagram.com/woodycreekdistillers\" target=\"_blank\" rel=\"noopener\">Instagram</a>."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "CallToAction",
+   "props": {
+    "id": "CallToAction-5",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "CloseRow",
+      "props": {
+       "id": "CloseRow-5",
+       "boxed": true,
+       "boxStyle": "max-width: 32rem;",
+       "buttons": [
+        {
+         "label": "Check a Date",
+         "href": "/contact/",
+         "cls": "btn"
+        }
+       ],
+       "title": "Need live music for your wedding, too?",
+       "lede": "From the ceremony to the dance floor, we book live music all over Colorado. Take a look at <a href=\"/weddings/\">live music for your wedding</a>, or just send us your date."
+      }
+     }
+    ]
+   }
+  }
+ ]
+}
