@@ -74,6 +74,11 @@
       "ask": "Need someone to feed your guests? Let us know, and we’ll suggest a caterer."
      },
      {
+      "id": "bar",
+      "label": "Bar service",
+      "ask": "Want a bar at your wedding? Let us know, and we’ll point you to a bartending service."
+     },
+     {
       "id": "cakes",
       "label": "Cakes and desserts",
       "ask": "Need a wedding cake or a dessert table? Let us know, and we’ll point you to a baker."
@@ -163,6 +168,16 @@
       "note": "Bryonna’s Denver cake studio makes minimalist wedding cakes with a modern edge, plus cupcakes, mini cupcakes and jar cupcakes. Vegan and gluten-free versions are available for most flavors.",
       "image": "/img/vendors/flick-of-the-whisk/black-cake-roses-close.jpg",
       "imageAlt": "A dark textured two-tier cake surrounded by red, pink and white roses on tall stems."
+     },
+     {
+      "name": "Woody Creek Distillers",
+      "url": "https://woodycreekdistillers.com/offsite-events/",
+      "location": "Basalt",
+      "category": "bar",
+      "page": "/preferred-vendors/woody-creek-distillers/",
+      "note": "A Basalt distillery with a mobile Airstream bar. They bring TIPS-certified bartenders and help you build a cocktail menu around their own spirits.",
+      "image": "/img/vendors/woody-creek-distillers/airstream-side-bottles.jpg",
+      "imageAlt": "The copper-colored Airstream bar with its serving window open and bottles on the counter."
      }
     ],
     "_file": "02-list.html"
