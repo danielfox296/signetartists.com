@@ -2,8 +2,8 @@
  "root": {
   "props": {
    "path": "/preferred-vendors/woody-creek-distillers/",
-   "title": "Woody Creek Distillers: Airstream Bar for Weddings in the Roaring Fork Valley",
-   "description": "Woody Creek Distillers brings its mobile Airstream bar to weddings in the Roaring Fork Valley, with TIPS-certified bartenders and cocktails made with spirits from its Basalt distillery.",
+   "title": "Woody Creek Distillers: Airstream Wedding Bar, Basalt",
+   "description": "Woody Creek Distillers brings their Airstream bar to weddings in the Roaring Fork Valley, with TIPS-certified bartenders and cocktails made with their own spirits.",
    "titleExact": true,
    "nav": "planners",
    "breadcrumb": "Woody Creek Distillers",
@@ -45,7 +45,9 @@
      ]
     }
    },
-   "heroImage": "none"
+   "heroImage": "img/vendors/woody-creek-distillers/airstream-bar-window-open.jpg",
+   "ogImage": "img/vendors/woody-creek-distillers/airstream-bar-window-open.jpg",
+   "ogImageAlt": "A copper-colored Airstream trailer with its bar window open, a Woody Creek Distillers sign on top and bottles lined up on the counter."
   }
  },
  "content": [
@@ -147,6 +149,53 @@
        "id": "Paragraph-3b",
        "cls": "prose",
        "html": "The Airstream is a full bar on wheels. Their team helps you build a cocktail menu around their spirits, then sets up, serves drinks for four hours and packs everything away when the night is over."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Images",
+   "props": {
+    "id": "Images-6",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-6",
+       "title": "The Woody Creek Airstream",
+       "titleTag": "h2",
+       "titleClass": "h2"
+      }
+     },
+     {
+      "type": "MediaGrid",
+      "props": {
+       "id": "MediaGrid-6",
+       "single": false,
+       "images": [
+        {
+         "src": "/img/vendors/woody-creek-distillers/airstream-side-bottles.jpg",
+         "alt": "The copper-colored Airstream bar from the side, with its serving window open and bottles on the counter.",
+         "loading": "lazy",
+         "decoding": "async"
+        },
+        {
+         "src": "/img/vendors/woody-creek-distillers/airstream-rear-logo.jpg",
+         "alt": "The back of the Airstream with the Woody Creek Distillers name painted on its side.",
+         "loading": "lazy",
+         "decoding": "async"
+        }
+       ]
+      }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-6",
+       "cls": "note note--small",
+       "html": "The photographs on this page come from Woody Creek Distillers."
       }
      }
     ]
