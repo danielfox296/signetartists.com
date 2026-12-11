@@ -17,6 +17,7 @@ export const pageRootFields = {
   ogImage: text("Share image"),
   ogImageAlt: text("Share image description"),
   schemaArticle: { type: "select", label: "Article schema", options: [{ label: "Off", value: "off" }, { label: "On", value: "on" }] },
+  layout: { type: "select", label: "Layout", options: [{ label: "Site", value: "" }, { label: "Focus (no header or footer)", value: "focus" }] },
 };
 
 export const pageComponents = registry;
@@ -24,10 +25,10 @@ export const pageComponents = registry;
 export const pageConfig = {
   root: {
     fields: pageRootFields,
-    render: function PageRoot({ children, nav, path }) {
+    render: function PageRoot({ children, nav, path, layout }) {
       const s = useSite();
       return (
-        <Body nav={nav} trail={s && s.trail} output={s ? s.output : "index.html"} hubs={s ? s.hubs : new Set()} indexed={s ? s.indexed : false}>
+        <Body nav={nav} trail={s && s.trail} output={s ? s.output : "index.html"} hubs={s ? s.hubs : new Set()} indexed={s ? s.indexed : false} focus={layout === "focus"}>
           {children}
         </Body>
       );
