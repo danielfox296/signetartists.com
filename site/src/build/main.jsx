@@ -311,20 +311,20 @@ export function buildSite(c, out) {
     return { url: shared || url, w, h, alt };
   };
 
-  const page = ({ output, prefix, nav, trail, indexed, content, ctxExtra, title, description, robots, ogType, ogImage, ogAlt, headExtra, schema, first }) => {
+  const page = ({ output, prefix, nav, trail, indexed, focus, content, ctxExtra, title, description, robots, ogType, ogImage, ogAlt, headExtra, schema, first }) => {
     const ctx = { ...base, prefix, output, url: "/" + output.replace("index.html", ""), trail, indexed, raw: [], ...ctxExtra };
     let body = renderStatic(
-      <Body nav={nav} trail={trail} output={output} hubs={hubs} indexed={indexed}>
+      <Body nav={nav} trail={trail} output={output} hubs={hubs} indexed={indexed} focus={focus}>
         {content}
       </Body>,
       ctx
     );
     if (first) body = hero(body);
     body = hubOnce(body);
-    if (m.site.crispId) body = chatButtons(body);
+    if (m.site.crispId && !focus) body = chatButtons(body);
     const canonical = m.canonicalFor(output);
     const ogMeta = shareImageMeta(ogImage, body, ogAlt);
-    const h = head({ site: headSite, title, description, robots, canonical, prefix, ogType, ogImage: ogMeta.url || ogImage, ogMeta, headExtra, schema: schema + (trail ? S.breadcrumbSchema(trail) : "") });
+    const h = head({ site: focus ? { ...headSite, crispId: "" } : headSite, title, description, robots, canonical, prefix, ogType, ogImage: ogMeta.url || ogImage, ogMeta, headExtra, schema: schema + (trail ? S.breadcrumbSchema(trail) : "") });
     write(output, withPolicy(photoFocus(m, document(h, body))));
   };
 
@@ -350,6 +350,7 @@ export function buildSite(c, out) {
       nav: p.nav || "",
       trail,
       indexed,
+      focus: p.layout === "focus",
       content: m.pageSections(doc).map((x) => <Section key={x.props.id} c={x} />),
       ctxExtra: { page: doc },
       title: brandTitle(p.title, p.titleExact),

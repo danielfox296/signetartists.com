@@ -161,7 +161,16 @@ export function Below({ output, hubs }) {
 }
 
 // The whole <body>: header, main and footer. Their behaviour is in page.js.
-export function Body({ nav, trail, output, hubs, indexed, children }) {
+// A page set to the focus layout draws its main alone, with no header,
+// footer or links out.
+export function Body({ nav, trail, output, hubs, indexed, focus, children }) {
+  if (focus) {
+    return (
+      <main id="main" tabIndex={-1} className="main--focus">
+        {children}
+      </main>
+    );
+  }
   return (
     <>
       <Header nav={nav} />
