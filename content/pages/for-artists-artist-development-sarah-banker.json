@@ -96,7 +96,7 @@
    }
   },
   {
-   "type": "Rows",
+   "type": "Images",
    "props": {
     "id": "Rows-507",
     "band": "sunk",
@@ -107,7 +107,7 @@
        "id": "Heading-506",
        "titleTag": "h2",
        "titleClass": "h2",
-       "eyebrow": "The starting point",
+       "eyebrow": "Before and after",
        "title": "From pop songwriting toward jazz",
        "lede": "Sarah came from the pop and songwriter world. Her songs came first, and she didn't put much value on presentation.",
        "headingText": [
@@ -118,6 +118,32 @@
         {
          "html": "She also knew how she wanted to look: flowy and feminine, and true to her values. Our job was to show people the same artist in photos and video that they hear in her songs.",
          "cls": "prose"
+        }
+       ]
+      }
+     },
+     {
+      "type": "MediaGrid",
+      "props": {
+       "id": "MediaGrid-530",
+       "tall": true,
+       "single": false,
+       "images": [
+        {
+         "src": "/img/for-artists/sarah-banker-before.jpg",
+         "alt": "Sarah Banker singing and playing ukulele on a small stage in front of a painted backdrop",
+         "width": "529",
+         "height": "705",
+         "loading": "lazy",
+         "caption": "<strong>Before:</strong> a gig photo from Sep 4, 2022."
+        },
+        {
+         "src": "/img/for-artists/studio-alti-29.jpg",
+         "alt": "Sarah Banker in a green dress jumping barefoot against a white backdrop",
+         "width": "1335",
+         "height": "2000",
+         "loading": "lazy",
+         "caption": "<strong>After:</strong> on white, from our photo shoot."
         }
        ]
       }
