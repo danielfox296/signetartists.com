@@ -45,10 +45,10 @@
        "title": "Live music for a Breckenridge wedding.",
        "titleTag": "h1",
        "titleClass": "h2 display",
-       "lede": "Breckenridge is an easy drive up from Denver, and it’s high enough that it still feels like you’ve gone somewhere. If you’re getting married there, we’d love to help with the music. We can bring a guitarist for the ceremony, a duo for cocktails, and a band or a DJ for the dancing.",
+       "lede": "Breckenridge is close enough to Denver for an easy trip, and it still feels like the mountains. If you’re getting married there, we’d love to help with the music.",
        "headingText": [
         {
-         "html": "Book us for the ceremony, the reception or your whole <a href=\"/weddings/\">wedding</a> day. Either way, one person at Signet will look after you from your first email."
+         "html": "Book us for the ceremony, the reception or the whole <a href=\"/weddings/\">wedding</a> day. You’ll have a single point of contact for all of it."
         }
        ],
        "buttons": [
@@ -75,7 +75,7 @@
   {
    "type": "Videos",
    "props": {
-    "id": "Videos-5",
+    "id": "Videos-6",
     "band": "sunk",
     "blocks": [
      {
@@ -84,8 +84,8 @@
        "id": "Heading-3",
        "titleTag": "h2",
        "titleClass": "h2",
-       "eyebrow": "Video clips",
        "title": "Hear a singer and guitarist at a cocktail hour",
+       "eyebrow": "Video Clips",
        "lede": "Here’s Tejas Singh playing Thirty Days at a wedding cocktail hour."
       }
      },
@@ -107,7 +107,7 @@
      {
       "type": "MediaGrid",
       "props": {
-       "id": "MediaGrid-photo",
+       "id": "MediaGrid-5",
        "images": [
         {
          "src": "/img/acts/medina-patio.jpg",
@@ -125,36 +125,34 @@
   {
    "type": "Rows",
    "props": {
-    "id": "Rows-8",
+    "id": "Rows-9",
     "band": "ruled",
     "blocks": [
      {
       "type": "Heading",
       "props": {
-       "id": "Heading-6",
+       "id": "Heading-7",
        "titleTag": "h2",
        "titleClass": "h2",
-       "eyebrow": "Wedding day music",
-       "title": "Music for each part of a Breckenridge wedding day.",
-       "lede": ""
+       "title": "Wedding day music in Breckenridge"
       }
      },
      {
       "type": "DefRows",
       "props": {
-       "id": "DefRows-7",
+       "id": "DefRows-8",
        "rows": [
         {
          "term": "<a href=\"/weddings/ceremony/\">The ceremony</a>",
-         "text": "A guitarist can play acoustic, jazz or Spanish guitar while your guests find their seats and as you walk down the aisle. For an outdoor ceremony, we can bring a small sound system that runs on batteries, with a microphone for your officiant."
+         "text": "A guitarist can play your ceremony on acoustic or Spanish guitar. For an outdoor ceremony, we can bring a small sound system and a microphone for your officiant."
         },
         {
          "term": "<a href=\"/weddings/cocktail-hour/\">The cocktail hour</a>",
-         "text": "An <a href=\"/ensembles/acoustic-duo/\">acoustic duo</a> or a <a href=\"/ensembles/jazz-duo-trio/\">jazz duo</a> can play while everyone gets a drink and catches up. Both are easy to talk over."
+         "text": "An <a href=\"/ensembles/acoustic-duo/\">acoustic duo</a> or a <a href=\"/ensembles/jazz-duo-trio/\">jazz duo</a> is a lovely choice for the cocktail hour, because both are easy to talk over."
         },
         {
          "term": "The reception",
-         "text": "<a href=\"/artists/tejas-singh/\">Tejas Singh</a> can start as a duo at dinner and finish as a quartet on the dance floor, so you keep one band all evening. If your crowd grew up on Pat Benatar, No Doubt and Nirvana, <a href=\"/artists/quadrasonic/\">Quadrasonic</a> is a hard-hitting rock band. We can bring a <a href=\"/ensembles/dj/\">DJ</a>, too."
+         "text": "Want one band for the whole evening? <a href=\"/artists/tejas-singh/\">Tejas Singh</a> can start as a duo and finish as a quartet. <a href=\"/artists/quadrasonic/\">Quadrasonic</a> is a rock band that plays Pat Benatar, No Doubt and Nirvana, and it’s a great choice if that’s what your crowd grew up on. We can bring a <a href=\"/ensembles/dj/\">DJ</a>, too."
         }
        ],
        "cls": "def-list def-list--stack"
@@ -166,68 +164,32 @@
   {
    "type": "Text",
    "props": {
-    "id": "Text-12",
+    "id": "Text-13",
     "band": "sunk",
     "blocks": [
      {
       "type": "Heading",
       "props": {
-       "id": "Heading-9",
+       "id": "Heading-10",
        "titleTag": "h2",
        "titleClass": "h2",
-       "eyebrow": "The venues",
        "title": "Wedding music at Breckenridge’s lodges and resorts"
       }
      },
      {
       "type": "Paragraph",
       "props": {
-       "id": "Paragraph-10",
-       "html": "The Lodge at Breckenridge sits on a ridge above town. Beaver Run Resort and Gravity Haus are at the base of the mountain, and both are great for a ballroom reception with a band.",
-       "cls": "prose"
-      }
-     },
-     {
-      "type": "Paragraph",
-      "props": {
        "id": "Paragraph-11",
-       "html": "Ten Mile Station is partway up the mountain, and we can play there as well. We’ll work out with the venue how the gear gets up there. Planning a rehearsal dinner? The Breckenridge Distillery hosts dinners at the north end of town, and a jazz duo is a lovely fit for one.",
-       "cls": "prose"
-      }
-     }
-    ]
-   }
-  },
-  {
-   "type": "Text",
-   "props": {
-    "id": "Text-17",
-    "band": "ruled",
-    "blocks": [
-     {
-      "type": "Heading",
-      "props": {
-       "id": "Heading-13",
-       "titleTag": "h2",
-       "titleClass": "h2",
-       "eyebrow": "Outdoors",
-       "title": "Planning an outdoor wedding in Breckenridge"
-      }
-     },
-     {
-      "type": "Paragraph",
-      "props": {
-       "id": "Paragraph-15",
-       "html": "The weather can change quickly in the mountains, in summer and in fall. For anything outdoors, the musicians will need a dry, level spot under cover, and we’ll plan an indoor backup with your venue.",
+       "html": "Beaver Run Resort and Gravity Haus are both great for a ballroom reception with a band, and we can play at Ten Mile Station and The Lodge at Breckenridge, too. Planning a rehearsal dinner? The Breckenridge Distillery hosts dinners, and a jazz duo is a lovely fit for one.",
        "cls": "prose"
       }
      },
      {
       "type": "Paragraph",
       "props": {
-       "id": "Paragraph-16",
-       "html": "Each mountain town has its own rules on outdoor sound. Learn more on our <a href=\"/planners/mountain/\">mountain venues page</a>. Getting married farther west? Take a look at our <a href=\"/weddings/vail/\">Vail</a> and <a href=\"/weddings/aspen/\">Aspen</a> wedding pages. Bringing a company group up? Check out our <a href=\"/corporate/retreats/breckenridge/\">Breckenridge retreats page</a>.",
-       "cls": "note"
+       "id": "Paragraph-12",
+       "html": "Getting married outdoors? Let us know, and we’ll plan for the weather with your venue.",
+       "cls": "prose"
       }
      }
     ]
@@ -239,55 +201,38 @@
     "id": "Reviews-testimonials",
     "band": "ruled",
     "title": "What clients say",
-    "occasions": "wedding",
     "limit": 4,
-    "show": 4
+    "show": 4,
+    "ids": "michelle-stephanie-f,savannah-h,colleen-s-2022-09"
    }
   },
   {
    "type": "Questions",
    "props": {
-    "id": "Questions-20",
+    "id": "Questions-16",
     "band": "sunk",
     "blocks": [
      {
-      "type": "Heading",
+      "type": "Title",
       "props": {
-       "id": "Heading-18",
-       "titleTag": "h2",
-       "titleClass": "h2",
-       "eyebrow": "Questions",
-       "title": "What couples ask about wedding music in Breckenridge"
-      }
-     },
-     {
-      "type": "Paragraph",
-      "props": {
-       "id": "Paragraph-tech",
-       "html": "If your venue asks about stage sizes or power, our <a href=\"/planners/technical/\">technical page</a> has the details.",
-       "cls": "note"
+       "id": "Title-14",
+       "html": "Breckenridge wedding music questions",
+       "tag": "h2",
+       "cls": "h3"
       }
      },
      {
       "type": "Faq",
       "props": {
-       "id": "Faq-19",
+       "id": "Faq-15",
        "items": [
         {
-         "q": "Do you play weddings in Breckenridge?",
-         "a": "Yes. We’re based in Denver, and we bring musicians up to Breckenridge for weddings."
-        },
-        {
          "q": "Do you charge for travel to Breckenridge?",
-         "a": "Yes, there’s a charge for the drive up I-70 for the musicians and their gear, and we’ll include it in your total when we reply with costs."
+         "a": "Yes, and we’ll include it in your total."
         },
         {
          "q": "Can a band play outdoors in Breckenridge?",
-         "a": "Often, yes. It depends on your venue and the town’s sound rules, so we’ll check both before we suggest a band for an outdoor reception. A ceremony guitarist or a cocktail hour duo is rarely an issue."
-        },
-        {
-         "q": "How far ahead should we book wedding musicians in Breckenridge?",
-         "a": "Whenever you’re ready. Just send us your date and your venue, and we’ll let you know what we can do."
+         "a": "Often, yes. It depends on your venue and the town’s sound rules, so we’ll check both before we suggest a band for an outdoor reception. A ceremony guitarist or a cocktail hour duo is usually fine. Learn more on our <a href=\"/planners/mountain/\">mountain venues page</a>."
         }
        ],
        "schema": true
@@ -299,13 +244,13 @@
   {
    "type": "CallToAction",
    "props": {
-    "id": "CallToAction-22",
+    "id": "CallToAction-18",
     "band": "ruled",
     "blocks": [
      {
       "type": "CloseRow",
       "props": {
-       "id": "CloseRow-21",
+       "id": "CloseRow-17",
        "buttons": [
         {
          "label": "Check a Date",
@@ -316,7 +261,7 @@
        "boxed": true,
        "boxStyle": "max-width: 32rem;",
        "title": "Send us your date and your Breckenridge venue, and we’ll suggest the music for each part of the day.",
-       "lede": "From one guitarist to a full band, we’ll bring a sound system that’s the right size for your venue."
+       "lede": "We’d love to hear what you have in mind."
       }
      }
     ]
