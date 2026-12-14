@@ -47,6 +47,16 @@ export function makeSchema(m) {
       founder: biz.founder,
       knowsAbout: biz.knowsAbout,
     };
+    const services = biz.services || [];
+    if (services.length)
+      node.hasOfferCatalog = {
+        "@type": "OfferCatalog",
+        name: "Live music for events",
+        itemListElement: services.map((v) => ({
+          "@type": "Offer",
+          itemOffered: { "@type": "Service", name: v.name, url: `${SITE_URL}${v.url}`, provider: { "@id": `${SITE_URL}/#business` } },
+        })),
+      };
     const maps = (brand.sameAs || []).filter((u) => u.includes("maps.google.com"));
     if (maps.length) node.hasMap = maps[0];
     if (brand.sameAs && brand.sameAs.length) node.sameAs = brand.sameAs;
@@ -269,7 +279,7 @@ export function makeSchema(m) {
   const kindSchema = (doc) => {
     const kind = doc.root.props.schemaKind;
     const faqs = pageFaqs(doc);
-    if (kind === "organization") return { "@context": "https://schema.org", "@graph": [localBusinessNode(), websiteNode()] };
+    if (kind === "organization") return { "@context": "https://schema.org", "@graph": [localBusinessNode(), websiteNode(), ...(faqs.length ? [faqPage(faqs)] : [])] };
     if (kind === "faq" || kind === "plannerfaq") {
       const p = doc.root.props;
       const canonical = `${SITE_URL}${p.path}`;
