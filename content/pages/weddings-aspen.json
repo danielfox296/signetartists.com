@@ -1,0 +1,302 @@
+{
+ "root": {
+  "props": {
+   "path": "/weddings/aspen/",
+   "heroImage": "img/acts/flamenco-colonnade.jpg",
+   "title": "Wedding music in Aspen: ceremony guitarist, duo, band and DJ",
+   "description": "Getting married in Aspen? We can bring a guitarist for the ceremony, a duo for the cocktail hour and a band or DJ for the reception, and plan the drive.",
+   "titleExact": true,
+   "ogImage": "img/acts/flamenco-colonnade.jpg",
+   "ogImageAlt": "A guitarist in a white shirt seated on a stool under a pergola, playing a nylon-string guitar between white columns.",
+   "nav": "weddings",
+   "breadcrumb": "Aspen",
+   "schema": {
+    "service": {
+     "name": "Wedding music in Aspen",
+     "serviceType": "Live music for weddings in Aspen: ceremony guitarist, cocktail hour duo, band and DJ",
+     "description": "We bring live music to Aspen weddings from Denver, with an acoustic, jazz or Spanish guitarist for the ceremony, a jazz or acoustic duo for the cocktail hour, and a band or DJ for the reception.",
+     "areaServed": [
+      "Aspen"
+     ],
+     "configs": [
+      "solo",
+      "duo",
+      "trio",
+      "quartet",
+      "dj"
+     ]
+    }
+   }
+  }
+ },
+ "content": [
+  {
+   "type": "Intro",
+   "props": {
+    "id": "Intro-2",
+    "band": "top",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-1",
+       "eyebrow": "Aspen, Colorado",
+       "slab": true,
+       "title": "Live music for an Aspen wedding.",
+       "titleTag": "h1",
+       "titleClass": "h2 display",
+       "lede": "Aspen is a long way to ask everyone to come, and that’s part of what makes a wedding there such an occasion. We’d love to help with the music. We can bring a guitarist for your ceremony, a duo for cocktails, and a band or a DJ to get people dancing.",
+       "headingText": [
+        {
+         "html": "You can book us for one part of your <a href=\"/weddings/\">wedding</a> day or for all of it, and you’ll have one person at Signet to talk to the whole way through."
+        }
+       ],
+       "buttons": [
+        {
+         "label": "Check a Date",
+         "href": "/contact/",
+         "cls": "btn"
+        }
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Videos",
+   "props": {
+    "id": "Videos-5",
+    "band": "sunk",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-3",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "eyebrow": "Video clips",
+       "title": "Hear a wedding processional on Spanish guitar",
+       "lede": "Here’s Can’t Help Falling in Love on Spanish guitar, a lovely sound for a walk down the aisle."
+      }
+     },
+     {
+      "type": "VideoGrid",
+      "props": {
+       "id": "VideoGrid-4",
+       "videos": [
+        {
+         "kind": "iframe",
+         "src": "https://www.youtube-nocookie.com/embed/Ck7tQx7YIik?rel=0",
+         "title": "Spanish guitar playing Can’t Help Falling in Love for a wedding ceremony",
+         "loading": "lazy"
+        }
+       ],
+       "single": false
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Rows",
+   "props": {
+    "id": "Rows-8",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-6",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "eyebrow": "Wedding day music",
+       "title": "Music for the ceremony, the cocktail hour and the reception at an Aspen wedding.",
+       "lede": ""
+      }
+     },
+     {
+      "type": "DefRows",
+      "props": {
+       "id": "DefRows-7",
+       "rows": [
+        {
+         "term": "<a href=\"/weddings/ceremony/\">The ceremony</a>",
+         "text": "<a href=\"/ensembles/solo-guitarist/\">One guitarist</a> can play your ceremony on acoustic, jazz or <a href=\"/ensembles/spanish-guitarist/\">Spanish guitar</a>. We can also bring a small sound system for your officiant’s microphone, if you’d like one."
+        },
+        {
+         "term": "<a href=\"/weddings/cocktail-hour/\">The cocktail hour</a>",
+         "text": "A <a href=\"/ensembles/jazz-duo-trio/\">jazz duo</a> of upright bass and guitar or an <a href=\"/ensembles/acoustic-duo/\">acoustic duo</a> is a lovely choice for cocktails, because it’s easy to talk over. If cocktails are outside, we’ll work out a way to move indoors ahead of time, in case the weather turns."
+        },
+        {
+         "term": "The reception",
+         "text": "Our <a href=\"/ensembles/soul-band/\">Soul and R&amp;B Band</a> can play Stevie Wonder, Aretha Franklin and the Motown songbook when it’s time to dance, and a <a href=\"/ensembles/dj/\">DJ</a> can keep it going to the last song. Want one act for the whole evening? <a href=\"/artists/tejas-singh/\">Tejas Singh</a> can start as a duo and finish as a quartet."
+        }
+       ],
+       "cls": "def-list def-list--stack"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Text",
+   "props": {
+    "id": "Text-12",
+    "band": "sunk",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-9",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "eyebrow": "The venues",
+       "title": "Wedding music at Aspen’s hotels and venues"
+      }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-10",
+       "html": "The Little Nell sits at the base of Aspen Mountain, and the Hotel Jerome is right in the center of town. Both are lovely places for a ceremony guitarist or a duo at cocktails. If you’re planning a bigger reception, the St. Regis Aspen has a ballroom, which is a great fit for a full band.",
+       "cls": "prose"
+      }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-11",
+       "html": "Aspen Meadows is a campus, so there’s space to spread your wedding day across one property. The Limelight is a more casual choice if you’re planning a welcome party the night before.",
+       "cls": "prose"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Text",
+   "props": {
+    "id": "Text-17",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-13",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "eyebrow": "Getting to Aspen",
+       "title": "Travel, lodging and altitude at an Aspen wedding"
+      }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-14",
+       "html": "Aspen is one of the farther resort towns from Denver, so the musicians stay the night in town. We’ll talk through the drive and the lodging with you when you send your date. Independence Pass closes for the winter, so from late fall through spring the drive goes the long way around through Glenwood Springs, and we’ll leave extra time for winter roads.",
+       "cls": "prose"
+      }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-15",
+       "html": "Aspen sits at about 7,900 feet. Guitars and basses drift out of tune faster in the thin, dry air, and singers tire sooner, so we plan a longer sound check than we would in Denver.",
+       "cls": "prose"
+      }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-16",
+       "html": "Sound rules are different in each mountain town. Learn more on our <a href=\"/planners/mountain/\">mountain venues page</a>, and we’ll check the current rule with your venue. Planning something closer to Denver? Take a look at our <a href=\"/weddings/vail/\">Vail</a> and <a href=\"/weddings/breckenridge/\">Breckenridge</a> wedding pages. Bringing a company group to Aspen? Check out our <a href=\"/corporate/retreats/aspen/\">Aspen retreats page</a>.",
+       "cls": "note"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Reviews",
+   "props": {
+    "id": "Reviews-testimonials",
+    "band": "ruled",
+    "title": "What clients say",
+    "occasions": "wedding",
+    "limit": 4,
+    "show": 4
+   }
+  },
+  {
+   "type": "Questions",
+   "props": {
+    "id": "Questions-20",
+    "band": "sunk",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-18",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "eyebrow": "Questions",
+       "title": "What couples ask about wedding music in Aspen"
+      }
+     },
+     {
+      "type": "Faq",
+      "props": {
+       "id": "Faq-19",
+       "items": [
+        {
+         "q": "Do you play weddings in Aspen?",
+         "a": "Yes. We’re based in Denver, and we’re happy to bring musicians to Aspen."
+        },
+        {
+         "q": "Do you charge for travel to Aspen?",
+         "a": "Yes. Aspen is far enough from Denver that the musicians stay overnight, so there’s a charge for the drive and for a night’s lodging. We’ll include both in your total when we reply with costs."
+        },
+        {
+         "q": "Can the same musicians play the ceremony and the cocktail hour?",
+         "a": "Yes. A duo can play your processional and then move over to the cocktail hour, which means one less act to bring up the mountain."
+        },
+        {
+         "q": "How far ahead should we book wedding musicians in Aspen?",
+         "a": "Whenever you’re ready. Since we’ll be booking the musicians’ lodging too, your date is the first thing we’ll ask for."
+        }
+       ],
+       "schema": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "CallToAction",
+   "props": {
+    "id": "CallToAction-22",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "CloseRow",
+      "props": {
+       "id": "CloseRow-21",
+       "buttons": [
+        {
+         "label": "Check a Date",
+         "href": "/contact/",
+         "cls": "btn"
+        }
+       ],
+       "boxed": true,
+       "boxStyle": "max-width: 32rem;",
+       "title": "Send us your date and your Aspen venue, and we’ll help you plan the music.",
+       "lede": "We can bring anything from one guitarist to a full band, with a sound system that suits your venue."
+      }
+     }
+    ]
+   }
+  }
+ ]
+}

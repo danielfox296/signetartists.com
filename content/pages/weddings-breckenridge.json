@@ -1,0 +1,302 @@
+{
+ "root": {
+  "props": {
+   "path": "/weddings/breckenridge/",
+   "heroImage": "img/acts/tejas-fire-escape.jpg",
+   "title": "Wedding music in Breckenridge: guitarist, duo, band and DJ",
+   "description": "Planning a Breckenridge wedding? We can bring a guitarist for the ceremony, a duo for the cocktail hour, and a band or DJ for a lodge or resort reception.",
+   "titleExact": true,
+   "ogImage": "img/acts/tejas-fire-escape.jpg",
+   "ogImageAlt": "Tejas Singh playing an acoustic guitar on a fire escape, in black and white.",
+   "nav": "weddings",
+   "breadcrumb": "Breckenridge",
+   "schema": {
+    "service": {
+     "name": "Wedding music in Breckenridge",
+     "serviceType": "Live music for weddings in Breckenridge: ceremony guitarist, cocktail hour duo, band and DJ",
+     "description": "We bring live music to Breckenridge weddings from Denver, with a guitarist for the ceremony, an acoustic or jazz duo for the cocktail hour, and a band or DJ for the reception.",
+     "areaServed": [
+      "Breckenridge"
+     ],
+     "configs": [
+      "solo",
+      "duo",
+      "trio",
+      "quartet",
+      "dj"
+     ]
+    }
+   }
+  }
+ },
+ "content": [
+  {
+   "type": "Intro",
+   "props": {
+    "id": "Intro-2",
+    "band": "top",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-1",
+       "eyebrow": "Breckenridge, Colorado",
+       "slab": true,
+       "title": "Live music for a Breckenridge wedding.",
+       "titleTag": "h1",
+       "titleClass": "h2 display",
+       "lede": "Breckenridge is an easy drive up from Denver, and it’s high enough that it still feels like you’ve gone somewhere. If you’re getting married there, we’d love to help with the music. We can bring a guitarist for the ceremony, a duo for cocktails, and a band or a DJ for the dancing.",
+       "headingText": [
+        {
+         "html": "Book us for the ceremony, the reception or your whole <a href=\"/weddings/\">wedding</a> day. Either way, one person at Signet will look after you from your first email."
+        }
+       ],
+       "buttons": [
+        {
+         "label": "Check a Date",
+         "href": "/contact/",
+         "cls": "btn"
+        }
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Videos",
+   "props": {
+    "id": "Videos-5",
+    "band": "sunk",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-3",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "eyebrow": "Video clips",
+       "title": "Hear a singer and guitarist at a cocktail hour",
+       "lede": "Here’s Tejas Singh playing Thirty Days at a wedding cocktail hour."
+      }
+     },
+     {
+      "type": "VideoGrid",
+      "props": {
+       "id": "VideoGrid-4",
+       "videos": [
+        {
+         "kind": "iframe",
+         "src": "https://www.youtube-nocookie.com/embed/NI0kunpQQiA?rel=0",
+         "title": "Tejas Singh playing Thirty Days at a wedding cocktail hour",
+         "loading": "lazy"
+        }
+       ],
+       "single": false
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Rows",
+   "props": {
+    "id": "Rows-8",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-6",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "eyebrow": "Wedding day music",
+       "title": "Music for each part of a Breckenridge wedding day.",
+       "lede": ""
+      }
+     },
+     {
+      "type": "DefRows",
+      "props": {
+       "id": "DefRows-7",
+       "rows": [
+        {
+         "term": "<a href=\"/weddings/ceremony/\">The ceremony</a>",
+         "text": "A guitarist can play acoustic, jazz or Spanish guitar while your guests find their seats and as you walk down the aisle. For an outdoor ceremony, we can bring a small sound system that runs on batteries, with a microphone for your officiant."
+        },
+        {
+         "term": "<a href=\"/weddings/cocktail-hour/\">The cocktail hour</a>",
+         "text": "An <a href=\"/ensembles/acoustic-duo/\">acoustic duo</a> or a <a href=\"/ensembles/jazz-duo-trio/\">jazz duo</a> can play while everyone gets a drink and catches up. Both are easy to talk over."
+        },
+        {
+         "term": "The reception",
+         "text": "<a href=\"/artists/tejas-singh/\">Tejas Singh</a> can start as a duo at dinner and finish as a quartet on the dance floor, so you keep one band all evening. If your crowd grew up on Pat Benatar, No Doubt and Nirvana, <a href=\"/artists/quadrasonic/\">Quadrasonic</a> is a hard-hitting rock band. We can bring a <a href=\"/ensembles/dj/\">DJ</a>, too."
+        }
+       ],
+       "cls": "def-list def-list--stack"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Text",
+   "props": {
+    "id": "Text-12",
+    "band": "sunk",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-9",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "eyebrow": "The venues",
+       "title": "Wedding music at Breckenridge’s lodges and resorts"
+      }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-10",
+       "html": "The Lodge at Breckenridge sits on a ridge above town. Beaver Run Resort and Gravity Haus are at the base of the mountain, and both are great for a ballroom reception with a band.",
+       "cls": "prose"
+      }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-11",
+       "html": "Ten Mile Station is partway up the mountain, and we can play there as well. We’ll work out with the venue how the gear gets up there. Planning a rehearsal dinner? The Breckenridge Distillery hosts dinners at the north end of town, and a jazz duo is a lovely fit for one.",
+       "cls": "prose"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Text",
+   "props": {
+    "id": "Text-17",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-13",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "eyebrow": "The mountain",
+       "title": "Altitude, weather and the drive to Breckenridge"
+      }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-14",
+       "html": "Breckenridge sits at 9,600 feet, which is higher than Vail or Aspen. Instruments go out of tune faster up there and singers run out of breath sooner, so we leave extra time for the sound check.",
+       "cls": "prose"
+      }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-15",
+       "html": "The weather can change quickly at that height, in summer and in fall. For anything outdoors, the musicians will need a dry, level spot under cover, and we’ll plan an indoor backup with your venue.",
+       "cls": "prose"
+      }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-16",
+       "html": "Each mountain town has its own rules on outdoor sound. Learn more on our <a href=\"/planners/mountain/\">mountain venues page</a>. Getting married farther west? Take a look at our <a href=\"/weddings/vail/\">Vail</a> and <a href=\"/weddings/aspen/\">Aspen</a> wedding pages. Bringing a company group up? Check out our <a href=\"/corporate/retreats/breckenridge/\">Breckenridge retreats page</a>.",
+       "cls": "note"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Reviews",
+   "props": {
+    "id": "Reviews-testimonials",
+    "band": "ruled",
+    "title": "What clients say",
+    "occasions": "wedding",
+    "limit": 4,
+    "show": 4
+   }
+  },
+  {
+   "type": "Questions",
+   "props": {
+    "id": "Questions-20",
+    "band": "sunk",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-18",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "eyebrow": "Questions",
+       "title": "What couples ask about wedding music in Breckenridge"
+      }
+     },
+     {
+      "type": "Faq",
+      "props": {
+       "id": "Faq-19",
+       "items": [
+        {
+         "q": "Do you play weddings in Breckenridge?",
+         "a": "Yes. We’re based in Denver, and we bring musicians up to Breckenridge for weddings."
+        },
+        {
+         "q": "Do you charge for travel to Breckenridge?",
+         "a": "Yes, there’s a charge for the drive up I-70 for the musicians and their gear, and we’ll include it in your total when we reply with costs."
+        },
+        {
+         "q": "Can a band play outdoors in Breckenridge?",
+         "a": "Often, yes. It depends on your venue and the town’s sound rules, so we’ll check both before we suggest a band for an outdoor reception. A ceremony guitarist or a cocktail hour duo is rarely an issue."
+        },
+        {
+         "q": "How far ahead should we book wedding musicians in Breckenridge?",
+         "a": "Whenever you’re ready. Just send us your date and your venue, and we’ll let you know what we can do."
+        }
+       ],
+       "schema": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "CallToAction",
+   "props": {
+    "id": "CallToAction-22",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "CloseRow",
+      "props": {
+       "id": "CloseRow-21",
+       "buttons": [
+        {
+         "label": "Check a Date",
+         "href": "/contact/",
+         "cls": "btn"
+        }
+       ],
+       "boxed": true,
+       "boxStyle": "max-width: 32rem;",
+       "title": "Send us your date and your Breckenridge venue, and we’ll suggest the music for each part of the day.",
+       "lede": "From one guitarist to a full band, we’ll bring a sound system that’s the right size for your venue."
+      }
+     }
+    ]
+   }
+  }
+ ]
+}
