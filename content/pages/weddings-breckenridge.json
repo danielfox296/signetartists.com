@@ -64,6 +64,15 @@
    }
   },
   {
+   "type": "LogoStrip",
+   "props": {
+    "id": "LogoStrip-logos",
+    "band": "ruled",
+    "label": "Where our artists have played",
+    "showAlso": false
+   }
+  },
+  {
    "type": "Videos",
    "props": {
     "id": "Videos-5",
@@ -93,6 +102,21 @@
         }
        ],
        "single": false
+      }
+     },
+     {
+      "type": "MediaGrid",
+      "props": {
+       "id": "MediaGrid-photo",
+       "images": [
+        {
+         "src": "/img/acts/medina-patio.jpg",
+         "alt": "Tony Medina seated on cobbles in a hat and waistcoat, a lit patio behind him.",
+         "loading": "lazy",
+         "decoding": "async"
+        }
+       ],
+       "single": true
       }
      }
     ]
@@ -234,6 +258,14 @@
        "titleClass": "h2",
        "eyebrow": "Questions",
        "title": "What couples ask about wedding music in Breckenridge"
+      }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-tech",
+       "html": "If your venue asks about stage sizes or power, our <a href=\"/planners/technical/\">technical page</a> has the details.",
+       "cls": "note"
       }
      },
      {

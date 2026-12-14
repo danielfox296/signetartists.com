@@ -1,0 +1,817 @@
+{
+ "root": {
+  "props": {
+   "path": "/guides/live-music-cost-denver-2027/",
+   "heroImage": "img/unsplash/photo-1700514077430-3659e38eb5e7.jpg",
+   "title": "What live music costs in Denver in 2027",
+   "description": "What live music costs in Denver in 2027 for corporate events, weddings and private parties: published market prices, each with its source and date.",
+   "titleExact": false,
+   "ogImage": "img/unsplash/photo-1700514077430-3659e38eb5e7.jpg",
+   "ogImageAlt": "Banquet tables set for a gala under purple stage lights and screens.",
+   "nav": "pricing",
+   "breadcrumb": "Denver prices for 2027",
+   "schema": {
+    "service": {
+     "name": "Live music pricing guide for Denver, 2027",
+     "serviceType": "Live music for corporate events, weddings and private parties",
+     "description": "Published market prices for live music in Denver for corporate events, weddings and private parties, each with its source and the date it was read.",
+     "areaServed": [
+      "Denver"
+     ],
+     "configs": [
+      "solo",
+      "duo",
+      "trio",
+      "quartet",
+      "dj"
+     ]
+    }
+   },
+   "schemaArticle": "on",
+   "published": "2026-12-13"
+  }
+ },
+ "content": [
+  {
+   "type": "Intro",
+   "props": {
+    "id": "Intro-3",
+    "band": "top",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-1",
+       "eyebrow": "The 2027 cost guide",
+       "slab": true,
+       "title": "What live music costs in Denver in 2027.",
+       "titleTag": "h1",
+       "titleClass": "h2 display",
+       "lede": "If you’re setting a budget for next year, it helps to see real numbers first. In the Denver market, a band can run $2,500 to $8,000, from a trio up to a full band with horns, and a solo musician or a duo costs less. <br><br>Signet Artists collected the prices on this page from published guides, surveys and booking marketplaces. They’re market prices and not our own, and every one is listed with its source at the bottom of the page.",
+       "headingText": [
+        {
+         "html": "We quote each date one-by-one. Tell us the date and what you have in mind, and we’ll reply with a recommendation and a price."
+        }
+       ]
+      }
+     },
+     {
+      "type": "ButtonRow",
+      "props": {
+       "id": "ButtonRow-2",
+       "buttons": [
+        {
+         "label": "Check a Date",
+         "href": "/contact/",
+         "cls": "btn"
+        }
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "RateTable",
+   "props": {
+    "id": "RateTable-8",
+    "band": "sunk",
+    "anchor": "corporate",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-4",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "eyebrow": "Corporate events",
+       "title": "What live music costs for a corporate event in Denver",
+       "lede": "These are published prices for the kinds of acts companies book most often, from one musician at a reception to a full band for a gala."
+      }
+     },
+     {
+      "type": "Table",
+      "props": {
+       "id": "Table-5",
+       "caption": "Published market prices for live music at corporate events in Denver, collected by Signet Artists for 2027.",
+       "captionCls": "rate-caption",
+       "head": [
+        {
+         "html": "What you're booking"
+        },
+        {
+         "html": "Market price"
+        },
+        {
+         "html": "Market"
+        }
+       ],
+       "rows": [
+        {
+         "cells": [
+          {
+           "html": "A singing guitarist for two hours, the average on one booking marketplace",
+           "tag": "th",
+           "cls": "rate-size",
+           "scope": "row"
+          },
+          {
+           "html": "$350",
+           "cls": "num-accent"
+          },
+          {
+           "html": "United States"
+          }
+         ]
+        },
+        {
+         "cells": [
+          {
+           "html": "A solo musician, one Denver agency’s posted corporate rate",
+           "tag": "th",
+           "cls": "rate-size",
+           "scope": "row"
+          },
+          {
+           "html": "$795",
+           "cls": "num-accent"
+          },
+          {
+           "html": "Denver"
+          }
+         ]
+        },
+        {
+         "cells": [
+          {
+           "html": "A jazz band for two hours, the average on one booking marketplace",
+           "tag": "th",
+           "cls": "rate-size",
+           "scope": "row"
+          },
+          {
+           "html": "$800",
+           "cls": "num-accent"
+          },
+          {
+           "html": "United States"
+          }
+         ]
+        },
+        {
+         "cells": [
+          {
+           "html": "A cover band for three hours, the average on one booking marketplace",
+           "tag": "th",
+           "cls": "rate-size",
+           "scope": "row"
+          },
+          {
+           "html": "$1,750",
+           "cls": "num-accent"
+          },
+          {
+           "html": "United States"
+          }
+         ]
+        },
+        {
+         "cells": [
+          {
+           "html": "A band, from a trio up to a full band with horns",
+           "tag": "th",
+           "cls": "rate-size",
+           "scope": "row"
+          },
+          {
+           "html": "$2,500 to $8,000",
+           "cls": "num-accent"
+          },
+          {
+           "html": "Denver"
+          }
+         ]
+        },
+        {
+         "cells": [
+          {
+           "html": "A four to six-piece band",
+           "tag": "th",
+           "cls": "rate-size",
+           "scope": "row"
+          },
+          {
+           "html": "$4,000 to $6,000",
+           "cls": "num-accent"
+          },
+          {
+           "html": "Denver"
+          }
+         ]
+        },
+        {
+         "cells": [
+          {
+           "html": "A corporate or gala band from one premium agency",
+           "tag": "th",
+           "cls": "rate-size",
+           "scope": "row"
+          },
+          {
+           "html": "$8,000 to $18,000",
+           "cls": "num-accent"
+          },
+          {
+           "html": "Colorado"
+          }
+         ]
+        },
+        {
+         "cells": [
+          {
+           "html": "A DJ for a four-hour corporate party",
+           "tag": "th",
+           "cls": "rate-size",
+           "scope": "row"
+          },
+          {
+           "html": "$300 to $500",
+           "cls": "num-accent"
+          },
+          {
+           "html": "United States"
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-6",
+       "html": "We quote each date one-by-one.",
+       "cls": "note"
+      }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-7",
+       "html": "The two Denver band ranges were published for weddings. No one publishes a Denver price by band size for corporate events alone, and in our experience the two are priced much the same way.",
+       "cls": "prose"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Rows",
+   "props": {
+    "id": "Rows-12",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-10",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "eyebrow": "Corporate events",
+       "title": "What can change the price of a corporate booking",
+       "lede": ""
+      }
+     },
+     {
+      "type": "DefRows",
+      "props": {
+       "id": "DefRows-11",
+       "rows": [
+        {
+         "term": "Extra hours",
+         "text": "In the Denver market, bands charge $200 to $400 for each hour past the contracted time. One Denver agency posts $300 per musician for each added hour."
+        },
+        {
+         "term": "December and other busy dates",
+         "text": "A holiday weekend in Denver can run 20 to 30 percent above a standard date. One national agency puts busy weekends at 25 to 50 percent more, and says New Year’s Eve can cost double."
+        },
+        {
+         "term": "The mountains",
+         "text": "One Colorado agency adds 10 to 15 percent for events in Vail, Aspen and Breckenridge, which covers the drive, the lodging and a longer load-in. Learn more about <a href=\"/corporate/retreats/\">live music for corporate retreats</a>."
+        },
+        {
+         "term": "How far ahead to book",
+         "text": "On one booking marketplace, Denver planners hire a band about three to four months before the event."
+        }
+       ],
+       "cls": "def-list def-list--stack"
+      }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-9",
+       "html": "Want to know how a quote is put together? Take a look at <a href=\"/blog/what-live-music-costs-corporate-event/\">what live music costs for a corporate event</a>.",
+       "cls": "note"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "RateTable",
+   "props": {
+    "id": "RateTable-16",
+    "band": "sunk",
+    "anchor": "weddings",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-13",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "eyebrow": "Weddings",
+       "title": "What wedding music costs in Denver",
+       "lede": "Wedding prices are the best documented, because several large surveys ask couples what they paid."
+      }
+     },
+     {
+      "type": "Table",
+      "props": {
+       "id": "Table-14",
+       "caption": "Published market prices for wedding music in Denver, Colorado and the US, collected by Signet Artists for 2027.",
+       "captionCls": "rate-caption",
+       "head": [
+        {
+         "html": "What you're booking"
+        },
+        {
+         "html": "Market price"
+        },
+        {
+         "html": "Market"
+        }
+       ],
+       "rows": [
+        {
+         "cells": [
+          {
+           "html": "The average budget for a live wedding band",
+           "tag": "th",
+           "cls": "rate-size",
+           "scope": "row"
+          },
+          {
+           "html": "$2,338 to $2,858",
+           "cls": "num-accent"
+          },
+          {
+           "html": "Colorado"
+          }
+         ]
+        },
+        {
+         "cells": [
+          {
+           "html": "What the average couple paid for a wedding band",
+           "tag": "th",
+           "cls": "rate-size",
+           "scope": "row"
+          },
+          {
+           "html": "$4,500",
+           "cls": "num-accent"
+          },
+          {
+           "html": "United States"
+          }
+         ]
+        },
+        {
+         "cells": [
+          {
+           "html": "What the average couple paid for a wedding band in the West",
+           "tag": "th",
+           "cls": "rate-size",
+           "scope": "row"
+          },
+          {
+           "html": "$3,200",
+           "cls": "num-accent"
+          },
+          {
+           "html": "Western US"
+          }
+         ]
+        },
+        {
+         "cells": [
+          {
+           "html": "A string duo or trio for a ceremony or cocktail hour",
+           "tag": "th",
+           "cls": "rate-size",
+           "scope": "row"
+          },
+          {
+           "html": "$800 to $2,000",
+           "cls": "num-accent"
+          },
+          {
+           "html": "Denver"
+          }
+         ]
+        },
+        {
+         "cells": [
+          {
+           "html": "A ceremony and cocktail hour, from a soloist to a quartet, one Denver agency’s posted rates",
+           "tag": "th",
+           "cls": "rate-size",
+           "scope": "row"
+          },
+          {
+           "html": "$875 to $3,500",
+           "cls": "num-accent"
+          },
+          {
+           "html": "Denver"
+          }
+         ]
+        },
+        {
+         "cells": [
+          {
+           "html": "What the average couple paid for a wedding DJ",
+           "tag": "th",
+           "cls": "rate-size",
+           "scope": "row"
+          },
+          {
+           "html": "$1,800",
+           "cls": "num-accent"
+          },
+          {
+           "html": "United States"
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-15",
+       "html": "Planning a wedding? Take a look at our <a href=\"/weddings/\">wedding musicians page</a>.",
+       "cls": "note"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "RateTable",
+   "props": {
+    "id": "RateTable-20",
+    "band": "ruled",
+    "anchor": "private-parties",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-17",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "eyebrow": "Private parties",
+       "title": "What live music costs for a private party",
+       "lede": "A birthday, an anniversary or a dinner at home usually needs a smaller act than a wedding does."
+      }
+     },
+     {
+      "type": "Table",
+      "props": {
+       "id": "Table-18",
+       "caption": "Published market prices for live music at private parties, collected by Signet Artists for 2027.",
+       "captionCls": "rate-caption",
+       "head": [
+        {
+         "html": "What you're booking"
+        },
+        {
+         "html": "Market price"
+        },
+        {
+         "html": "Market"
+        }
+       ],
+       "rows": [
+        {
+         "cells": [
+          {
+           "html": "An acoustic duo for a four-hour reception",
+           "tag": "th",
+           "cls": "rate-size",
+           "scope": "row"
+          },
+          {
+           "html": "$1,500 to $2,500",
+           "cls": "num-accent"
+          },
+          {
+           "html": "United States"
+          }
+         ]
+        },
+        {
+         "cells": [
+          {
+           "html": "A trio for a four-hour reception",
+           "tag": "th",
+           "cls": "rate-size",
+           "scope": "row"
+          },
+          {
+           "html": "$2,000 to $3,500",
+           "cls": "num-accent"
+          },
+          {
+           "html": "United States"
+          }
+         ]
+        },
+        {
+         "cells": [
+          {
+           "html": "A four-piece band",
+           "tag": "th",
+           "cls": "rate-size",
+           "scope": "row"
+          },
+          {
+           "html": "$2,500 to $7,500",
+           "cls": "num-accent"
+          },
+          {
+           "html": "United States"
+          }
+         ]
+        },
+        {
+         "cells": [
+          {
+           "html": "A cover band, the average booking on one marketplace",
+           "tag": "th",
+           "cls": "rate-size",
+           "scope": "row"
+          },
+          {
+           "html": "$1,200",
+           "cls": "num-accent"
+          },
+          {
+           "html": "Denver"
+          }
+         ]
+        },
+        {
+         "cells": [
+          {
+           "html": "A jazz band, the average booking on one marketplace",
+           "tag": "th",
+           "cls": "rate-size",
+           "scope": "row"
+          },
+          {
+           "html": "$618",
+           "cls": "num-accent"
+          },
+          {
+           "html": "Denver"
+          }
+         ]
+        },
+        {
+         "cells": [
+          {
+           "html": "A string quartet, the average booking on one marketplace",
+           "tag": "th",
+           "cls": "rate-size",
+           "scope": "row"
+          },
+          {
+           "html": "$585",
+           "cls": "num-accent"
+          },
+          {
+           "html": "Denver"
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-19",
+       "html": "Having people over? Learn more about <a href=\"/private-parties/\">live music for private parties</a>.",
+       "cls": "note"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Rows",
+   "props": {
+    "id": "Rows-24",
+    "band": "sunk",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-22",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "eyebrow": "Reading the numbers",
+       "title": "Why do live music prices vary so much?",
+       "lede": ""
+      }
+     },
+     {
+      "type": "DefRows",
+      "props": {
+       "id": "DefRows-23",
+       "rows": [
+        {
+         "term": "A marketplace average",
+         "text": "Booking marketplaces average every booking on the site, and many of those are short, small bookings. That’s why their numbers are the lowest on this page."
+        },
+        {
+         "term": "A posted rate",
+         "text": "Some musicians and agencies publish their own prices. A posted rate tells you what one seller charges, and it usually says what’s included."
+        },
+        {
+         "term": "A market range",
+         "text": "Guides and surveys report a range across many bands. The range is wide because it runs from a trio to a large band, and because some prices include sound, travel and insurance and others don’t."
+        }
+       ],
+       "cls": "def-list def-list--stack"
+      }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-21",
+       "html": "When you compare two quotes, check what each one includes before you compare the totals. We wrote about <a href=\"/blog/how-to-read-a-band-quote/\">how to read a band quote</a>, too.",
+       "cls": "prose"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Rows",
+   "props": {
+    "id": "Rows-27",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-25",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "eyebrow": "Sources",
+       "title": "Where these prices come from",
+       "lede": ""
+      }
+     },
+     {
+      "type": "DefRows",
+      "props": {
+       "id": "DefRows-26",
+       "rows": [
+        {
+         "term": "<a href=\"https://www.theknot.com/content/average-cost-wedding-band-dj\" rel=\"noopener\">The Knot Real Weddings Study</a>",
+         "text": "The average wedding band and DJ, nationally and in the West. Read December 13, 2026."
+        },
+        {
+         "term": "<a href=\"https://wedding.report/index.cfm/action/wedding_cost.estimate/budgetid/01CD9F22-E589-7C9B-880BF5E4E10CE922\" rel=\"noopener\">The Wedding Report, Colorado estimate</a>",
+         "text": "The average Colorado budget for a live wedding band. Read December 13, 2026."
+        },
+        {
+         "term": "<a href=\"https://paperlust.co/blog/how-much-does-a-wedding-band-cost/\" rel=\"noopener\">Paperlust, 2026 wedding band cost guide</a>",
+         "text": "A duo and a trio for a four-hour reception. Read December 13, 2026."
+        },
+        {
+         "term": "<a href=\"https://www.gigsalad.com/blog/live-music-for-corporate-events\" rel=\"noopener\">GigSalad, live music for corporate events</a>",
+         "text": "Marketplace averages for a singing guitarist, a jazz band and a cover band. Read December 13, 2026."
+        },
+        {
+         "term": "<a href=\"https://www.thebash.com/search/cover-band-denver-co\" rel=\"noopener\">The Bash, Denver listings</a>",
+         "text": "Marketplace averages for Denver cover bands, jazz bands and string quartets, and how far ahead planners book. Read December 13, 2026."
+        },
+        {
+         "term": "<a href=\"https://www.masterfulmusicians.com/pricing/\" rel=\"noopener\">Masterful Musicians, Denver area pricing</a>",
+         "text": "One Denver agency’s posted rates for a solo musician, added hours, and a ceremony with cocktail hour. Read December 13, 2026."
+        },
+        {
+         "term": "<a href=\"https://greatfamilyartists.com/corporate-event-band-colorado/\" rel=\"noopener\">Great Family Artists, Colorado corporate bands</a>",
+         "text": "One premium agency’s range for corporate and gala bands, and its mountain pricing. Read December 13, 2026."
+        },
+        {
+         "term": "<a href=\"https://www.greenlightbooking.com/live-band-cost-party-band-pricing/\" rel=\"noopener\">Green Light Booking, 2026 party band cost guide</a>",
+         "text": "A four-piece band, and what busy weekends add. Read December 13, 2026."
+        },
+        {
+         "term": "Uptown Drive, Denver wedding entertainment guide 2026",
+         "text": "The two Denver band ranges, strings for a ceremony or cocktail hour, added hours and holiday weekends. Read September 4, 2026."
+        },
+        {
+         "term": "Uptown Drive, DJ pricing guide 2026",
+         "text": "A DJ for a four-hour corporate party. Read September 2026."
+        }
+       ],
+       "cls": "def-list def-list--stack"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Questions",
+   "props": {
+    "id": "Questions-31",
+    "band": "sunk",
+    "blocks": [
+     {
+      "type": "Title",
+      "props": {
+       "id": "Title-28",
+       "html": "Denver live music cost questions",
+       "tag": "h2",
+       "cls": "h3"
+      }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-29",
+       "html": "Wondering about substitutions, power or outdoor cover? Take a look at our <a href=\"/planners/faq/\">questions for planners</a>.",
+       "cls": "note"
+      }
+     },
+     {
+      "type": "Faq",
+      "props": {
+       "id": "Faq-30",
+       "items": [
+        {
+         "q": "How much does live music cost for a corporate event in Denver?",
+         "a": "Published prices run from a few hundred dollars for a solo musician on a booking marketplace to $8,000 to $18,000 for a corporate band from a premium agency. In the Denver market, a band can run $2,500 to $8,000, and a four to six-piece band runs $4,000 to $6,000. Those are market prices. Send us your date and we’ll reply with a price for your event."
+        },
+        {
+         "q": "Does Signet Artists publish its own prices?",
+         "a": "No. We quote each date one-by-one, because the act, the hours and the date all change the price. Send us the date and we’ll reply with a recommendation and a price."
+        },
+        {
+         "q": "Are these 2027 prices?",
+         "a": "They’re the most recent published prices we could find going into 2027. Each one was read in 2026, and the date is listed with its source."
+        }
+       ],
+       "schema": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "CallToAction",
+   "props": {
+    "id": "CallToAction-33",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "CloseRow",
+      "props": {
+       "id": "CloseRow-32",
+       "buttons": [
+        {
+         "label": "Check a Date",
+         "href": "/contact/",
+         "cls": "btn"
+        }
+       ],
+       "boxed": true,
+       "boxStyle": "max-width: 32rem;",
+       "title": "Have a date in mind? Send it over and we’ll reply with a price for your event.",
+       "lede": "From a solo musician to a full band, we’ll recommend the right size of act for your venue and your guests."
+      }
+     }
+    ]
+   }
+  }
+ ]
+}

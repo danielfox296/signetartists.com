@@ -64,6 +64,15 @@
    }
   },
   {
+   "type": "LogoStrip",
+   "props": {
+    "id": "LogoStrip-logos",
+    "band": "ruled",
+    "label": "Where our artists have played",
+    "showAlso": false
+   }
+  },
+  {
    "type": "Videos",
    "props": {
     "id": "Videos-5",
@@ -93,6 +102,21 @@
         }
        ],
        "single": false
+      }
+     },
+     {
+      "type": "MediaGrid",
+      "props": {
+       "id": "MediaGrid-photo",
+       "images": [
+        {
+         "src": "/img/acts/acoustic-outdoor.jpg",
+         "alt": "A guitarist playing an acoustic set outdoors at a wedding.",
+         "loading": "lazy",
+         "decoding": "async"
+        }
+       ],
+       "single": true
       }
      }
     ]
@@ -234,6 +258,14 @@
        "titleClass": "h2",
        "eyebrow": "Questions",
        "title": "What couples ask about wedding music in Aspen"
+      }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-tech",
+       "html": "Does your venue need stage and power details? You can send them our <a href=\"/planners/technical/\">technical page</a>.",
+       "cls": "note"
       }
      },
      {
