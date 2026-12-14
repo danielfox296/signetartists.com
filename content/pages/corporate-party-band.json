@@ -1,0 +1,261 @@
+{
+ "root": {
+  "props": {
+   "path": "/corporate/party-band/",
+   "heroImage": "img/acts/millennial-party-band-festival-stage.jpg",
+   "title": "Corporate party band in Denver | Signet Artists",
+   "description": "A party band for company events in Denver. Our Millennial Party Rock Band plays the rock and pop hits of the 2000s for holiday parties and after-parties.",
+   "titleExact": true,
+   "ogImage": "img/millennial-party-band-card.jpg",
+   "ogImageAlt": "Four band members in sunglasses against a corrugated metal wall, one in a bucket hat and a blue dinosaur-print shirt and one with long hair and a beard.",
+   "nav": "corporate",
+   "breadcrumb": "Party band",
+   "schema": {
+    "service": {
+     "name": "Corporate party band in Denver",
+     "serviceType": "A live party band for company holiday parties and after-parties",
+     "description": "A four-piece party rock band, with two guitars, bass and drums, playing the rock and pop hits of the late 90s and 2000s for company holiday parties and after-parties in Denver and across Colorado.",
+     "areaServed": [
+      "Denver",
+      "Boulder",
+      "Colorado Springs",
+      "Vail",
+      "Aspen",
+      "Beaver Creek",
+      "Breckenridge"
+     ],
+     "configs": [
+      "quartet"
+     ]
+    }
+   }
+  }
+ },
+ "content": [
+  {
+   "type": "Intro",
+   "props": {
+    "id": "Intro-2",
+    "band": "top",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-1",
+       "eyebrow": "Millennial Party Rock Band",
+       "slab": true,
+       "title": "A party band for your corporate event in Denver.",
+       "titleTag": "h1",
+       "titleClass": "h2 display",
+       "lede": "You know the company party where the band plays a song from college and everyone sings along. Our <a href=\"/ensembles/millennial-party-band/\">Millennial Party Rock Band</a> plays the big rock and pop hits of the 2000s, and it’s a great choice when most of your team is in their thirties and forties.",
+       "headingText": [
+        {
+         "html": "It’s a four-piece band, with two guitars, bass and drums. Planning the rest of the evening? Take a look at our <a href=\"/corporate/\">corporate events page</a>."
+        }
+       ],
+       "buttons": [
+        {
+         "label": "Check a Date",
+         "href": "/contact/?act=millennial-party-band",
+         "cls": "btn"
+        }
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "LogoStrip",
+   "props": {
+    "id": "LogoStrip-logos",
+    "band": "ruled",
+    "label": "Where our artists have played",
+    "showAlso": false
+   }
+  },
+  {
+   "type": "Videos",
+   "props": {
+    "id": "Videos-5",
+    "band": "sunk",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-3",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "title": "Millennial Party Rock Band photos"
+      }
+     },
+     {
+      "type": "MediaGrid",
+      "props": {
+       "id": "MediaGrid-4",
+       "images": [
+        {
+         "src": "/img/acts/millennial-party-band-festival-stage.jpg",
+         "alt": "The four band members on an outdoor festival stage, holding two electric guitars and a bass, the one in front in a bucket hat.",
+         "loading": "lazy",
+         "decoding": "async"
+        },
+        {
+         "src": "/img/acts/millennial-party-band-guitarist-hat.jpg",
+         "alt": "A guitarist in a bucket hat, sunglasses and a patterned short-sleeved shirt playing on stage.",
+         "loading": "lazy",
+         "decoding": "async"
+        },
+        {
+         "src": "/img/acts/millennial-party-band-string-lights.jpg",
+         "alt": "The four band members together at night under a tent strung with lights, one in a cap and one in a bucket hat.",
+         "loading": "lazy",
+         "decoding": "async"
+        },
+        {
+         "src": "/img/acts/millennial-party-band-mural.jpg",
+         "alt": "The four band members leaning against a brick wall painted with a bright mural, one in a long knit cardigan and one in a bucket hat and a dinosaur-print shirt.",
+         "loading": "lazy",
+         "decoding": "async"
+        }
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Text",
+   "props": {
+    "id": "Text-8",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-6",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "title": "What does a corporate party band play?",
+       "eyebrow": "Song list",
+       "lede": "This band plays The Killers, Blink-182, Fall Out Boy and Paramore, along with Kelly Clarkson and Outkast."
+      }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-7",
+       "html": "If your team has a few favorites from those years, just let us know.",
+       "cls": "prose"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Rows",
+   "props": {
+    "id": "Rows-12",
+    "band": "sunk",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-10",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "title": "Perfect booking for",
+       "eyebrow": "Occasions"
+      }
+     },
+     {
+      "type": "DefRows",
+      "props": {
+       "id": "DefRows-11",
+       "rows": [
+        {
+         "term": "<a href=\"/corporate/holiday-party/\">Holiday parties</a>",
+         "text": "A holiday party is a great occasion for a band everyone can sing along with."
+        },
+        {
+         "term": "<a href=\"/corporate/after-party/\">After-parties</a>",
+         "text": "Once the conference sessions or the gala dinner are over, a rock band is a fun way to end the day."
+        }
+       ],
+       "cls": "def-list def-list--cards"
+      }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-9",
+       "html": "Want something easier to talk over during dinner? A <a href=\"/ensembles/jazz-duo-trio/\">jazz duo</a> can play first, and the band can take over when it’s time to dance.",
+       "cls": "note"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Questions",
+   "props": {
+    "id": "Questions-15",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "Title",
+      "props": {
+       "id": "Title-13",
+       "html": "Corporate party band questions",
+       "tag": "h2",
+       "cls": "h3"
+      }
+     },
+     {
+      "type": "Faq",
+      "props": {
+       "id": "Faq-14",
+       "items": [
+        {
+         "q": "What kind of band is good for a corporate party?",
+         "a": "We’d pick a band that plays songs most of your guests know. For a wider mix of ages, take a look at our <a href=\"/ensembles/soul-band/\">Soul and R&amp;B Band</a>, which plays Stevie Wonder, Aretha Franklin and the Motown songbook."
+        },
+        {
+         "q": "Can the band stop for speeches and awards?",
+         "a": "Yes. Send us your program and we’ll plan the music around it."
+        }
+       ],
+       "schema": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "CallToAction",
+   "props": {
+    "id": "CallToAction-17",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "CloseRow",
+      "props": {
+       "id": "CloseRow-16",
+       "buttons": [
+        {
+         "label": "Check a Date",
+         "href": "/contact/?act=millennial-party-band",
+         "cls": "btn"
+        }
+       ],
+       "boxed": true,
+       "boxStyle": "max-width: 32rem;",
+       "title": "Planning a company party? Send us the date and we’ll see if the band is free.",
+       "lede": "Let us know the venue and roughly how many people are coming, too."
+      }
+     }
+    ]
+   }
+  }
+ ]
+}

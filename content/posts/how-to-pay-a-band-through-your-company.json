@@ -46,6 +46,14 @@
    }
   },
   {
+   "type": "Aside",
+   "props": {
+    "id": "Aside-book",
+    "title": "Still working out the budget?",
+    "html": "<p>Take a look at <a href=\"/pricing/\">what live music costs in Denver</a>, so you have a number to bring to your finance team.</p>"
+   }
+  },
+  {
    "type": "Subhead",
    "props": {
     "id": "Subhead-3",

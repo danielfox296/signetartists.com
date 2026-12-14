@@ -1,0 +1,275 @@
+{
+ "root": {
+  "props": {
+   "path": "/weddings/aspen/",
+   "heroImage": "img/acts/flamenco-colonnade.jpg",
+   "title": "Wedding music in Aspen: ceremony guitarist, duo, band and DJ",
+   "description": "Getting married in Aspen? We can bring a guitarist for the ceremony, a duo for the cocktail hour and a band or DJ for the reception.",
+   "titleExact": true,
+   "ogImage": "img/acts/flamenco-colonnade.jpg",
+   "ogImageAlt": "A guitarist in a white shirt seated on a stool under a pergola, playing a nylon-string guitar between white columns.",
+   "nav": "weddings",
+   "breadcrumb": "Aspen",
+   "schema": {
+    "service": {
+     "name": "Wedding music in Aspen",
+     "serviceType": "Live music for weddings in Aspen: ceremony guitarist, cocktail hour duo, band and DJ",
+     "description": "We bring live music to Aspen weddings from Denver, with an acoustic, jazz or Spanish guitarist for the ceremony, a jazz or acoustic duo for the cocktail hour, and a band or DJ for the reception.",
+     "areaServed": [
+      "Aspen"
+     ],
+     "configs": [
+      "solo",
+      "duo",
+      "trio",
+      "quartet",
+      "dj"
+     ]
+    }
+   }
+  }
+ },
+ "content": [
+  {
+   "type": "Intro",
+   "props": {
+    "id": "Intro-2",
+    "band": "top",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-1",
+       "eyebrow": "Aspen, Colorado",
+       "slab": true,
+       "title": "Live music for an Aspen wedding.",
+       "titleTag": "h1",
+       "titleClass": "h2 display",
+       "lede": "A wedding in Aspen is an occasion, for you and for everyone who makes the trip, and we’d love to help with the music.",
+       "headingText": [
+        {
+         "html": "You can book us for one part of your <a href=\"/weddings/\">wedding</a> day or for all of it, and you’ll have a single point of contact."
+        }
+       ],
+       "buttons": [
+        {
+         "label": "Check a Date",
+         "href": "/contact/",
+         "cls": "btn"
+        }
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "LogoStrip",
+   "props": {
+    "id": "LogoStrip-logos",
+    "band": "ruled",
+    "label": "Where our artists have played",
+    "showAlso": false
+   }
+  },
+  {
+   "type": "Videos",
+   "props": {
+    "id": "Videos-6",
+    "band": "sunk",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-3",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "title": "Hear a wedding processional on Spanish guitar",
+       "eyebrow": "Video Clips",
+       "lede": "Here’s Can’t Help Falling in Love on Spanish guitar."
+      }
+     },
+     {
+      "type": "VideoGrid",
+      "props": {
+       "id": "VideoGrid-4",
+       "videos": [
+        {
+         "kind": "iframe",
+         "src": "https://www.youtube-nocookie.com/embed/Ck7tQx7YIik?rel=0",
+         "title": "Spanish guitar playing Can’t Help Falling in Love for a wedding ceremony",
+         "loading": "lazy"
+        }
+       ],
+       "single": false
+      }
+     },
+     {
+      "type": "MediaGrid",
+      "props": {
+       "id": "MediaGrid-5",
+       "images": [
+        {
+         "src": "/img/acts/acoustic-outdoor.jpg",
+         "alt": "A guitarist playing an acoustic set outdoors at a wedding.",
+         "loading": "lazy",
+         "decoding": "async"
+        }
+       ],
+       "single": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Rows",
+   "props": {
+    "id": "Rows-9",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-7",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "title": "Wedding day music in Aspen"
+      }
+     },
+     {
+      "type": "DefRows",
+      "props": {
+       "id": "DefRows-8",
+       "rows": [
+        {
+         "term": "<a href=\"/weddings/ceremony/\">The ceremony</a>",
+         "text": "<a href=\"/ensembles/solo-guitarist/\">One guitarist</a> can play your ceremony on acoustic, jazz or <a href=\"/ensembles/spanish-guitarist/\">Spanish guitar</a>. We can also bring a small sound system and a microphone for your officiant."
+        },
+        {
+         "term": "<a href=\"/weddings/cocktail-hour/\">The cocktail hour</a>",
+         "text": "A <a href=\"/ensembles/jazz-duo-trio/\">jazz duo</a> (upright bass and guitar) or an <a href=\"/ensembles/acoustic-duo/\">acoustic duo</a> is a lovely choice for cocktails, because both are easy to talk over. The same duo can play your ceremony first, if you’d like."
+        },
+        {
+         "term": "The reception",
+         "text": "Our <a href=\"/ensembles/soul-band/\">Soul and R&amp;B Band</a> can play Stevie Wonder, Aretha Franklin and the Motown songbook when it’s time to dance, and we can bring a <a href=\"/ensembles/dj/\">DJ</a>, too. Want one band for the whole evening? <a href=\"/artists/tejas-singh/\">Tejas Singh</a> can start as a duo and finish as a quartet."
+        }
+       ],
+       "cls": "def-list def-list--stack"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Text",
+   "props": {
+    "id": "Text-13",
+    "band": "sunk",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-10",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "title": "Wedding music at Aspen’s hotels"
+      }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-11",
+       "html": "The Little Nell and the Hotel Jerome are both lovely places for a ceremony guitarist or a duo at cocktails. Planning a bigger reception? The St. Regis Aspen has a ballroom, which is a great fit for a full band.",
+       "cls": "prose"
+      }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-12",
+       "html": "Many mountain venues have a sound limit. Learn more on our <a href=\"/planners/mountain/\">mountain venues page</a>.",
+       "cls": "note"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Reviews",
+   "props": {
+    "id": "Reviews-testimonials",
+    "band": "ruled",
+    "title": "What clients say",
+    "limit": 4,
+    "show": 4,
+    "ids": "colleen-s-2022-09,savannah-h,jailynn-g"
+   }
+  },
+  {
+   "type": "Questions",
+   "props": {
+    "id": "Questions-16",
+    "band": "sunk",
+    "blocks": [
+     {
+      "type": "Title",
+      "props": {
+       "id": "Title-14",
+       "html": "Aspen wedding music questions",
+       "tag": "h2",
+       "cls": "h3"
+      }
+     },
+     {
+      "type": "Faq",
+      "props": {
+       "id": "Faq-15",
+       "items": [
+        {
+         "q": "Do you charge for travel to Aspen?",
+         "a": "Yes. Aspen is far enough from Denver that the musicians stay overnight, and we’ll include travel in your total."
+        },
+        {
+         "q": "What if part of our wedding is outdoors?",
+         "a": "Just let us know which part, and we can plan for the weather with your venue."
+        },
+        {
+         "q": "How far ahead should we book wedding musicians in Aspen?",
+         "a": "Whenever you’re ready. Just send us your date and your venue."
+        }
+       ],
+       "schema": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "CallToAction",
+   "props": {
+    "id": "CallToAction-18",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "CloseRow",
+      "props": {
+       "id": "CloseRow-17",
+       "buttons": [
+        {
+         "label": "Check a Date",
+         "href": "/contact/",
+         "cls": "btn"
+        }
+       ],
+       "boxed": true,
+       "boxStyle": "max-width: 32rem;",
+       "title": "Send us your date and your Aspen venue, and we’ll help you plan the music.",
+       "lede": "Tell us about the day you have in mind, too."
+      }
+     }
+    ]
+   }
+  }
+ ]
+}

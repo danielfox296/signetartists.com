@@ -1,0 +1,673 @@
+{
+ "root": {
+  "props": {
+   "path": "/guides/live-music-cost-denver-2027/",
+   "heroImage": "img/unsplash/photo-1700514077430-3659e38eb5e7.jpg",
+   "title": "What live music costs in Denver in 2027",
+   "description": "What live music costs in Denver in 2027 for corporate events, weddings and private parties, with market prices for each size of band.",
+   "titleExact": false,
+   "ogImage": "img/unsplash/photo-1700514077430-3659e38eb5e7.jpg",
+   "ogImageAlt": "Banquet tables set for a gala under purple stage lights and screens.",
+   "nav": "pricing",
+   "breadcrumb": "Denver prices for 2027",
+   "schema": {
+    "service": {
+     "name": "Live music pricing guide for Denver, 2027",
+     "serviceType": "Live music for corporate events, weddings and private parties",
+     "description": "Market prices for live music in Denver for corporate events, weddings and private parties, by size of band.",
+     "areaServed": [
+      "Denver"
+     ],
+     "configs": [
+      "solo",
+      "duo",
+      "trio",
+      "quartet",
+      "dj"
+     ]
+    }
+   },
+   "schemaArticle": "on",
+   "published": "2026-12-13"
+  }
+ },
+ "content": [
+  {
+   "type": "Intro",
+   "props": {
+    "id": "Intro-2",
+    "band": "top",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-1",
+       "eyebrow": "Pricing",
+       "slab": true,
+       "title": "What live music costs in Denver in 2027.",
+       "titleTag": "h1",
+       "titleClass": "h2 display",
+       "lede": "If you’re setting a budget for 2027, it helps to see real numbers first. In the Denver, Colorado market, a band can run $2,500 to $8,000, from a trio up to a full band with horns, and a solo musician or a duo costs less. <br><br>We quote each date one-by-one. What’s published here is a general market-view of what live music costs in Denver, Colorado.",
+       "headingText": [
+        {
+         "html": "Tell us the date and what you have in mind, and we’ll reply with a recommendation and a price."
+        }
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "RateTable",
+   "props": {
+    "id": "RateTable-5",
+    "band": "sunk",
+    "anchor": "corporate",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-3",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "title": "What live music costs for a corporate event in Denver",
+       "eyebrow": "Corporate events",
+       "lede": "These are market prices for the live entertainment companies book most often, from one musician at a reception to a full band for a gala."
+      }
+     },
+     {
+      "type": "Table",
+      "props": {
+       "id": "Table-4",
+       "caption": "Market prices for live music at corporate events, collected by Signet Artists.",
+       "captionCls": "rate-caption",
+       "head": [
+        {
+         "html": "What you're booking"
+        },
+        {
+         "html": "Market price"
+        },
+        {
+         "html": "Market"
+        }
+       ],
+       "rows": [
+        {
+         "cells": [
+          {
+           "html": "A singing guitarist for two hours (marketplace average)",
+           "tag": "th",
+           "cls": "rate-size",
+           "scope": "row"
+          },
+          {
+           "html": "$350",
+           "cls": "num-accent"
+          },
+          {
+           "html": "United States"
+          }
+         ]
+        },
+        {
+         "cells": [
+          {
+           "html": "A solo musician (one Denver agency’s posted price)",
+           "tag": "th",
+           "cls": "rate-size",
+           "scope": "row"
+          },
+          {
+           "html": "$795",
+           "cls": "num-accent"
+          },
+          {
+           "html": "Denver"
+          }
+         ]
+        },
+        {
+         "cells": [
+          {
+           "html": "A jazz band for two hours (marketplace average)",
+           "tag": "th",
+           "cls": "rate-size",
+           "scope": "row"
+          },
+          {
+           "html": "$800",
+           "cls": "num-accent"
+          },
+          {
+           "html": "United States"
+          }
+         ]
+        },
+        {
+         "cells": [
+          {
+           "html": "A cover band for three hours (marketplace average)",
+           "tag": "th",
+           "cls": "rate-size",
+           "scope": "row"
+          },
+          {
+           "html": "$1,750",
+           "cls": "num-accent"
+          },
+          {
+           "html": "United States"
+          }
+         ]
+        },
+        {
+         "cells": [
+          {
+           "html": "A band, from a trio up to a full band with horns",
+           "tag": "th",
+           "cls": "rate-size",
+           "scope": "row"
+          },
+          {
+           "html": "$2,500 to $8,000",
+           "cls": "num-accent"
+          },
+          {
+           "html": "Denver"
+          }
+         ]
+        },
+        {
+         "cells": [
+          {
+           "html": "A four to six-piece band",
+           "tag": "th",
+           "cls": "rate-size",
+           "scope": "row"
+          },
+          {
+           "html": "$4,000 to $6,000",
+           "cls": "num-accent"
+          },
+          {
+           "html": "Denver"
+          }
+         ]
+        },
+        {
+         "cells": [
+          {
+           "html": "A corporate or gala band (one premium agency’s range)",
+           "tag": "th",
+           "cls": "rate-size",
+           "scope": "row"
+          },
+          {
+           "html": "$8,000 to $18,000",
+           "cls": "num-accent"
+          },
+          {
+           "html": "Colorado"
+          }
+         ]
+        },
+        {
+         "cells": [
+          {
+           "html": "A DJ for a four-hour corporate party",
+           "tag": "th",
+           "cls": "rate-size",
+           "scope": "row"
+          },
+          {
+           "html": "$300 to $500",
+           "cls": "num-accent"
+          },
+          {
+           "html": "United States"
+          }
+         ]
+        }
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Rows",
+   "props": {
+    "id": "Rows-9",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-7",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "title": "What can change the price of a corporate event"
+      }
+     },
+     {
+      "type": "DefRows",
+      "props": {
+       "id": "DefRows-8",
+       "rows": [
+        {
+         "term": "Extra hours",
+         "text": "In the Denver market, a band can charge $200 to $400 for each extra hour."
+        },
+        {
+         "term": "Holiday weekends",
+         "text": "A holiday weekend in Denver can run 20 to 30 percent more than other dates."
+        },
+        {
+         "term": "The mountains",
+         "text": "One Colorado agency adds 10 to 15 percent for events in Vail, Aspen and Breckenridge, to cover the drive and the lodging. Learn more about <a href=\"/corporate/retreats/\">live music for corporate retreats</a>."
+        }
+       ],
+       "cls": "def-list def-list--stack"
+      }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-6",
+       "html": "Learn more about <a href=\"/blog/what-live-music-costs-corporate-event/\">what live music costs for a corporate event</a>.",
+       "cls": "note"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "RateTable",
+   "props": {
+    "id": "RateTable-13",
+    "band": "sunk",
+    "anchor": "weddings",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-10",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "title": "What wedding music costs in Denver",
+       "eyebrow": "Weddings",
+       "lede": "Here’s what couples pay for wedding music, in Colorado and across the country."
+      }
+     },
+     {
+      "type": "Table",
+      "props": {
+       "id": "Table-11",
+       "caption": "Market prices for wedding music, collected by Signet Artists.",
+       "captionCls": "rate-caption",
+       "head": [
+        {
+         "html": "What you're booking"
+        },
+        {
+         "html": "Market price"
+        },
+        {
+         "html": "Market"
+        }
+       ],
+       "rows": [
+        {
+         "cells": [
+          {
+           "html": "The average budget for a live wedding band",
+           "tag": "th",
+           "cls": "rate-size",
+           "scope": "row"
+          },
+          {
+           "html": "$2,338 to $2,858",
+           "cls": "num-accent"
+          },
+          {
+           "html": "Colorado"
+          }
+         ]
+        },
+        {
+         "cells": [
+          {
+           "html": "The average price of a wedding band",
+           "tag": "th",
+           "cls": "rate-size",
+           "scope": "row"
+          },
+          {
+           "html": "$4,500",
+           "cls": "num-accent"
+          },
+          {
+           "html": "United States"
+          }
+         ]
+        },
+        {
+         "cells": [
+          {
+           "html": "The average price of a wedding band in the West",
+           "tag": "th",
+           "cls": "rate-size",
+           "scope": "row"
+          },
+          {
+           "html": "$3,200",
+           "cls": "num-accent"
+          },
+          {
+           "html": "Western US"
+          }
+         ]
+        },
+        {
+         "cells": [
+          {
+           "html": "An acoustic duo for a four-hour reception",
+           "tag": "th",
+           "cls": "rate-size",
+           "scope": "row"
+          },
+          {
+           "html": "$1,500 to $2,500",
+           "cls": "num-accent"
+          },
+          {
+           "html": "United States"
+          }
+         ]
+        },
+        {
+         "cells": [
+          {
+           "html": "A trio for a four-hour reception",
+           "tag": "th",
+           "cls": "rate-size",
+           "scope": "row"
+          },
+          {
+           "html": "$2,000 to $3,500",
+           "cls": "num-accent"
+          },
+          {
+           "html": "United States"
+          }
+         ]
+        },
+        {
+         "cells": [
+          {
+           "html": "A string duo or trio for a ceremony or cocktail hour",
+           "tag": "th",
+           "cls": "rate-size",
+           "scope": "row"
+          },
+          {
+           "html": "$800 to $2,000",
+           "cls": "num-accent"
+          },
+          {
+           "html": "Denver"
+          }
+         ]
+        },
+        {
+         "cells": [
+          {
+           "html": "The average price of a wedding DJ",
+           "tag": "th",
+           "cls": "rate-size",
+           "scope": "row"
+          },
+          {
+           "html": "$1,800",
+           "cls": "num-accent"
+          },
+          {
+           "html": "United States"
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-12",
+       "html": "Planning a wedding? Take a look at our <a href=\"/weddings/\">wedding musicians page</a>.",
+       "cls": "note"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "RateTable",
+   "props": {
+    "id": "RateTable-17",
+    "band": "ruled",
+    "anchor": "private-parties",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-14",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "title": "What live music costs for a private party",
+       "eyebrow": "Private parties",
+       "lede": "For a birthday, an anniversary or a dinner at home, a smaller act is often the right choice."
+      }
+     },
+     {
+      "type": "Table",
+      "props": {
+       "id": "Table-15",
+       "caption": "Market prices for live music at private parties, collected by Signet Artists.",
+       "captionCls": "rate-caption",
+       "head": [
+        {
+         "html": "What you're booking"
+        },
+        {
+         "html": "Market price"
+        },
+        {
+         "html": "Market"
+        }
+       ],
+       "rows": [
+        {
+         "cells": [
+          {
+           "html": "A four-piece band",
+           "tag": "th",
+           "cls": "rate-size",
+           "scope": "row"
+          },
+          {
+           "html": "$2,500 to $7,500",
+           "cls": "num-accent"
+          },
+          {
+           "html": "United States"
+          }
+         ]
+        },
+        {
+         "cells": [
+          {
+           "html": "A cover band (marketplace average)",
+           "tag": "th",
+           "cls": "rate-size",
+           "scope": "row"
+          },
+          {
+           "html": "$1,200",
+           "cls": "num-accent"
+          },
+          {
+           "html": "Denver"
+          }
+         ]
+        },
+        {
+         "cells": [
+          {
+           "html": "A jazz band (marketplace average)",
+           "tag": "th",
+           "cls": "rate-size",
+           "scope": "row"
+          },
+          {
+           "html": "$618",
+           "cls": "num-accent"
+          },
+          {
+           "html": "Denver"
+          }
+         ]
+        },
+        {
+         "cells": [
+          {
+           "html": "A string quartet (marketplace average)",
+           "tag": "th",
+           "cls": "rate-size",
+           "scope": "row"
+          },
+          {
+           "html": "$585",
+           "cls": "num-accent"
+          },
+          {
+           "html": "Denver"
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-16",
+       "html": "Having people over? Learn more about <a href=\"/private-parties/\">live music for private parties</a>.",
+       "cls": "note"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Text",
+   "props": {
+    "id": "Text-21",
+    "band": "sunk",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-18",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "title": "Why do live music prices vary so much?"
+      }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-19",
+       "html": "Prices vary because a range can run from a trio to a large band, and because some prices include sound, travel and insurance and others don’t. A marketplace average is usually the lowest number you’ll see, since it counts a lot of short, small bookings.",
+       "cls": "prose"
+      }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-20",
+       "html": "When you compare two quotes, check what each one includes before you compare the totals. We wrote about <a href=\"/blog/how-to-read-a-band-quote/\">how to read a band quote</a>, too.",
+       "cls": "prose"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Questions",
+   "props": {
+    "id": "Questions-24",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "Title",
+      "props": {
+       "id": "Title-22",
+       "html": "Denver live music cost questions",
+       "tag": "h2",
+       "cls": "h3"
+      }
+     },
+     {
+      "type": "Faq",
+      "props": {
+       "id": "Faq-23",
+       "items": [
+        {
+         "q": "How much does live music cost for a corporate event in Denver?",
+         "a": "In the Denver market, a band can run $2,500 to $8,000, and a four to six-piece band can run $4,000 to $6,000. A solo musician or a duo costs less. Those are the market’s prices, and we’ll send you a price for your own date when you get in touch."
+        },
+        {
+         "q": "What does a wedding band cost in Denver?",
+         "a": "Colorado couples budget $2,338 to $2,858 on average for a live wedding band, and the national average is $4,500."
+        },
+        {
+         "q": "What does a string quartet cost for a wedding ceremony in Denver?",
+         "a": "In the Denver market, a string duo or trio for a ceremony or a cocktail hour can run $800 to $2,000."
+        }
+       ],
+       "schema": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "CallToAction",
+   "props": {
+    "id": "CallToAction-26",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "CloseRow",
+      "props": {
+       "id": "CloseRow-25",
+       "buttons": [
+        {
+         "label": "Check a Date",
+         "href": "/contact/",
+         "cls": "btn"
+        }
+       ],
+       "boxed": true,
+       "boxStyle": "max-width: 32rem;",
+       "title": "Have a date in mind? Send it over and we’ll reply with a price for your event.",
+       "lede": "We’ll recommend live entertainment that fits your venue and your guests."
+      }
+     }
+    ]
+   }
+  }
+ ]
+}
