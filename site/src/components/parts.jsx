@@ -91,10 +91,8 @@ export function Boxed({ style, children }) {
 // of its WebP copies, and its width and height; it stays the same <img>.
 export function Pic({ sizes, ...attrs }) {
   const s = useSite();
-  if (!attrs.alt) {
-    const d = describe(s, attrs.src);
-    if (d) attrs = { ...attrs, alt: d };
-  }
+  const d = describe(s, attrs.src);
+  if (d) attrs = { ...attrs, alt: d };
   let a = Object.entries(attrs).filter(([, v]) => v !== undefined && v !== null && v !== false);
   if (s && s.raw) {
     const pic = sizes && s.pictures ? s.pictures.of(attrs.src) : null;
@@ -114,13 +112,16 @@ export function Pic({ sizes, ...attrs }) {
   return <img {...props} />;
 }
 
-// A picture's description by its repo path (the model's IMAGE_ALTS). A
-// thumbnail under img/thumbs/ takes its original's.
+// A picture's description by its repo path (the model's IMAGE_ALTS), used in
+// place of the one the page gives. A thumbnail under img/thumbs/ takes its
+// original's, and a YouTube still is keyed as img/yt/<id>.jpg.
 function describe(s, src) {
   const alts = s && s.model && s.model.IMAGE_ALTS;
-  const p = alts && repoPath(src);
+  const yt = /^https:\/\/i\.ytimg\.com\/vi\/([\w-]{11})\//.exec(String(src || ""));
+  const p = alts && (yt ? `img/yt/${yt[1]}.jpg` : repoPath(src));
   if (!p) return "";
-  return alts[p] || alts[p.replace(/^img\/thumbs\//, "img/unsplash/")] || "";
+  const name = p.replace(/^img\/thumbs\//, "");
+  return alts[p] || alts[`img/unsplash/${name}`] || alts[`img/acts/${name}`] || "";
 }
 
 // A YouTube video as its picture and a play button: the video's poster, or

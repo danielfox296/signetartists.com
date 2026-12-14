@@ -149,8 +149,8 @@ export function createModel(c) {
 
   // Posts: published, newest first.
   const posts = c.posts.map((d) => d.root.props);
-  // Each picture's description by its repo path, for wherever a page draws it
-  // without one: an act's card photo and a post's lead photo carry theirs, and
+  // Each picture's description by its repo path, used wherever the picture is
+  // drawn: an act's card photo and a post's lead photo carry theirs, and
   // content/records/image-alts.json covers the rest and wins.
   const IMAGE_ALTS = {
     ...Object.fromEntries(Object.values(c.acts).filter((a) => a && a.img && a.alt).map((a) => [`img/${a.img}`, a.alt])),
