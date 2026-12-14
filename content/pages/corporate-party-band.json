@@ -13,8 +13,8 @@
    "schema": {
     "service": {
      "name": "Corporate party band in Denver",
-     "serviceType": "A live party band for company holiday parties, after-parties and retreats",
-     "description": "A four-piece party rock band, with two guitars, bass and drums, playing the rock and pop hits of the late 90s and 2000s for company holiday parties, after-parties and retreats in Denver and across Colorado.",
+     "serviceType": "A live party band for company holiday parties and after-parties",
+     "description": "A four-piece party rock band, with two guitars, bass and drums, playing the rock and pop hits of the late 90s and 2000s for company holiday parties and after-parties in Denver and across Colorado.",
      "areaServed": [
       "Denver",
       "Boulder",
@@ -180,10 +180,6 @@
         {
          "term": "<a href=\"/corporate/after-party/\">After-parties</a>",
          "text": "Once the conference sessions or the gala dinner are over, a rock band is a fun way to end the day."
-        },
-        {
-         "term": "<a href=\"/corporate/retreats/\">Mountain retreats</a>",
-         "text": "The band is a great choice for the closing party of a mountain retreat."
         }
        ],
        "cls": "def-list def-list--cards"
