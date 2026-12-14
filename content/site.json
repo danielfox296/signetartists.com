@@ -3,7 +3,7 @@
   "name": "Signet Artists",
   "legalName": "Entuned, LLC",
   "tagline": "Live music for your event.",
-  "intro": "Signet Artists books live music for weddings, corporate events and private parties in Denver and across Colorado, from one musician to a full band.",
+  "intro": "Signet Artists books live music for corporate events, private parties and weddings in Denver and across Colorado, from one musician to a full band.",
   "email": "hello@signetartists.com",
   "city": "Denver",
   "region": "CO",
@@ -57,30 +57,26 @@
   },
   "knowsAbout": [
    "live music for private events",
+   "corporate holiday party entertainment",
+   "client dinner music",
+   "corporate retreat evenings",
+   "jazz band for weddings and corporate events",
+   "private party and milestone birthday music",
+   "musician for a proposal or a surprise song",
    "wedding cocktail hour music",
    "wedding ceremony guitarist",
+   "string quartet and wedding violinist",
    "jazz duo and trio",
    "acoustic duo",
    "Spanish guitar and flamenco trio",
    "DJ",
-   "corporate holiday party entertainment",
-   "client dinner music",
-   "corporate retreat evenings",
-   "private party and milestone birthday music",
-   "jazz band for weddings and corporate events",
    "singer and guitarist for hire",
-   "musician for a proposal or a surprise song",
    "Christmas jazz trio",
    "folk and Americana singer-songwriter",
    "Beatles sing-along",
-   "live music for senior living and memory care",
-   "string quartet and wedding violinist"
+   "live music for senior living and memory care"
   ],
   "services": [
-   {
-    "name": "Wedding music",
-    "url": "/weddings/"
-   },
    {
     "name": "Corporate event entertainment",
     "url": "/corporate/"
@@ -88,6 +84,10 @@
    {
     "name": "Private party music",
     "url": "/private-parties/"
+   },
+   {
+    "name": "Wedding music",
+    "url": "/weddings/"
    },
    {
     "name": "Daytime live music",
@@ -126,7 +126,7 @@
   ]
  },
  "llms": {
-  "about": "Event planners book through {name} for their clients, and hotels and restaurants book it for their guests. {name} plays Denver, Boulder, Colorado Springs, Fort Collins and the Colorado mountain towns. No prices are published. What the pricing page carries is what live music costs in the Colorado market, each price with the source it came from, and Signet prices a specific night when the date is sent.",
+  "about": "Event planners book {name} for their clients, and hotels and restaurants book its musicians for their guests. {name} plays Denver, Boulder, Colorado Springs, Fort Collins and the Colorado mountain towns. No prices are published. What the pricing page carries is what live music costs in the Colorado market, each price with the source it came from, and Signet prices a specific night when the date is sent.",
   "videos": "Each clip the roster plays has its own page. {site}/video/ lists them all by act, and so does {site}/video-sitemap.xml.",
   "actsNote": "All acts and configurations are subject to availability.",
   "pricing": [
