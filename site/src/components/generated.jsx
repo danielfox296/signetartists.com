@@ -21,7 +21,7 @@ function ClipCard({ v }) {
   const secs = isoSeconds(v.duration);
   return (
     <a className="clip-card" href={href(`/${s.model.WATCH_BASE}/${v.slug}/`)}>
-      {src ? <Pic class="clip-thumb" src={src} alt="" width="320" height="180" loading="lazy" decoding="async" sizes={SIZES.clip} /> : null}
+      {src ? <Pic class="clip-thumb" src={src} alt={`A still from the video ${v.name}.`} width="320" height="180" loading="lazy" decoding="async" sizes={SIZES.clip} /> : null}
       <span className="clip-title">{v.name}</span>
       <span className="clip-time">{`${Math.floor(secs / 60)}:${String(secs % 60).padStart(2, "0")}`}</span>
     </a>

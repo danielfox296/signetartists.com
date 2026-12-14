@@ -34,6 +34,7 @@ const content = {
   lastmod: {},
   repertoire: at("repertoire.json"),
   testimonials: at("records/testimonials.json"),
+  imageAlts: at("records/image-alts.json") || {},
   logoSvg: (id) => logos[`../../img/logos/${id}.svg`] || "<svg></svg>",
   exists: (rel) => thumbs.has(rel),
 };

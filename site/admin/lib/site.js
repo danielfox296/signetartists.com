@@ -36,6 +36,7 @@ export function contentFrom(repo) {
     lastmod: {},
     repertoire: repo.json("content/repertoire.json"),
     testimonials: repo.json("content/records/testimonials.json") || null,
+    imageAlts: repo.json("content/records/image-alts.json") || {},
     layouts: { act: repo.json(ACT_LAYOUT) || null, ...Object.fromEntries(Object.entries(LAYOUT_FILES).map(([k, f]) => [k, repo.json(`content/layouts/${f}`) || null])) },
     styles: repo.json(STYLES) || null,
     logoSvg: (id) => repo.get(`img/logos/${id}.svg`) || "<svg></svg>",

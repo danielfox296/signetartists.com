@@ -70,9 +70,16 @@ def local(url: str, root: pathlib.Path):
     return root / url[len(SITE_URL) + 1 :].split("?")[0]
 
 
+REPO = pathlib.Path(__file__).resolve().parents[2]
+
+
 def picture_key(src: str) -> str:
     """One name per picture, whatever path or size copy a page uses."""
     p = re.sub(r"^(\.\./)+|^\.?/", "", src.split("?")[0])
+    p = re.sub(r"^https://i\.ytimg\.com/vi/([\w-]{11})/\w+\.jpg$", r"img/yt/\1.jpg", p)
+    if p.startswith("img/thumbs/"):
+        name = p[len("img/thumbs/"):]
+        p = next((f"img/{d}/{name}" for d in ("unsplash", "acts") if (REPO / "img" / d / name).exists()), p)
     return re.sub(r"-\d+w\.(webp|avif)$", ".jpg", p)
 
 

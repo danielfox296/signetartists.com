@@ -62,6 +62,7 @@ export function loadContent(dir = CONTENT) {
     lastmod: fs.existsSync(at("lastmod.json")) ? j(at("lastmod.json")) : {},
     repertoire: j(at("repertoire.json")),
     testimonials: fs.existsSync(at("records/testimonials.json")) ? j(at("records/testimonials.json")) : null,
+    imageAlts: fs.existsSync(at("records/image-alts.json")) ? j(at("records/image-alts.json")) : {},
     layouts: {
       act: fs.existsSync(at("layouts/act-page.json")) ? j(at("layouts/act-page.json")) : null,
       ...Object.fromEntries(Object.entries(LAYOUT_FILES).map(([k, f]) => [k, fs.existsSync(at(`layouts/${f}`)) ? j(at(`layouts/${f}`)) : null])),

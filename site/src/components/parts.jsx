@@ -2,7 +2,7 @@
    frame, the heading block and the run of paragraphs around a section's body. */
 import { createContext, Fragment, useContext } from "react";
 import { css, cx, relHtml, relUrl } from "../lib/util.js";
-import { sizesFor, srcsetOf, ytPath } from "../lib/pictures.js";
+import { repoPath, sizesFor, srcsetOf, ytPath } from "../lib/pictures.js";
 
 // What a component needs to know about the page it is on: the link prefix
 // for its depth, its URL, the site model, and (in the static build) where to
@@ -91,6 +91,10 @@ export function Boxed({ style, children }) {
 // of its WebP copies, and its width and height; it stays the same <img>.
 export function Pic({ sizes, ...attrs }) {
   const s = useSite();
+  if (!attrs.alt) {
+    const d = describe(s, attrs.src);
+    if (d) attrs = { ...attrs, alt: d };
+  }
   let a = Object.entries(attrs).filter(([, v]) => v !== undefined && v !== null && v !== false);
   if (s && s.raw) {
     const pic = sizes && s.pictures ? s.pictures.of(attrs.src) : null;
@@ -110,6 +114,15 @@ export function Pic({ sizes, ...attrs }) {
   return <img {...props} />;
 }
 
+// A picture's description by its repo path (the model's IMAGE_ALTS). A
+// thumbnail under img/thumbs/ takes its original's.
+function describe(s, src) {
+  const alts = s && s.model && s.model.IMAGE_ALTS;
+  const p = alts && repoPath(src);
+  if (!p) return "";
+  return alts[p] || alts[p.replace(/^img\/thumbs\//, "img/unsplash/")] || "";
+}
+
 // A YouTube video as its picture and a play button: the video's poster, or
 // the picture YouTube shows for it. The page's script swaps in the player,
 // playing, on a click or Enter, so nothing loads from YouTube until then.
@@ -121,7 +134,7 @@ export function YouTube({ id, src, title, allow, referrerPolicy, sizes }) {
   const pic = v && v.poster ? { src: href("/" + v.poster) } : own ? { src: href("/" + ytPath(id)) } : { src: `https://i.ytimg.com/vi/${id}/hqdefault.jpg`, width: "480", height: "360" };
   return (
     <button type="button" className="yt" data-yt={src} data-title={title} data-allow={allow} data-referrerpolicy={referrerPolicy} aria-label={title ? `Play video: ${title}` : "Play video"}>
-      <Pic src={pic.src} alt="" width={pic.width} height={pic.height} loading="lazy" decoding="async" sizes={sizes} />
+      <Pic src={pic.src} alt={title ? `A still from the video ${title}.` : ""} width={pic.width} height={pic.height} loading="lazy" decoding="async" sizes={sizes} />
       <span className="yt-play" aria-hidden="true"></span>
     </button>
   );
