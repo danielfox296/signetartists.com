@@ -134,7 +134,7 @@ export function YouTube({ id, src, title, allow, referrerPolicy, sizes }) {
   const pic = v && v.poster ? { src: href("/" + v.poster) } : own ? { src: href("/" + ytPath(id)) } : { src: `https://i.ytimg.com/vi/${id}/hqdefault.jpg`, width: "480", height: "360" };
   return (
     <button type="button" className="yt" data-yt={src} data-title={title} data-allow={allow} data-referrerpolicy={referrerPolicy} aria-label={title ? `Play video: ${title}` : "Play video"}>
-      <Pic src={pic.src} alt={title ? `A still from the video ${title}.` : ""} width={pic.width} height={pic.height} loading="lazy" decoding="async" sizes={sizes} />
+      <Pic src={pic.src} alt={title ? `${title.replace(/[.!?]+$/, "")}, a still from the video.` : ""} width={pic.width} height={pic.height} loading="lazy" decoding="async" sizes={sizes} />
       <span className="yt-play" aria-hidden="true"></span>
     </button>
   );
