@@ -1,0 +1,280 @@
+{
+ "root": {
+  "props": {
+   "path": "/weddings/mountain-weekend/",
+   "heroImage": "img/acts/acoustic-outdoor.jpg",
+   "title": "Live music for a Colorado mountain wedding weekend",
+   "description": "Live music for every part of a mountain wedding weekend in Vail, Beaver Creek, Breckenridge, Aspen or Telluride, from the welcome party to the farewell brunch.",
+   "titleExact": true,
+   "ogImage": "img/acts/acoustic-outdoor.jpg",
+   "ogImageAlt": "An acoustic guitarist from Signet's acoustic duo singing under pine trees at an outdoor wedding, in a flat cap and a cream shirt.",
+   "nav": "weddings",
+   "breadcrumb": "Mountain wedding weekend",
+   "schema": {
+    "service": {
+     "name": "Live music for a mountain wedding weekend",
+     "serviceType": "Live music for a Colorado mountain wedding weekend: welcome party, rehearsal dinner, ceremony, cocktail hour, après and farewell brunch",
+     "description": "We bring live music to each part of a wedding weekend in the Colorado mountains, from a duo at the welcome party to a guitarist at the farewell brunch, with one contact at Signet for all of it.",
+     "areaServed": [
+      "Vail",
+      "Beaver Creek",
+      "Breckenridge",
+      "Aspen",
+      "Telluride"
+     ],
+     "configs": [
+      "solo",
+      "duo",
+      "trio",
+      "quartet",
+      "dj"
+     ]
+    }
+   }
+  }
+ },
+ "content": [
+  {
+   "type": "Intro",
+   "props": {
+    "id": "Intro-1",
+    "band": "top",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-1",
+       "eyebrow": "Mountain wedding weekends",
+       "slab": true,
+       "title": "Live music for the whole wedding weekend.",
+       "titleTag": "h1",
+       "titleClass": "h2 display",
+       "lede": "A wedding in the mountains often runs three or four days. Your guests arrive on Thursday or Friday and stay through brunch on Sunday, and each of those days has a gathering that could use some music.",
+       "headingText": [
+        {
+         "html": "We can play every part of it, from a duo at the welcome party to a guitarist at the farewell brunch. One person at Signet looks after the music for the whole weekend, and your guests will probably hear the same few musicians from one day to the next."
+        }
+       ],
+       "buttons": [
+        {
+         "label": "Check a Date",
+         "href": "/contact/",
+         "cls": "btn"
+        }
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Rows",
+   "props": {
+    "id": "Rows-days",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-days",
+       "eyebrow": "Day by day",
+       "title": "What suits each part of a mountain wedding weekend",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "lede": "Most of the weekend calls for one to three musicians, so here’s what we’d suggest for each part."
+      }
+     },
+     {
+      "type": "DefRows",
+      "props": {
+       "id": "DefRows-days",
+       "cls": "def-list def-list--stack",
+       "rows": [
+        {
+         "term": "The welcome party",
+         "text": "People are seeing each other for the first time in months, and they want to talk. An <a href=\"/ensembles/acoustic-duo/\">acoustic duo</a> or a <a href=\"/ensembles/singer-guitarist/\">singer and guitarist</a> suits a patio or a restaurant. If you’d rather start with a party, <a href=\"/artists/quadrasonic/\">Quadrasonic</a> is a rock band that lives in the Vail Valley."
+        },
+        {
+         "term": "<a href=\"/weddings/rehearsal-dinner/\">The rehearsal dinner</a>",
+         "text": "A <a href=\"/ensembles/jazz-duo-trio/\">jazz duo</a> of upright bass and guitar can play through dinner and stop for each toast."
+        },
+        {
+         "term": "<a href=\"/weddings/ceremony/\">The ceremony</a>",
+         "text": "One guitarist can play your ceremony on a deck, a lawn or up the gondola on acoustic, jazz or <a href=\"/ensembles/spanish-guitarist/\">Spanish guitar</a>, with a small sound system for your officiant."
+        },
+        {
+         "term": "<a href=\"/weddings/cocktail-hour/\">The cocktail hour</a>",
+         "text": "A jazz duo or an acoustic duo, often with the same guitarist who played your ceremony, so your guests hear the same musician from the vows to the drinks."
+        },
+        {
+         "term": "The reception",
+         "text": "Already have a band for Saturday night? We’ll plan the rest of the weekend around it. If you don’t, <a href=\"/artists/tejas-singh/\">Tejas Singh</a> can start as a duo at dinner and finish as a quartet, or we can bring a <a href=\"/ensembles/dj/\">DJ</a>."
+        },
+        {
+         "term": "Après",
+         "text": "If your guests are skiing or riding the gondola on Saturday or Sunday afternoon, a guitarist can play a deck at the base while everyone comes down."
+        },
+        {
+         "term": "<a href=\"/daytime/brunch/\">The farewell brunch</a>",
+         "text": "A solo guitarist or a duo can play the last morning while people say goodbye and leave for the airport."
+        }
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Images",
+   "props": {
+    "id": "Images-1",
+    "band": "sunk",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-img",
+       "eyebrow": "The look",
+       "title": "Outdoors in the mountains",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "lede": "Here’s an acoustic guitarist playing under the pines, the kind of setup we’d bring for a ceremony, an afternoon on a deck or a brunch on a patio."
+      }
+     },
+     {
+      "type": "MediaGrid",
+      "props": {
+       "id": "MediaGrid-1",
+       "images": [
+        {
+         "src": "/img/acts/acoustic-outdoor.jpg",
+         "alt": "An acoustic guitarist from Signet's acoustic duo singing under pine trees at an outdoor wedding, in a flat cap and a cream shirt.",
+         "loading": "lazy",
+         "decoding": "async",
+         "width": "1600",
+         "height": "1200"
+        }
+       ],
+       "single": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Text",
+   "props": {
+    "id": "Text-travel",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-travel",
+       "title": "One contact and one plan for the whole weekend",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "eyebrow": "Travel and timing"
+      }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-travel-0",
+       "cls": "prose",
+       "html": "The musicians for a weekend like this travel light, so a duo can play the rehearsal dinner on Friday and your ceremony and cocktail hour on Saturday without a second trip up from Denver. We’ll plan the drive and their nights in town with you, and you’ll get one itemized invoice for the weekend."
+      }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-travel-1",
+       "cls": "prose",
+       "html": "Each mountain town has its own sound rules and its own way of getting people up the mountain, and we’ll check both with your venues. You’ll find the details for each town on our pages for <a href=\"/weddings/vail/\">Vail</a>, <a href=\"/weddings/beaver-creek/\">Beaver Creek</a>, <a href=\"/weddings/breckenridge/\">Breckenridge</a>, <a href=\"/weddings/aspen/\">Aspen</a> and <a href=\"/weddings/telluride/\">Telluride</a>, and in our <a href=\"/planners/mountain/\">mountain planning guide</a>."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Reviews",
+   "props": {
+    "id": "Reviews-testimonials",
+    "band": "sunk",
+    "title": "What clients say",
+    "limit": 4,
+    "show": 4,
+    "ids": "michelle-stephanie-f,savannah-h,colleen-s-2022-09"
+   }
+  },
+  {
+   "type": "Questions",
+   "props": {
+    "id": "Questions-1",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "Title",
+      "props": {
+       "id": "Title-q",
+       "html": "Mountain wedding weekend questions",
+       "tag": "h2",
+       "cls": "h3"
+      }
+     },
+     {
+      "type": "Faq",
+      "props": {
+       "id": "Faq-1",
+       "items": [
+        {
+         "q": "Can you play the welcome party and the brunch if we already have a band?",
+         "a": "Yes. If you’ve hired a band for Saturday night, we’ll plan the rest of the weekend around it and work the timeline out with your planner."
+        },
+        {
+         "q": "Can the same musicians play more than one day?",
+         "a": "Yes. A duo can play the rehearsal dinner on Friday and the ceremony and cocktail hour on Saturday, and we’ll plan their nights in town with you."
+        },
+        {
+         "q": "Do you charge for travel to the mountains?",
+         "a": "Yes, and we’ll include it in your total."
+        },
+        {
+         "q": "How do we get a price for the weekend?",
+         "a": "Send us your dates, where each part of the weekend is and roughly how many guests through <a href=\"/contact/\">Check a Date</a>, and we’ll get you a price for the whole weekend."
+        }
+       ],
+       "schema": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "CallToAction",
+   "props": {
+    "id": "CallToAction-1",
+    "band": "sunk",
+    "blocks": [
+     {
+      "type": "CloseRow",
+      "props": {
+       "id": "CloseRow-1",
+       "buttons": [
+        {
+         "label": "Check a Date",
+         "href": "/contact/",
+         "cls": "btn"
+        }
+       ],
+       "boxed": true,
+       "boxStyle": "max-width: 32rem;",
+       "title": "Send us the dates of your weekend and where each part is, and we’ll suggest the music for each one.",
+       "lede": "Tell us which parts you already have covered, too."
+      }
+     }
+    ]
+   }
+  }
+ ]
+}

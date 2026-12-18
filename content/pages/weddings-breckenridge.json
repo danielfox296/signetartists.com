@@ -162,6 +162,59 @@
    }
   },
   {
+   "type": "Rows",
+   "props": {
+    "id": "Rows-weekend-breck",
+    "band": "sunk",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-weekend-breck",
+       "eyebrow": "The wedding weekend",
+       "title": "Music for the rest of your Breckenridge weekend",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "lede": "A mountain wedding often runs three or four days, and your guests are in Breckenridge for all of them. Here’s what we’d suggest for the other parts of the weekend."
+      }
+     },
+     {
+      "type": "DefRows",
+      "props": {
+       "id": "DefRows-weekend-breck",
+       "cls": "def-list def-list--stack",
+       "rows": [
+        {
+         "term": "The welcome party",
+         "text": "Your guests have just driven up from Denver, and some of them are seeing each other for the first time in years. An <a href=\"/ensembles/acoustic-duo/\">acoustic duo</a> or a <a href=\"/ensembles/singer-guitarist/\">singer and guitarist</a> can play while everyone finds each other."
+        },
+        {
+         "term": "<a href=\"/weddings/rehearsal-dinner/\">The rehearsal dinner</a>",
+         "text": "A <a href=\"/ensembles/jazz-duo-trio/\">jazz duo</a> of upright bass and guitar can play through dinner and stop for each toast."
+        },
+        {
+         "term": "Après",
+         "text": "If your guests are skiing or riding the gondola that afternoon, a guitarist can play a deck at the base while everyone comes down."
+        },
+        {
+         "term": "<a href=\"/daytime/brunch/\">The farewell brunch</a>",
+         "text": "A solo guitarist or a duo can play the last morning while people say goodbye and leave for the airport."
+        }
+       ]
+      }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-weekend-breck",
+       "cls": "prose",
+       "html": "Already have a band for Saturday night? We’ll plan the rest of the weekend around it, and one person at Signet will be your contact from the welcome party to the brunch. Here’s how we plan a whole <a href=\"/weddings/mountain-weekend/\">mountain wedding weekend</a>."
+      }
+     }
+    ]
+   }
+  },
+  {
    "type": "Text",
    "props": {
     "id": "Text-13",

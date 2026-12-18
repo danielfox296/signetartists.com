@@ -1,0 +1,342 @@
+{
+ "root": {
+  "props": {
+   "path": "/weddings/beaver-creek/",
+   "heroImage": "img/acts/acoustic-outdoor.jpg",
+   "title": "Wedding music in Beaver Creek: guitarist, duo, band and DJ",
+   "description": "Planning a Beaver Creek wedding? We can bring a guitarist for the ceremony, a duo for cocktails on the plaza, and a band or DJ for the reception.",
+   "titleExact": true,
+   "ogImage": "img/acts/acoustic-outdoor.jpg",
+   "ogImageAlt": "An acoustic guitarist from Signet's acoustic duo singing under pine trees at an outdoor wedding, in a flat cap and a cream shirt.",
+   "nav": "weddings",
+   "breadcrumb": "Beaver Creek",
+   "schema": {
+    "service": {
+     "name": "Wedding music in Beaver Creek",
+     "serviceType": "Live music for weddings in Beaver Creek: ceremony guitarist, cocktail hour duo, band and DJ",
+     "description": "Getting married in Beaver Creek or Avon? We can bring a guitarist for the ceremony, a jazz or acoustic duo for the cocktail hour, and a band or DJ for the reception, with one contact for the whole weekend.",
+     "areaServed": [
+      "Beaver Creek",
+      "Avon",
+      "Bachelor Gulch",
+      "Vail"
+     ],
+     "configs": [
+      "solo",
+      "duo",
+      "trio",
+      "quartet",
+      "dj"
+     ]
+    },
+    "videos": [
+     {
+      "id": "Ck7tQx7YIik",
+      "name": "Spanish guitar for a wedding ceremony: Can't Help Falling in Love",
+      "description": "Can't Help Falling in Love as a wedding processional on Spanish guitar, a lovely fit for a ceremony in Beaver Creek.",
+      "uploadDate": "2026-09-06",
+      "duration": "PT2M40S"
+     }
+    ]
+   }
+  }
+ },
+ "content": [
+  {
+   "type": "Intro",
+   "props": {
+    "id": "Intro-1",
+    "band": "top",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-1",
+       "eyebrow": "Beaver Creek and Avon",
+       "slab": true,
+       "title": "Live music for a Beaver Creek wedding.",
+       "titleTag": "h1",
+       "titleClass": "h2 display",
+       "lede": "Beaver Creek sits above Avon, about two hours from Denver on I-70, and you can keep a wedding in the village from the welcome drinks to the last dance. We’d love to help with the music.",
+       "headingText": [
+        {
+         "html": "Book us for the ceremony, the reception or the whole <a href=\"/weddings/\">wedding</a> weekend, and you’ll have one person at Signet looking after all of it."
+        }
+       ],
+       "buttons": [
+        {
+         "label": "Check a Date",
+         "href": "/contact/",
+         "cls": "btn"
+        }
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Videos",
+   "props": {
+    "id": "Videos-1",
+    "band": "sunk",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-v",
+       "eyebrow": "Video clips",
+       "title": "Hear a wedding processional on Spanish guitar",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "lede": "Here’s Can’t Help Falling in Love on Spanish guitar, the kind of sound that suits a ceremony at the Chapel or on a deck above the village."
+      }
+     },
+     {
+      "type": "VideoGrid",
+      "props": {
+       "id": "VideoGrid-1",
+       "videos": [
+        {
+         "kind": "iframe",
+         "src": "https://www.youtube-nocookie.com/embed/Ck7tQx7YIik?rel=0",
+         "title": "Spanish guitar playing Can't Help Falling in Love for a wedding ceremony",
+         "loading": "lazy"
+        }
+       ],
+       "single": false
+      }
+     },
+     {
+      "type": "MediaGrid",
+      "props": {
+       "id": "MediaGrid-v",
+       "images": [
+        {
+         "src": "/img/acts/acoustic-outdoor.jpg",
+         "alt": "An acoustic guitarist from Signet's acoustic duo singing under pine trees at an outdoor wedding, in a flat cap and a cream shirt.",
+         "loading": "lazy",
+         "decoding": "async"
+        }
+       ],
+       "single": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Rows",
+   "props": {
+    "id": "Rows-day",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-day",
+       "eyebrow": "Wedding day music",
+       "title": "Wedding day music in Beaver Creek",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "lede": ""
+      }
+     },
+     {
+      "type": "DefRows",
+      "props": {
+       "id": "DefRows-day",
+       "cls": "def-list def-list--stack",
+       "rows": [
+        {
+         "term": "<a href=\"/weddings/ceremony/\">The ceremony</a>",
+         "text": "One guitarist can play your ceremony on acoustic, jazz or <a href=\"/ensembles/spanish-guitarist/\">Spanish guitar</a>, at The Chapel at Beaver Creek or on a lawn or deck outdoors. For an outdoor ceremony, we can bring a small sound system and a microphone for your officiant."
+        },
+        {
+         "term": "<a href=\"/weddings/cocktail-hour/\">The cocktail hour</a>",
+         "text": "A <a href=\"/ensembles/jazz-duo-trio/\">jazz duo</a> or an <a href=\"/ensembles/acoustic-duo/\">acoustic duo</a> is a lovely choice for cocktails on a terrace or by the plaza, because both are easy to talk over."
+        },
+        {
+         "term": "The reception",
+         "text": "<a href=\"/artists/tejas-singh/\">Tejas Singh</a> can start as a duo at dinner and finish as a quartet on the dance floor. <a href=\"/artists/quadrasonic/\">Quadrasonic</a> is a rock band that lives in the Vail Valley, if your crowd grew up on Pat Benatar, No Doubt and Nirvana. We can bring a <a href=\"/ensembles/dj/\">DJ</a>, too."
+        }
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Rows",
+   "props": {
+    "id": "Rows-weekend",
+    "band": "sunk",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-weekend",
+       "eyebrow": "The wedding weekend",
+       "title": "Music for the rest of your Beaver Creek weekend",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "lede": "A mountain wedding often runs three or four days, and your guests are in the valley for all of them. Here’s what we’d suggest for the other parts of the weekend."
+      }
+     },
+     {
+      "type": "DefRows",
+      "props": {
+       "id": "DefRows-weekend",
+       "cls": "def-list def-list--stack",
+       "rows": [
+        {
+         "term": "The welcome party",
+         "text": "Your guests have just driven up I-70 or flown into Eagle. An <a href=\"/ensembles/acoustic-duo/\">acoustic duo</a> or a <a href=\"/ensembles/singer-guitarist/\">singer and guitarist</a> can play while everyone finds each other."
+        },
+        {
+         "term": "<a href=\"/weddings/rehearsal-dinner/\">The rehearsal dinner</a>",
+         "text": "Beano’s Cabin up the mountain and Saddle Ridge at the top of the village both host private dinners, and a jazz duo of upright bass and guitar can play through yours and stop for each toast."
+        },
+        {
+         "term": "Après",
+         "text": "If your guests are skiing that afternoon, a guitarist can play on the plaza or a hotel deck while everyone comes down."
+        },
+        {
+         "term": "<a href=\"/daytime/brunch/\">The farewell brunch</a>",
+         "text": "A solo guitarist or a duo can play the last morning while people say goodbye and leave for the airport."
+        }
+       ]
+      }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-weekend-0",
+       "cls": "prose",
+       "html": "Already have a band for Saturday night? We’ll plan the rest of the weekend around it. Here’s how we plan a whole <a href=\"/weddings/mountain-weekend/\">mountain wedding weekend</a>."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Text",
+   "props": {
+    "id": "Text-venues",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-venues",
+       "title": "Wedding music at Beaver Creek’s hotels and venues",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "eyebrow": "Around Beaver Creek"
+      }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-venues-0",
+       "cls": "prose",
+       "html": "The Park Hyatt Beaver Creek sits on the plaza at the center of the village, and it suits a reception with a quartet or a full band. The Pines Lodge is a smaller hotel a short climb above the village, and a duo is a lovely fit for its dining spaces. The Ritz-Carlton Bachelor Gulch sits on its own along the mountain, away from the village."
+      }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-venues-1",
+       "cls": "prose",
+       "html": "The Chapel at Beaver Creek is in the village, and the guitarist who plays your ceremony there can play your cocktail hour, too. Beaver Creek sits above the town of Avon, at the bottom of the resort road, and we play weddings in Avon and <a href=\"/weddings/vail/\">Vail</a>, too."
+      }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-venues-2",
+       "cls": "prose",
+       "html": "Bringing a company group to the valley instead? See live music for a <a href=\"/corporate/retreats/beaver-creek/\">Beaver Creek corporate retreat</a>."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Reviews",
+   "props": {
+    "id": "Reviews-testimonials",
+    "band": "sunk",
+    "title": "What clients say",
+    "limit": 4,
+    "show": 4,
+    "ids": "michelle-stephanie-f,savannah-h,colleen-s-2022-09"
+   }
+  },
+  {
+   "type": "Questions",
+   "props": {
+    "id": "Questions-1",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "Title",
+      "props": {
+       "id": "Title-q",
+       "html": "Beaver Creek wedding music questions",
+       "tag": "h2",
+       "cls": "h3"
+      }
+     },
+     {
+      "type": "Faq",
+      "props": {
+       "id": "Faq-1",
+       "items": [
+        {
+         "q": "Do you play weddings in Beaver Creek?",
+         "a": "Yes. We’re based in Denver, and we play weddings in Beaver Creek, Avon and Vail, from one ceremony guitarist to a full band."
+        },
+        {
+         "q": "Do you charge for travel to Beaver Creek?",
+         "a": "Yes, and we’ll include it in your total."
+        },
+        {
+         "q": "Can a band play outdoors in Beaver Creek?",
+         "a": "Often, yes. It depends on your venue and its sound rules, so we’ll check with them before we suggest a band for an outdoor reception. A ceremony guitarist or a cocktail hour duo is usually fine. Learn more on our <a href=\"/planners/mountain/\">mountain venues page</a>."
+        }
+       ],
+       "schema": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "CallToAction",
+   "props": {
+    "id": "CallToAction-1",
+    "band": "sunk",
+    "blocks": [
+     {
+      "type": "CloseRow",
+      "props": {
+       "id": "CloseRow-1",
+       "buttons": [
+        {
+         "label": "Check a Date",
+         "href": "/contact/",
+         "cls": "btn"
+        }
+       ],
+       "boxed": true,
+       "boxStyle": "max-width: 32rem;",
+       "title": "Send us your date and your Beaver Creek venue, and we’ll suggest the music for each part of the weekend.",
+       "lede": "We’d love to hear what you have in mind."
+      }
+     }
+    ]
+   }
+  }
+ ]
+}

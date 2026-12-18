@@ -1,0 +1,262 @@
+{
+ "root": {
+  "props": {
+   "path": "/weddings/rehearsal-dinner/",
+   "heroImage": "img/acts/acoustic-outdoor.jpg",
+   "title": "Rehearsal dinner music in Denver: jazz duo, guitar, piano",
+   "description": "Live music for a rehearsal dinner in Denver or the Colorado mountains: a jazz duo, a guitarist or a pianist who plays through dinner and stops for the toasts.",
+   "titleExact": true,
+   "ogImage": "img/acts/acoustic-outdoor.jpg",
+   "ogImageAlt": "An acoustic guitarist from Signet's acoustic duo singing under pine trees at an outdoor wedding, in a flat cap and a cream shirt.",
+   "nav": "weddings",
+   "breadcrumb": "Rehearsal dinner",
+   "schema": {
+    "service": {
+     "name": "Rehearsal dinner music",
+     "serviceType": "Live music for a rehearsal dinner: jazz duo, solo guitarist, pianist or singer and guitarist",
+     "description": "We bring a jazz duo, a solo guitarist, a pianist or a singer and guitarist to rehearsal dinners in Denver and the Colorado mountains.",
+     "areaServed": [
+      "Denver",
+      "Boulder",
+      "Vail",
+      "Beaver Creek",
+      "Breckenridge",
+      "Aspen",
+      "Telluride"
+     ],
+     "configs": [
+      "solo",
+      "duo",
+      "trio"
+     ]
+    }
+   }
+  }
+ },
+ "content": [
+  {
+   "type": "Intro",
+   "props": {
+    "id": "Intro-1",
+    "band": "top",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-1",
+       "eyebrow": "Rehearsal dinners",
+       "slab": true,
+       "title": "Live music for a rehearsal dinner.",
+       "titleTag": "h1",
+       "titleClass": "h2 display",
+       "lede": "The rehearsal dinner is the night your families and the wedding party sit down together, usually the night before the wedding. People want to talk, and there are toasts to hear, so we usually suggest a duo or a soloist who plays at a level everyone can talk over.",
+       "headingText": [
+        {
+         "html": "The same musicians can come back the next day for your <a href=\"/weddings/ceremony/\">ceremony</a> and <a href=\"/weddings/cocktail-hour/\">cocktail hour</a>, and you’ll work with one person at Signet for both."
+        }
+       ],
+       "buttons": [
+        {
+         "label": "Check a Date",
+         "href": "/contact/",
+         "cls": "btn"
+        }
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Rows",
+   "props": {
+    "id": "Rows-acts",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-acts",
+       "eyebrow": "What to hire",
+       "title": "Live music that suits a rehearsal dinner",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "lede": "Each of these can play a private dining space at a restaurant, a hotel or a club."
+      }
+     },
+     {
+      "type": "DefRows",
+      "props": {
+       "id": "DefRows-acts",
+       "cls": "def-list def-list--stack",
+       "rows": [
+        {
+         "term": "<a href=\"/ensembles/jazz-duo-trio/\">A jazz duo</a>",
+         "text": "Upright bass and guitar, playing standards through dinner. Everyone at the table can hear each other, and it suits a long meal with a few courses."
+        },
+        {
+         "term": "<a href=\"/ensembles/solo-guitarist/\">A solo guitarist</a>",
+         "text": "Acoustic, jazz or <a href=\"/ensembles/spanish-guitarist/\">Spanish guitar</a>, for a smaller dinner or a patio."
+        },
+        {
+         "term": "<a href=\"/ensembles/solo-piano/\">A pianist</a>",
+         "text": "Standards and the songs your families know, for a dinner at a club or a hotel that has a piano."
+        },
+        {
+         "term": "<a href=\"/ensembles/singer-guitarist/\">A singer and guitarist</a>",
+         "text": "For a more relaxed dinner, someone who can sing the songs your crowd grew up on and keep it soft for the toasts."
+        }
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Text",
+   "props": {
+    "id": "Text-toasts",
+    "band": "sunk",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-toasts",
+       "title": "Planning the music around the toasts",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "eyebrow": "The toasts"
+      }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-toasts-0",
+       "cls": "prose",
+       "html": "Most rehearsal dinners have a run of toasts, often from people who rarely give speeches. The musicians will stop for each one and start again when it’s done. If the venue has no microphone, they can bring one with a small speaker."
+      }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-toasts-1",
+       "cls": "prose",
+       "html": "Send us the order of the evening ahead of time, and we’ll go over when dinner is served and when the toasts start, so the music fits around both."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Text",
+   "props": {
+    "id": "Text-where",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-where",
+       "title": "Rehearsal dinners in Denver and the mountains",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "eyebrow": "Denver and the mountains"
+      }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-where-0",
+       "cls": "prose",
+       "html": "In Denver, a duo fits easily in a hotel or restaurant private dining space. You can see the acts we’d pick for each one on our pages for <a href=\"/venues/\">Denver hotel venues</a>."
+      }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-where-1",
+       "cls": "prose",
+       "html": "Getting married in the mountains? The rehearsal dinner is one part of a weekend we can play from the welcome party to the farewell brunch. Here’s how we plan a whole <a href=\"/weddings/mountain-weekend/\">mountain wedding weekend</a>."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Reviews",
+   "props": {
+    "id": "Reviews-testimonials",
+    "band": "sunk",
+    "title": "What clients say",
+    "limit": 4,
+    "show": 4,
+    "ids": "michelle-stephanie-f,savannah-h,colleen-s-2022-09"
+   }
+  },
+  {
+   "type": "Questions",
+   "props": {
+    "id": "Questions-1",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "Title",
+      "props": {
+       "id": "Title-q",
+       "html": "Rehearsal dinner music questions",
+       "tag": "h2",
+       "cls": "h3"
+      }
+     },
+     {
+      "type": "Faq",
+      "props": {
+       "id": "Faq-1",
+       "items": [
+        {
+         "q": "How loud is live music at a rehearsal dinner?",
+         "a": "A duo or a soloist plays at a level where people at the same table can talk without raising their voices, and they’ll go softer or stop for the toasts."
+        },
+        {
+         "q": "Can the same musicians play our wedding the next day?",
+         "a": "Yes. The guitarist or the duo from your rehearsal dinner can come back for the ceremony and the cocktail hour, and you’ll book both with one person at Signet."
+        },
+        {
+         "q": "How do we get a price?",
+         "a": "Send us the date, the venue and roughly how many guests through <a href=\"/contact/\">Check a Date</a>, and we’ll get you a price within 24 hours."
+        }
+       ],
+       "schema": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "CallToAction",
+   "props": {
+    "id": "CallToAction-1",
+    "band": "sunk",
+    "blocks": [
+     {
+      "type": "CloseRow",
+      "props": {
+       "id": "CloseRow-1",
+       "buttons": [
+        {
+         "label": "Check a Date",
+         "href": "/contact/",
+         "cls": "btn"
+        }
+       ],
+       "boxed": true,
+       "boxStyle": "max-width: 32rem;",
+       "title": "Send us the date and the venue for your rehearsal dinner, and we’ll suggest the music.",
+       "lede": "If you’d like music for the wedding day, too, tell us about that as well."
+      }
+     }
+    ]
+   }
+  }
+ ]
+}
