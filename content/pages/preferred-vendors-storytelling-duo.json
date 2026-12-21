@@ -1,0 +1,298 @@
+{
+  "root": {
+    "props": {
+      "path": "/preferred-vendors/storytelling-duo/",
+      "title": "Storytelling Duo: Colorado Wedding Photo & Video",
+      "description": "Storytelling Duo is a husband-and-wife wedding photography and video team covering Denver, Colorado Springs and mountain venues across Colorado.",
+      "titleExact": true,
+      "nav": "planners",
+      "breadcrumb": "Storytelling Duo",
+      "schema": {
+        "vendor": {
+          "@id": "https://storytellingduo.com/#organization",
+          "name": "Storytelling Duo",
+          "url": "https://storytellingduo.com/",
+          "description": "Storytelling Duo is a husband-and-wife wedding photography and videography team in Colorado, covering Denver, Colorado Springs and mountain venues statewide.",
+          "areaServed": [
+            {
+              "@type": "Place",
+              "name": "Denver"
+            },
+            {
+              "@type": "Place",
+              "name": "Colorado Springs"
+            },
+            {
+              "@type": "Place",
+              "name": "Colorado"
+            }
+          ],
+          "knowsAbout": [
+            "Wedding photography",
+            "Wedding videography"
+          ],
+          "sameAs": [
+            "https://www.instagram.com/storytellingduo/"
+          ]
+        }
+      },
+      "heroImage": "img/vendors/storytelling-duo/mountain-meadow-walk.jpg",
+      "ogImage": "img/vendors/storytelling-duo/under-the-veil.jpg",
+      "ogImageAlt": "Wedding photography by Storytelling Duo, on Signet's preferred vendor list: a bride and groom smiling forehead to forehead under her veil."
+    }
+  },
+  "content": [
+    {
+      "type": "Intro",
+      "props": {
+        "id": "Intro-1",
+        "band": "top",
+        "blocks": [
+          {
+            "type": "Heading",
+            "props": {
+              "id": "Heading-1",
+              "eyebrow": "On our Preferred Vendor List",
+              "slab": true,
+              "title": "Storytelling Duo: Colorado wedding photography and video.",
+              "titleTag": "h1",
+              "titleClass": "h2 display",
+              "lede": "Adrian and Emilee of <a href=\"https://storytellingduo.com/\" target=\"_blank\" rel=\"noopener\">Storytelling Duo</a> are a husband-and-wife team who photograph and film weddings, so your photographs and your film come from one team.",
+              "headingText": [
+                {
+                  "html": "On their Instagram, they put it this way: “Here to capture your day, not make you pose for it.”"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "Rows",
+      "props": {
+        "id": "Rows-2",
+        "band": "sunk",
+        "blocks": [
+          {
+            "type": "Heading",
+            "props": {
+              "id": "Heading-2",
+              "title": "Storytelling Duo at a glance",
+              "titleTag": "h2",
+              "titleClass": "h2"
+            }
+          },
+          {
+            "type": "DefRows",
+            "props": {
+              "id": "DefRows-2",
+              "cls": "def-list def-list--cards",
+              "rows": [
+                {
+                  "term": "What they offer",
+                  "text": "Wedding photography and wedding films. You can book photo only, video only or both, and you pay less when you book both together."
+                },
+                {
+                  "term": "Where they work",
+                  "text": "They cover Denver, Colorado Springs and mountain venues across Colorado, and they travel for weddings outside Colorado too.",
+                  "art": "pin"
+                },
+                {
+                  "term": "On your wedding day",
+                  "text": "They cover the day for 8, 10 or 12 hours. When you book photo and video, a photographer and a videographer from their team work your wedding together."
+                },
+                {
+                  "term": "After the wedding",
+                  "text": "You get sneak peeks within a few days, then the full gallery in color and black and white, and a film they edit themselves with licensed music.",
+                  "art": "calendar"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "Text",
+      "props": {
+        "id": "Text-3",
+        "band": "ruled",
+        "blocks": [
+          {
+            "type": "Title",
+            "props": {
+              "id": "Title-3",
+              "html": "How they cover a wedding",
+              "tag": "h2",
+              "cls": "h3"
+            }
+          },
+          {
+            "type": "Paragraph",
+            "props": {
+              "id": "Paragraph-3a",
+              "cls": "prose",
+              "html": "Adrian and Emilee started out in 2021 as second shooters for another wedding company, then began taking weddings of their own. They’ve since photographed more than 100 Colorado weddings."
+            }
+          },
+          {
+            "type": "Paragraph",
+            "props": {
+              "id": "Paragraph-3b",
+              "cls": "prose",
+              "html": "They call their style documentary and candid. For most of the day, they photograph moments as they happen. They shoot in natural light and edit toward true color, so the pictures still look current years later."
+            }
+          },
+          {
+            "type": "Paragraph",
+            "props": {
+              "id": "Paragraph-3c",
+              "cls": "prose",
+              "html": "During the reception they also shoot instant Instax photos and hand them to you before you leave, so you go home with prints the same night."
+            }
+          },
+          {
+            "type": "Paragraph",
+            "props": {
+              "id": "Paragraph-3d",
+              "cls": "prose",
+              "html": "Couples who book them for the wedding can add an engagement session, a low-key way to get used to their cameras before the day."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "Images",
+      "props": {
+        "id": "Images-6",
+        "band": "ruled",
+        "blocks": [
+          {
+            "type": "Heading",
+            "props": {
+              "id": "Heading-6",
+              "title": "Wedding photographs by Storytelling Duo",
+              "titleTag": "h2",
+              "titleClass": "h2"
+            }
+          },
+          {
+            "type": "MediaGrid",
+            "props": {
+              "id": "MediaGrid-6",
+              "single": false,
+              "images": [
+                {
+                  "src": "/img/vendors/storytelling-duo/under-the-veil.jpg",
+                  "alt": "Wedding photography by Storytelling Duo, on Signet's preferred vendor list: a bride and groom smiling forehead to forehead under her veil.",
+                  "loading": "lazy",
+                  "decoding": "async"
+                },
+                {
+                  "src": "/img/vendors/storytelling-duo/veil-twirl-autumn-trees.jpg",
+                  "alt": "A groom twirls his bride on a lawn below autumn trees while her veil floats behind her, photographed by Storytelling Duo.",
+                  "loading": "lazy",
+                  "decoding": "async"
+                },
+                {
+                  "src": "/img/vendors/storytelling-duo/ceremony-cheer.jpg",
+                  "alt": "A bride throws her arm up and cheers beside the groom in a cowboy hat at the end of a ranch ceremony, photographed by Storytelling Duo.",
+                  "loading": "lazy",
+                  "decoding": "async"
+                },
+                {
+                  "src": "/img/vendors/storytelling-duo/black-and-white-pines.jpg",
+                  "alt": "A black and white photograph of a bride and groom facing each other on a hillside among tall pines, by Storytelling Duo.",
+                  "loading": "lazy",
+                  "decoding": "async"
+                },
+                {
+                  "src": "/img/vendors/storytelling-duo/dahlia-garden-hand-kiss.jpg",
+                  "alt": "A groom kisses his bride's hand in a dahlia garden while she holds an orange and pink bouquet, photographed by Storytelling Duo.",
+                  "loading": "lazy",
+                  "decoding": "async"
+                },
+                {
+                  "src": "/img/vendors/storytelling-duo/mountain-meadow-walk.jpg",
+                  "alt": "A couple holding hands as they walk through a green meadow toward the foothills, photographed by Storytelling Duo.",
+                  "loading": "lazy",
+                  "decoding": "async"
+                }
+              ]
+            }
+          },
+          {
+            "type": "Paragraph",
+            "props": {
+              "id": "Paragraph-6",
+              "cls": "note note--small",
+              "html": "All photographs on this page are by Storytelling Duo, from their Instagram, <a href=\"https://www.instagram.com/storytellingduo/\" target=\"_blank\" rel=\"noopener\">@storytellingduo</a>."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "Text",
+      "props": {
+        "id": "Text-4",
+        "band": "sunk",
+        "blocks": [
+          {
+            "type": "Title",
+            "props": {
+              "id": "Title-4",
+              "html": "Checking your date",
+              "tag": "h2",
+              "cls": "h3"
+            }
+          },
+          {
+            "type": "Paragraph",
+            "props": {
+              "id": "Paragraph-4a",
+              "cls": "prose",
+              "html": "To check your date, fill out the form on their <a href=\"https://storytellingduo.com/inquire\" target=\"_blank\" rel=\"noopener\">inquiry page</a>. They send their pricing guide right away, then set up a call to talk through your day."
+            }
+          },
+          {
+            "type": "Paragraph",
+            "props": {
+              "id": "Paragraph-4b",
+              "cls": "prose",
+              "html": "There’s more of their work in their <a href=\"https://storytellingduo.com/galleries\" target=\"_blank\" rel=\"noopener\">wedding galleries</a> and on <a href=\"https://www.instagram.com/storytellingduo/\" target=\"_blank\" rel=\"noopener\">Instagram</a>."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "CallToAction",
+      "props": {
+        "id": "CallToAction-5",
+        "band": "ruled",
+        "blocks": [
+          {
+            "type": "CloseRow",
+            "props": {
+              "id": "CloseRow-5",
+              "boxed": true,
+              "boxStyle": "max-width: 32rem;",
+              "buttons": [
+                {
+                  "label": "Check a Date",
+                  "href": "/contact/",
+                  "cls": "btn"
+                }
+              ],
+              "title": "Need live music for your wedding, too?",
+              "lede": "From the ceremony to the dance floor, we book live music all over Colorado. Take a look at <a href=\"/weddings/\">live music for your wedding</a>, or just send us your date."
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
