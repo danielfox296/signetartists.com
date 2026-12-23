@@ -1,0 +1,325 @@
+{
+ "root": {
+  "props": {
+   "path": "/artists/scott-fowler/",
+   "title": "Scott Fowler: singer-songwriter for hire in Denver",
+   "description": "Scott Fowler is a Denver singer-songwriter who plays James Taylor, The Beatles, Stevie Wonder and his own songs. You can book him solo or as a duo.",
+   "titleExact": true,
+   "ogImage": "img/scott-fowler-card.jpg",
+   "ogImageAlt": "Signet singer-songwriter Scott Fowler in a black hat and a pink corduroy shirt, singing with his eyes closed and an acoustic guitar against a graffiti wall.",
+   "nav": "music",
+   "breadcrumb": "Scott Fowler",
+   "schema": {
+    "service": {
+     "name": "Soul and folk singer-songwriter",
+     "serviceType": "Singer-songwriter covers and originals for weddings, private events and corporate events",
+     "description": "Scott Fowler plays soul, folk and pop covers and his own songs at weddings, private events and corporate events in Denver and along the Front Range, solo or as a duo.",
+     "areaServed": [
+      "Denver",
+      "Boulder",
+      "Fort Collins"
+     ],
+     "configs": [
+      "solo",
+      "duo"
+     ]
+    },
+    "act": "scott-fowler",
+    "videos": [
+     {
+      "id": "tUXYNlJQLUA",
+      "name": "Scott Fowler playing If You Want Me to Stay",
+      "description": "Scott Fowler singing Sly and the Family Stone’s If You Want Me to Stay live, with Mike Van Lowe on percussion.",
+      "uploadDate": "2022-05-01",
+      "duration": "PT5M14S"
+     },
+     {
+      "id": "6LUk0Uy2Rlg",
+      "name": "Scott Fowler at Wichita Riverfest 2025",
+      "description": "Scott Fowler playing his song Inch X Inch live at Wichita Riverfest in 2025.",
+      "uploadDate": "2025-07-17",
+      "duration": "PT58S"
+     },
+     {
+      "id": "n1nLhLPz-28",
+      "name": "Scott Fowler: Getaway",
+      "description": "The music video for Scott Fowler’s song Getaway, directed by Dre Kahmeyer.",
+      "uploadDate": "2023-10-02",
+      "duration": "PT4M25S"
+     }
+    ]
+   }
+  }
+ },
+ "content": [
+  {
+   "type": "ActHero",
+   "props": {
+    "id": "ActHero-1",
+    "band": "top",
+    "cls": "act-hero",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-1",
+       "eyebrow": "Soul and folk singer-songwriter",
+       "slab": true,
+       "title": "Scott Fowler",
+       "titleTag": "h1",
+       "titleClass": "h1 display",
+       "face": "Covers and originals on voice and acoustic guitar, solo or as a duo.",
+       "lede": "Some guests want songs they can sing along to, and some want a voice worth stopping for. Scott Fowler gives them both. He’s a Denver singer-songwriter who plays James Taylor, The Beatles and Stevie Wonder alongside his own songs, and he can play on his own for a ceremony or a dinner, or bring a second player as a duo.",
+       "buttons": [
+        {
+         "label": "Check a Date",
+         "href": "/contact/?act=scott-fowler",
+         "cls": "btn"
+        }
+       ],
+       "headingNote": "<a href=\"/planners/booking/\">Here’s how booking through Signet works</a>."
+      }
+     },
+     {
+      "type": "ActVideo",
+      "props": {
+       "id": "ActVideo-1",
+       "kind": "iframe",
+       "src": "https://www.youtube-nocookie.com/embed/tUXYNlJQLUA?rel=0",
+       "title": "Scott Fowler singing If You Want Me to Stay live, with Mike Van Lowe on percussion",
+       "loading": "lazy"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "LogoStrip",
+   "props": {
+    "id": "LogoStrip-1",
+    "band": "ruled",
+    "label": "Where our artists have played",
+    "showAlso": false
+   }
+  },
+  {
+   "type": "Text",
+   "props": {
+    "id": "Text-1",
+    "band": "ruled",
+    "narrow": true,
+    "cls": "statement",
+    "blocks": [
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-1",
+       "html": "Scott comes from three generations of musicians. His grandfather’s music was orchestral, his parents played folk, and he grew up on soul. He was touring with a funk and soul band at sixteen, and he’s been playing for more than 30 years.",
+       "cls": "prose"
+      }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-2",
+       "html": "He writes his own songs, like Getaway and Lisa, around rich chords and big melodies, and he picks his covers the same way: Fire and Rain, Fly Me to the Moon, Superstition, If You Want Me to Stay. He also plays the songs people sing along to, like Ho Hey and Free Fallin’.",
+       "cls": "prose"
+      }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-3",
+       "html": "He plays around Denver, on stages like Larimer Lounge and the Roxy on Broadway, and in 2025 he played Wichita Riverfest. For a private event, he can keep a cocktail hour easy and warm, then get your guests singing along later in the night.",
+       "cls": "prose"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "ActSizes",
+   "props": {
+    "id": "ActSizes-1",
+    "act": "scott-fowler",
+    "title": "Configurations",
+    "note": "Send us your date and we’ll help you choose the size that works best."
+   }
+  },
+  {
+   "type": "Rows",
+   "props": {
+    "id": "Rows-1",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-2",
+       "eyebrow": "Occasions",
+       "title": "Perfect booking for",
+       "titleTag": "h2",
+       "titleClass": "h2"
+      }
+     },
+     {
+      "type": "DefRows",
+      "props": {
+       "id": "DefRows-1",
+       "cls": "def-list def-list--cards",
+       "rows": [
+        {
+         "term": "<a href=\"/weddings/\">Weddings</a>",
+         "text": "Book him solo for your <a href=\"/weddings/ceremony/\">ceremony</a> and <a href=\"/weddings/cocktail-hour/\">cocktail hour</a>, then bring in the duo for dinner and a sing-along. Ask him for Fire and Rain or I Won’t Give Up for your first dance."
+        },
+        {
+         "term": "<a href=\"/private-parties/\">Birthdays and backyard parties</a>",
+         "text": "Book him for a birthday, an anniversary or a patio party, when you want songs your guests know and a singer they’ll remember."
+        },
+        {
+         "term": "<a href=\"/corporate/\">Client dinners and team nights</a>",
+         "text": "Solo, Scott can keep a dinner warm while your guests talk, and as a duo he can pick up the energy once the speeches are done."
+        }
+       ]
+      }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-10",
+       "cls": "note",
+       "html": "Planning toasts or a program? We can work the music around them with your <a href=\"/planners/run-of-show/\">run of show</a>."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Setlist",
+   "props": {
+    "id": "Setlist-1",
+    "eyebrow": "Song list",
+    "title": "A sample of his songs.",
+    "lede": "This is a sample of the covers he plays, and we’ll put the setlist together with you.",
+    "more": ""
+   }
+  },
+  {
+   "type": "Videos",
+   "props": {
+    "id": "Videos-1",
+    "band": "sunk",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-3",
+       "eyebrow": "Video Clips",
+       "title": "Watch Scott Fowler play",
+       "titleTag": "h2",
+       "titleClass": "h2"
+      }
+     },
+     {
+      "type": "VideoGrid",
+      "props": {
+       "id": "VideoGrid-1",
+       "single": false,
+       "playlist": true,
+       "videos": [
+        {
+         "kind": "iframe",
+         "src": "https://www.youtube-nocookie.com/embed/6LUk0Uy2Rlg?rel=0",
+         "title": "Scott Fowler at Wichita Riverfest 2025",
+         "loading": "lazy",
+         "caption": "<span class=\"clip-name\">Inch X Inch</span>, one of his own songs, at Wichita Riverfest"
+        },
+        {
+         "kind": "iframe",
+         "src": "https://www.youtube-nocookie.com/embed/n1nLhLPz-28?rel=0",
+         "title": "Scott Fowler: Getaway",
+         "loading": "lazy",
+         "caption": "<span class=\"clip-name\">Getaway</span>, his music video"
+        }
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Questions",
+   "props": {
+    "id": "Questions-1",
+    "band": "sunk",
+    "blocks": [
+     {
+      "type": "Title",
+      "props": {
+       "id": "Title-1",
+       "html": "Scott Fowler questions",
+       "tag": "h2",
+       "cls": "h3"
+      }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-11",
+       "html": "Still have a question? Our <a href=\"/planners/faq/\">full question list</a> may have the answer.",
+       "cls": "note"
+      }
+     },
+     {
+      "type": "Faq",
+      "props": {
+       "id": "Faq-1",
+       "schema": true,
+       "items": [
+        {
+         "q": "Does he play covers or his own songs?",
+         "a": "He plays both. His covers run from The Beatles and James Taylor to Stevie Wonder, Chris Stapleton and Bruno Mars, and he’s happy to mix in his own songs. We’ll work out the balance with you."
+        },
+        {
+         "q": "Can he keep the volume down during dinner?",
+         "a": "Yes. Solo, it’s one voice and an acoustic guitar, and your guests can talk easily."
+        },
+        {
+         "q": "Can you add songs for our first dance or a sing-along?",
+         "a": "Yes. Send us the songs that matter to you and we’ll build the setlist around them."
+        }
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "CallToAction",
+   "props": {
+    "id": "CallToAction-1",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "CloseRow",
+      "props": {
+       "id": "CloseRow-1",
+       "buttons": [
+        {
+         "label": "Check a Date",
+         "href": "/contact/?act=scott-fowler",
+         "cls": "btn"
+        }
+       ],
+       "boxed": true,
+       "boxStyle": "max-width: 32rem;",
+       "title": "Looking for a singer-songwriter for your event?",
+       "lede": "Send us your date and we’ll let you know if Scott is available and what it would cost.",
+       "note": "Want photos or video of your event? <a href=\"/event-photo-video/\">Add them to your booking</a>."
+      }
+     }
+    ]
+   }
+  }
+ ]
+}
