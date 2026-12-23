@@ -7936,3 +7936,38 @@ body {
   line-height: 1.65;
   color: var(--ink-soft);
 }
+
+/* Photo cards set out by size (solo, duo, trio, band): one row of four on a
+   wide screen, two across below that. The size leads over each photo, and
+   the cards stay plain photos, without the panel under them or the honors. */
+.section--sizes .roster-grid--photo {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+.section--sizes .roster-grid--photo .act-card--roster {
+  border: 0;
+  background: none;
+}
+.section--sizes .roster-grid--photo .roster-card-link {
+  padding-bottom: 0;
+}
+.section--sizes .roster-card-over {
+  padding: 2.75rem 1rem 0.9rem;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.88) 0%, rgba(0, 0, 0, 0.55) 55%, rgba(0, 0, 0, 0) 100%);
+}
+.section--sizes .roster-card-over .act-kind {
+  font-size: 0.95rem;
+  letter-spacing: 0.14em;
+}
+.section--sizes .roster-card-name {
+  font-size: clamp(1.1rem, 0.9rem + 0.7vw, 1.45rem);
+}
+.section--sizes .card-honor {
+  display: none;
+}
+@media (min-width: 960px) {
+  .section--sizes .roster-grid--photo {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1.25rem;
+  }
+}
