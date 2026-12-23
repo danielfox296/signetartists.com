@@ -46,6 +46,13 @@
       "description": "The music video for Scott Fowler’s song Getaway, directed by Dre Kahmeyer.",
       "uploadDate": "2023-10-02",
       "duration": "PT4M25S"
+     },
+     {
+      "id": "q7fArh50x3Q",
+      "name": "Scott Fowler: Lisa",
+      "description": "The music video for Scott Fowler’s song Lisa, directed by Dre Kahmeyer.",
+      "uploadDate": "2023-01-01",
+      "duration": "PT3M25S"
      }
     ]
    }
@@ -91,6 +98,15 @@
       }
      }
     ]
+   }
+  },
+  {
+   "type": "ActHonors",
+   "props": {
+    "id": "ActHonors-1",
+    "band": "ruled",
+    "title": "Stages and records",
+    "creditsTitle": "Where he’s played and what he’s released"
    }
   },
   {
@@ -143,7 +159,8 @@
     "id": "ActSizes-1",
     "act": "scott-fowler",
     "title": "Configurations",
-    "note": "Send us your date and we’ll help you choose the size that works best."
+    "note": "Send us your date and we’ll help you choose the size that works best.",
+    "wrapStyle": "max-width: 46rem; margin-left: max(0px, (100% - var(--wrap)) / 2 - 2rem); margin-right: auto;"
    }
   },
   {
@@ -173,6 +190,10 @@
          "text": "Book him solo for your <a href=\"/weddings/ceremony/\">ceremony</a> and <a href=\"/weddings/cocktail-hour/\">cocktail hour</a>, then bring in the duo for dinner and a sing-along. Ask him for Fire and Rain or I Won’t Give Up for your first dance."
         },
         {
+         "term": "<a href=\"/weddings/rehearsal-dinner/\">Rehearsal dinners</a>",
+         "text": "Book him solo while both families get to know each other over dinner, then let him close the night with a few songs everyone knows."
+        },
+        {
          "term": "<a href=\"/private-parties/\">Birthdays and backyard parties</a>",
          "text": "Book him for a birthday, an anniversary or a patio party, when you want songs your guests know and a singer they’ll remember."
         },
@@ -188,7 +209,7 @@
       "props": {
        "id": "Paragraph-10",
        "cls": "note",
-       "html": "Planning toasts or a program? We can work the music around them with your <a href=\"/planners/run-of-show/\">run of show</a>."
+       "html": "Planning toasts or a program? We can work the music around them with your <a href=\"/planners/run-of-show/\">run of show</a>. You can also get a general idea of what live music costs in Colorado from our <a href=\"/guides/live-music-cost-colorado/\">cost guide</a>."
       }
      }
     ]
@@ -240,6 +261,34 @@
          "title": "Scott Fowler: Getaway",
          "loading": "lazy",
          "caption": "<span class=\"clip-name\">Getaway</span>, his music video"
+        },
+        {
+         "kind": "iframe",
+         "src": "https://www.youtube-nocookie.com/embed/q7fArh50x3Q?rel=0",
+         "title": "Scott Fowler: Lisa",
+         "loading": "lazy",
+         "caption": "<span class=\"clip-name\">Lisa</span>, his music video"
+        }
+       ]
+      }
+     },
+     {
+      "type": "MediaGrid",
+      "props": {
+       "id": "MediaGrid-1",
+       "single": false,
+       "images": [
+        {
+         "src": "/img/acts/scott-fowler-graffiti.jpg",
+         "alt": "Singer-songwriter Scott Fowler in a black hat and a pink corduroy shirt, playing acoustic guitar against a graffiti wall.",
+         "loading": "lazy",
+         "decoding": "async"
+        },
+        {
+         "src": "/img/acts/scott-fowler-wall.jpg",
+         "alt": "Signet singer-songwriter Scott Fowler in a dark cap and a navy T-shirt, looking off to the side in front of a weathered blue and rust metal wall.",
+         "loading": "lazy",
+         "decoding": "async"
         }
        ]
       }
@@ -278,7 +327,7 @@
        "items": [
         {
          "q": "Does he play covers or his own songs?",
-         "a": "He plays both. His covers run from The Beatles and James Taylor to Stevie Wonder, Chris Stapleton and Bruno Mars, and he’s happy to mix in his own songs. We’ll work out the balance with you."
+         "a": "He plays both. He covers everyone from The Beatles and James Taylor to Stevie Wonder, Chris Stapleton and Bruno Mars, and he’s happy to mix in his own songs. We’ll work out the balance with you."
         },
         {
          "q": "Can he keep the volume down during dinner?",
