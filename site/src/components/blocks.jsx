@@ -428,9 +428,10 @@ export const VideoGrid = {
     videos: { type: "array", label: "Videos", getItemSummary: (v) => v.title || v.src, arrayFields: { ...videoFields, caption: rich("Caption (playlist)") } },
     single: { type: "radio", label: "Layout", options: [{ label: "Grid", value: false }, { label: "One", value: true }] },
     playlist: { type: "radio", label: "Playlist", options: [{ label: "No", value: false }, { label: "Yes", value: true }] },
+    tall: { type: "radio", label: "Video shape", options: [{ label: "Wide", value: false }, { label: "Tall (phone video)", value: true }] },
   },
-  defaultProps: { videos: [], single: false, playlist: false },
-  render: ({ videos, single, playlist, style }) => {
+  defaultProps: { videos: [], single: false, playlist: false, tall: false },
+  render: ({ videos, single, playlist, tall, style }) => {
     const list = videos || [];
     // No clips yet: nothing on the page, not an empty frame.
     if (!list.length) return null;
@@ -455,7 +456,7 @@ export const VideoGrid = {
       );
     }
     return (
-    <div className={cx("video-grid", single && "video-grid--single")} style={css(style)}>
+    <div className={cx("video-grid", single && "video-grid--single", tall && "video-grid--tall")} style={css(style)}>
       {list.map((v, i) => (
         <div className="act-video" key={i}>
           <Player v={v} sizes={single ? SIZES.single : SIZES.videos(list.length)} />

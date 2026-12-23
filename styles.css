@@ -4075,6 +4075,34 @@ main:focus {
   grid-template-columns: minmax(0, 40rem);
 }
 
+/* Phone-shot clips (Scott Fowler's covers, 2026-12-23): tall frames, three
+   across and no wider than the text column; on a phone they sit in a row
+   that scrolls sideways, so the page doesn't turn into a stack of tall
+   videos. */
+.video-grid--tall {
+  grid-template-columns: repeat(auto-fit, minmax(0, 1fr));
+  max-width: 54rem;
+}
+
+.video-grid--tall .act-video {
+  aspect-ratio: 9 / 16;
+}
+
+@media (max-width: 640px) {
+  .video-grid--tall {
+    grid-template-columns: none;
+    grid-auto-flow: column;
+    grid-auto-columns: 72%;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding-bottom: 0.5rem;
+  }
+
+  .video-grid--tall .act-video {
+    scroll-snap-align: start;
+  }
+}
+
 .media-grid {
   display: grid;
   gap: 2px;

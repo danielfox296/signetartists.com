@@ -226,18 +226,20 @@ export function makeSchema(m) {
       graph.push(vn);
     }
     for (const v of sc.videos || []) {
-      const id = v.id;
+      // A YouTube clip carries its id; a clip we host carries its file and poster.
+      const id = v.id || String(v.file || "").split("/").pop().replace(/\.[^.]+$/, "");
       const vn = {
         "@type": "VideoObject",
         "@id": `${canonical}#video-${id}`,
         name: v.name,
         description: v.description,
-        thumbnailUrl: `https://i.ytimg.com/vi/${id}/hqdefault.jpg`,
+        thumbnailUrl: v.id ? `https://i.ytimg.com/vi/${id}/hqdefault.jpg` : `${SITE_URL}/${v.poster}`,
         uploadDate: uploadDateTime(v.uploadDate),
         duration: v.duration,
-        embedUrl: `https://www.youtube-nocookie.com/embed/${id}`,
         publisher: { "@id": `${SITE_URL}/#business` },
       };
+      if (v.id) vn.embedUrl = `https://www.youtube-nocookie.com/embed/${id}`;
+      else vn.contentUrl = `${SITE_URL}/${v.file}`;
       if (m.FOOTAGE_BY_KEY[id]) vn.url = m.watchUrl(m.FOOTAGE_BY_KEY[id]);
       if (v.clips && v.clips.length) {
         vn.hasPart = v.clips.map((c) => ({ "@type": "Clip", name: c.name, startOffset: c.start, endOffset: c.end, url: `https://www.youtube.com/watch?v=${id}&t=${Math.trunc(c.start)}s` }));
