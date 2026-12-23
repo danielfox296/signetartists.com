@@ -76,47 +76,6 @@
    }
   },
   {
-   "type": "Images",
-   "props": {
-    "id": "Images-8",
-    "band": "sunk",
-    "blocks": [
-     {
-      "type": "Heading",
-      "props": {
-       "id": "Heading-5"
-      }
-     },
-     {
-      "type": "MediaGrid",
-      "props": {
-       "id": "MediaGrid-6",
-       "images": [
-        {
-         "src": "/img/loadin.jpg",
-         "alt": "Road cases for band gear stacked in a dark backstage hallway.",
-         "loading": "lazy",
-         "decoding": "async",
-         "width": "1600",
-         "height": "1200"
-        },
-        {
-         "src": "/img/outdoor.jpg",
-         "alt": "An outdoor stage: a plywood deck under a frame tent on the grass.",
-         "loading": "lazy",
-         "decoding": "async",
-         "width": "1600",
-         "height": "1200"
-        }
-       ],
-       "single": false
-      }
-     }
-    ],
-    "_file": "01b-media.html"
-   }
-  },
-  {
    "type": "Text",
    "props": {
     "id": "Text-14",
@@ -374,9 +333,39 @@
        "cls": "prose",
        "style": "max-width: 64rem;"
       }
+     },
+     {
+      "type": "Cards",
+      "props": {
+       "id": "Cards-56",
+       "source": "acts",
+       "look": "photos",
+       "acts": [
+        {
+         "act": "spanish-guitarist",
+         "kicker": "Solo"
+        },
+        {
+         "act": "roma-ransom",
+         "kicker": "Duo",
+         "photo": "/img/acts/roma-ransom-aspens.jpg"
+        },
+        {
+         "act": "chantil-dukart",
+         "kicker": "Trio",
+         "photo": "/img/acts/chantil-dukart-kuvo-holiday.jpg"
+        },
+        {
+         "act": "little-moses-jones",
+         "kicker": "Band",
+         "photo": "/img/acts/little-moses-jones-stage.jpg"
+        }
+       ]
+      }
      }
     ],
-    "_file": "04-market.html"
+    "_file": "04-market.html",
+    "cls": "section--sizes"
    }
   },
   {

@@ -7936,3 +7936,22 @@ body {
   line-height: 1.65;
   color: var(--ink-soft);
 }
+
+/* Photo cards set out by size (solo, duo, trio, band): one row of four on a
+   wide screen, two across below that, with smaller names to fit. */
+.section--sizes .roster-grid--photo {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+.section--sizes .roster-card-over {
+  padding: 3.5rem 1rem 0.9rem;
+}
+.section--sizes .roster-card-name {
+  font-size: clamp(1.15rem, 0.9rem + 0.9vw, 1.6rem);
+}
+@media (min-width: 960px) {
+  .section--sizes .roster-grid--photo {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1.25rem;
+  }
+}
