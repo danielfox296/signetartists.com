@@ -35,8 +35,8 @@
      },
      {
       "id": "6LUk0Uy2Rlg",
-      "name": "Scott Fowler at Wichita Riverfest 2025",
-      "description": "Scott Fowler playing his song Inch X Inch live at Wichita Riverfest in 2025.",
+      "name": "Scott Fowler live: Inch X Inch",
+      "description": "Scott Fowler playing his song Inch X Inch live with a full band.",
       "uploadDate": "2025-07-17",
       "duration": "PT58S"
      },
@@ -105,8 +105,8 @@
    "props": {
     "id": "ActHonors-1",
     "band": "ruled",
-    "title": "Where he’s played",
-    "creditsTitle": "Stages and singles"
+    "title": "Background",
+    "creditsTitle": "His tour and his singles"
    }
   },
   {
@@ -130,7 +130,7 @@
       "type": "Paragraph",
       "props": {
        "id": "Paragraph-1",
-       "html": "Scott comes from three generations of musicians. His grandfather’s music was orchestral, his parents played folk, and he grew up on soul. He was touring with a funk and soul band at sixteen, and he’s been playing for more than 30 years.",
+       "html": "Scott comes from three generations of musicians. His grandfather’s music was orchestral, his parents played folk, and he grew up on soul. At fifteen, he went on tour with Rudy Love & The Love Family, the Wichita soul band, and he’s been playing for more than 30 years.",
        "cls": "prose"
       }
      },
@@ -146,7 +146,7 @@
       "type": "Paragraph",
       "props": {
        "id": "Paragraph-3",
-       "html": "He plays around Denver, on stages like Larimer Lounge and the Roxy on Broadway, and in 2025 he played Wichita Riverfest. For a private event, he can keep a cocktail hour easy and warm, then get your guests singing along later in the night.",
+       "html": "He lives and plays in Denver now. For a private event, he can keep a cocktail hour easy and warm, then get your guests singing along later in the night.",
        "cls": "prose"
       }
      }
@@ -251,9 +251,9 @@
         {
          "kind": "iframe",
          "src": "https://www.youtube-nocookie.com/embed/6LUk0Uy2Rlg?rel=0",
-         "title": "Scott Fowler at Wichita Riverfest 2025",
+         "title": "Scott Fowler live: Inch X Inch",
          "loading": "lazy",
-         "caption": "<span class=\"clip-name\">Inch X Inch</span>, one of his own songs, at Wichita Riverfest"
+         "caption": "<span class=\"clip-name\">Inch X Inch</span>, one of his own songs, live with a full band"
         },
         {
          "kind": "iframe",
@@ -294,6 +294,24 @@
       }
      }
     ]
+   }
+  },
+  {
+   "type": "ActReviews",
+   "props": {
+    "id": "ActReviews-testimonials",
+    "band": "ruled",
+    "title": "What people say",
+    "show": 4
+   }
+  },
+  {
+   "type": "ActVenues",
+   "props": {
+    "id": "ActVenues-venues",
+    "band": "ruled",
+    "title": "Venues",
+    "lede": "We’d pick {name} for live music at these venues."
    }
   },
   {
