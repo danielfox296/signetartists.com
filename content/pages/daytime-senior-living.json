@@ -35,11 +35,53 @@
       "duration": "PT59S"
      },
      {
-      "id": "hIPHFuxl9YI",
-      "name": "Solo guitarist for a memory care neighborhood: Autumn Leaves",
-      "description": "Autumn Leaves played live on one guitar, a good fit for a smaller group.",
+      "id": "tUXYNlJQLUA",
+      "name": "Singer for a senior living community: Scott Fowler singing If You Want Me to Stay",
+      "description": "Scott Fowler sings If You Want Me to Stay, the Sly and the Family Stone song, live.",
+      "uploadDate": "2022-05-01",
+      "duration": "PT5M14S"
+     },
+     {
+      "id": "Cp4cfviYj3M",
+      "name": "Singer and guitarist for a senior living community: Tejas Singh live-looping No Woman No Cry",
+      "description": "Tejas Singh sings No Woman No Cry and plays guitar, with live looping.",
       "uploadDate": "2026-09-06",
-      "duration": "PT1M14S"
+      "duration": "PT2M12S"
+     },
+     {
+      "id": "wRKgmy8O9i8",
+      "name": "René Moffatt covers Blackbird by The Beatles",
+      "description": "René Moffatt playing Blackbird, the Beatles song, on acoustic guitar.",
+      "uploadDate": "2021-01-31",
+      "duration": "PT2M34S"
+     },
+     {
+      "id": "FchP_e3GIWk",
+      "name": "Emily Barnes: Say It Again, live at The Black Rose Acoustic Society",
+      "description": "Emily Barnes playing her song Say It Again live at The Black Rose Acoustic Society in Black Forest, Colorado.",
+      "uploadDate": "2025-08-10",
+      "duration": "PT3M56S"
+     },
+     {
+      "id": "YFwWCpx18gM",
+      "name": "Roma Ransom playing Caravan",
+      "description": "Roma Ransom playing Caravan at an Irish pub in Galway.",
+      "uploadDate": "2026-01-23",
+      "duration": "PT1M3S"
+     },
+     {
+      "id": "Ck7tQx7YIik",
+      "name": "Spanish guitar for a senior living community: Can’t Help Falling in Love",
+      "description": "Can’t Help Falling in Love played live on solo Spanish guitar.",
+      "uploadDate": "2026-09-06",
+      "duration": "PT2M40S"
+     },
+     {
+      "id": "NfkVbgovXQU",
+      "name": "Solo violin for a senior living community: the Andante from Bach’s Sonata No. 2",
+      "description": "The Andante from Bach’s second solo sonata on solo violin, played live.",
+      "uploadDate": "2025-11-20",
+      "duration": "PT3M55S"
      }
     ]
    }
@@ -101,10 +143,10 @@
       "props": {
        "id": "Heading-6",
        "eyebrow": "Video Clips",
-       "title": "Watch a jazz duo and a solo guitarist play",
+       "title": "Our jazz duo playing Autumn Leaves",
        "titleTag": "h2",
        "titleClass": "h2",
-       "lede": "Here’s Autumn Leaves two ways. The first clip is upright bass and guitar, and the second is one guitar."
+       "lede": "Here’s our duo on upright bass and guitar."
       }
      },
      {
@@ -117,15 +159,9 @@
          "src": "https://www.youtube-nocookie.com/embed/O2A0PKE7CXE?rel=0",
          "title": "A jazz duo, upright bass and guitar, playing Autumn Leaves",
          "loading": "lazy"
-        },
-        {
-         "kind": "iframe",
-         "src": "https://www.youtube-nocookie.com/embed/hIPHFuxl9YI?rel=0",
-         "title": "A solo jazz guitarist playing Autumn Leaves",
-         "loading": "lazy"
         }
        ],
-       "single": false
+       "single": true
       }
      }
     ],
@@ -157,10 +193,6 @@
         {
          "term": "Song list",
          "text": "We’ll play the standards and the Great American Songbook, including Autumn Leaves, All of Me and The Girl from Ipanema. The duo plays them without a singer so anyone can sing along, and a singer with a guitar can bring the words to the Beatles, Motown, folk and country songs the residents grew up with. In December, ask about the <a href=\"/ensembles/christmas-jazz-trio/\">Christmas jazz trio</a>."
-        },
-        {
-         "term": "A sing-along",
-         "text": "If you’d like your residents singing, book <a href=\"/ensembles/beatles-sing-along/\">Your Bird Can Sing</a>, two musicians who play the Beatles and invite everyone to join in on the choruses."
         },
         {
          "term": "The volume",
@@ -269,6 +301,356 @@
      }
     ],
     "_file": "03-who-plays.html"
+   }
+  },
+  {
+   "type": "ActCards",
+   "props": {
+    "id": "ActCards-48",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-49",
+       "eyebrow": "Artist Roster",
+       "title": "A few more acts for your community",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "lede": "Almost any act on our roster can come play for your residents."
+      }
+     },
+     {
+      "type": "Cards",
+      "props": {
+       "id": "Cards-50",
+       "source": "acts",
+       "look": "photos",
+       "acts": [
+        {
+         "act": "chantil-dukart",
+         "kicker": "Jazz piano and vocals"
+        },
+        {
+         "act": "mariachi-band",
+         "kicker": "Rancheras and boleros"
+        },
+        {
+         "act": "tony-medina",
+         "kicker": "Blues and roots"
+        },
+        {
+         "act": "meghan-clarisse",
+         "kicker": "Country and Americana"
+        },
+        {
+         "act": "dirty-flamenco",
+         "kicker": "Flamenco guitar"
+        },
+        {
+         "act": "christmas-jazz-trio",
+         "kicker": "In December"
+        }
+       ]
+      }
+     },
+     {
+      "type": "ButtonRow",
+      "props": {
+       "id": "ButtonRow-51",
+       "buttons": [
+        {
+         "label": "See The Full Roster",
+         "href": "/music/",
+         "cls": "btn btn--outline"
+        }
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Images",
+   "props": {
+    "id": "Images-52",
+    "band": "sunk",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-53",
+       "eyebrow": "A Beatles sing-along",
+       "title": "Your Bird Can Sing",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "lede": "If you’d like your residents singing, book <a href=\"/ensembles/beatles-sing-along/\">Your Bird Can Sing</a>, two musicians who play the Beatles and invite everyone to join in on the choruses. Hey Jude and Let It Be are on the song list."
+      }
+     },
+     {
+      "type": "MediaGrid",
+      "props": {
+       "id": "MediaGrid-54",
+       "images": [
+        {
+         "src": "/img/your-bird-can-sing-drawing.jpg",
+         "alt": "A pencil drawing of the four Beatles in scribbled lines, John Lennon in dark glasses at left, for Your Bird Can Sing, Signet's Beatles sing-along.",
+         "loading": "lazy",
+         "decoding": "async",
+         "width": "1600",
+         "height": "900"
+        }
+       ],
+       "single": true,
+       "style": "max-width: 40rem;"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Videos",
+   "props": {
+    "id": "Videos-55",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-56",
+       "eyebrow": "Soul and folk singer-songwriter",
+       "title": "Scott Fowler singing If You Want Me to Stay",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "lede": "<a href=\"/artists/scott-fowler/\">Scott Fowler</a> grew up on soul, and you can hear it in this Sly and the Family Stone song. He plays Fire and Rain and Fly Me to the Moon, too."
+      }
+     },
+     {
+      "type": "VideoGrid",
+      "props": {
+       "id": "VideoGrid-57",
+       "videos": [
+        {
+         "kind": "iframe",
+         "src": "https://www.youtube-nocookie.com/embed/tUXYNlJQLUA?rel=0",
+         "title": "Scott Fowler singing If You Want Me to Stay",
+         "loading": "lazy"
+        }
+       ],
+       "single": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Videos",
+   "props": {
+    "id": "Videos-58",
+    "band": "sunk",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-59",
+       "eyebrow": "Singer and guitarist",
+       "title": "Tejas Singh singing No Woman No Cry",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "lede": "Here’s <a href=\"/artists/tejas-singh/\">Tejas Singh</a> building the Bob Marley song from the ground up, recording each part on the spot and singing over it."
+      }
+     },
+     {
+      "type": "VideoGrid",
+      "props": {
+       "id": "VideoGrid-60",
+       "videos": [
+        {
+         "kind": "iframe",
+         "src": "https://www.youtube-nocookie.com/embed/Cp4cfviYj3M?rel=0",
+         "title": "Tejas Singh singing No Woman No Cry",
+         "loading": "lazy"
+        }
+       ],
+       "single": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Videos",
+   "props": {
+    "id": "Videos-61",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-62",
+       "eyebrow": "Original singer-songwriter",
+       "title": "René Moffatt playing Blackbird",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "lede": "<a href=\"/artists/rene-moffatt/\">René Moffatt</a> has made six records of his own songs, and he mixes in covers like this Beatles song."
+      }
+     },
+     {
+      "type": "VideoGrid",
+      "props": {
+       "id": "VideoGrid-63",
+       "videos": [
+        {
+         "kind": "iframe",
+         "src": "https://www.youtube-nocookie.com/embed/wRKgmy8O9i8?rel=0",
+         "title": "René Moffatt playing an acoustic cover of Blackbird by The Beatles",
+         "loading": "lazy"
+        }
+       ],
+       "single": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Videos",
+   "props": {
+    "id": "Videos-64",
+    "band": "sunk",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-65",
+       "eyebrow": "Folk singer-songwriter",
+       "title": "Emily Barnes singing Say It Again",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "lede": "This is one of <a href=\"/artists/emily-barnes/\">Emily Barnes</a>’s own songs. She plays Joni Mitchell and Dolly Parton alongside them."
+      }
+     },
+     {
+      "type": "VideoGrid",
+      "props": {
+       "id": "VideoGrid-66",
+       "videos": [
+        {
+         "kind": "iframe",
+         "src": "https://www.youtube-nocookie.com/embed/FchP_e3GIWk?rel=0",
+         "title": "Emily Barnes playing her song Say It Again live at The Black Rose Acoustic Society",
+         "loading": "lazy"
+        }
+       ],
+       "single": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Videos",
+   "props": {
+    "id": "Videos-67",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-68",
+       "eyebrow": "Violin and guitar duo",
+       "title": "Roma Ransom playing Caravan",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "lede": "<a href=\"/artists/roma-ransom/\">Roma Ransom</a> is a married duo from Colorado Springs. They play swing tunes like this one, along with old-time ballads and folk tunes from Romania and Eastern Europe."
+      }
+     },
+     {
+      "type": "VideoGrid",
+      "props": {
+       "id": "VideoGrid-69",
+       "videos": [
+        {
+         "kind": "iframe",
+         "src": "https://www.youtube-nocookie.com/embed/YFwWCpx18gM?rel=0",
+         "title": "Roma Ransom playing Caravan",
+         "loading": "lazy"
+        }
+       ],
+       "single": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Videos",
+   "props": {
+    "id": "Videos-70",
+    "band": "sunk",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-71",
+       "eyebrow": "Spanish guitar",
+       "title": "Can’t Help Falling in Love on one guitar",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "lede": "Here’s the Elvis Presley song, played by our <a href=\"/ensembles/spanish-guitarist/\">Spanish guitarist</a>."
+      }
+     },
+     {
+      "type": "VideoGrid",
+      "props": {
+       "id": "VideoGrid-72",
+       "videos": [
+        {
+         "kind": "iframe",
+         "src": "https://www.youtube-nocookie.com/embed/Ck7tQx7YIik?rel=0",
+         "title": "A Spanish guitarist playing Can’t Help Falling in Love",
+         "loading": "lazy"
+        }
+       ],
+       "single": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Videos",
+   "props": {
+    "id": "Videos-73",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-74",
+       "eyebrow": "Classical Strings",
+       "title": "Solo violin playing Bach",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "lede": "This is the Andante from Bach’s Sonata No. 2, played by one of our violinists. You can book <a href=\"/ensembles/string-quartet/\">one violinist, a duo, a trio or a full string quartet</a>, and Moon River and Ave Maria are on their song list."
+      }
+     },
+     {
+      "type": "VideoGrid",
+      "props": {
+       "id": "VideoGrid-75",
+       "videos": [
+        {
+         "kind": "iframe",
+         "src": "https://www.youtube-nocookie.com/embed/NfkVbgovXQU?rel=0",
+         "title": "Solo violin playing the Andante from Bach’s Sonata No. 2 in A minor",
+         "loading": "lazy"
+        }
+       ],
+       "single": true
+      }
+     }
+    ]
    }
   },
   {
