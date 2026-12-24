@@ -35,13 +35,6 @@
       "duration": "PT59S"
      },
      {
-      "id": "hIPHFuxl9YI",
-      "name": "Solo guitarist for a memory care neighborhood: Autumn Leaves",
-      "description": "Autumn Leaves played live on one guitar, a good fit for a smaller group.",
-      "uploadDate": "2026-09-06",
-      "duration": "PT1M14S"
-     },
-     {
       "id": "tUXYNlJQLUA",
       "name": "Singer for a senior living community: Scott Fowler singing If You Want Me to Stay",
       "description": "Scott Fowler sings If You Want Me to Stay, the Sly and the Family Stone song, live.",
@@ -61,13 +54,6 @@
       "description": "Can’t Help Falling in Love played live on solo Spanish guitar.",
       "uploadDate": "2026-09-06",
       "duration": "PT2M40S"
-     },
-     {
-      "id": "9OQuzySLntw",
-      "name": "Jazz duo for a senior living community: Blue Bossa on guitar and upright bass",
-      "description": "Blue Bossa played live on guitar and upright bass.",
-      "uploadDate": "2026-12-01",
-      "duration": "PT1M"
      }
     ]
    }
@@ -129,10 +115,10 @@
       "props": {
        "id": "Heading-6",
        "eyebrow": "Video Clips",
-       "title": "Watch a few of our musicians play",
+       "title": "Our jazz duo playing Autumn Leaves",
        "titleTag": "h2",
        "titleClass": "h2",
-       "lede": "Here’s Autumn Leaves two ways. The first clip is upright bass and guitar, and the second is one guitar. You can also hear Scott Fowler and Tejas Singh sing, along with Can’t Help Falling in Love on Spanish guitar and Blue Bossa from the jazz duo."
+       "lede": "Here’s our duo on upright bass and guitar."
       }
      },
      {
@@ -145,39 +131,9 @@
          "src": "https://www.youtube-nocookie.com/embed/O2A0PKE7CXE?rel=0",
          "title": "A jazz duo, upright bass and guitar, playing Autumn Leaves",
          "loading": "lazy"
-        },
-        {
-         "kind": "iframe",
-         "src": "https://www.youtube-nocookie.com/embed/hIPHFuxl9YI?rel=0",
-         "title": "A solo jazz guitarist playing Autumn Leaves",
-         "loading": "lazy"
-        },
-        {
-         "kind": "iframe",
-         "src": "https://www.youtube-nocookie.com/embed/tUXYNlJQLUA?rel=0",
-         "title": "Scott Fowler singing If You Want Me to Stay",
-         "loading": "lazy"
-        },
-        {
-         "kind": "iframe",
-         "src": "https://www.youtube-nocookie.com/embed/Cp4cfviYj3M?rel=0",
-         "title": "Tejas Singh singing No Woman No Cry",
-         "loading": "lazy"
-        },
-        {
-         "kind": "iframe",
-         "src": "https://www.youtube-nocookie.com/embed/Ck7tQx7YIik?rel=0",
-         "title": "A Spanish guitarist playing Can’t Help Falling in Love",
-         "loading": "lazy"
-        },
-        {
-         "kind": "iframe",
-         "src": "https://www.youtube-nocookie.com/embed/9OQuzySLntw?rel=0",
-         "title": "A jazz duo playing Blue Bossa on guitar and upright bass",
-         "loading": "lazy"
         }
        ],
-       "single": false
+       "single": true
       }
      }
     ],
@@ -321,6 +277,111 @@
      }
     ],
     "_file": "03-who-plays.html"
+   }
+  },
+  {
+   "type": "Videos",
+   "props": {
+    "id": "Videos-39",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-40",
+       "eyebrow": "Featured Artist",
+       "title": "Scott Fowler singing If You Want Me to Stay",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "lede": "Here’s <a href=\"/artists/scott-fowler/\">Scott Fowler</a> singing the Sly and the Family Stone song. He plays Fire and Rain and Fly Me to the Moon, too."
+      }
+     },
+     {
+      "type": "VideoGrid",
+      "props": {
+       "id": "VideoGrid-41",
+       "videos": [
+        {
+         "kind": "iframe",
+         "src": "https://www.youtube-nocookie.com/embed/tUXYNlJQLUA?rel=0",
+         "title": "Scott Fowler singing If You Want Me to Stay",
+         "loading": "lazy"
+        }
+       ],
+       "single": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Videos",
+   "props": {
+    "id": "Videos-42",
+    "band": "sunk",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-43",
+       "eyebrow": "Featured Artist",
+       "title": "Tejas Singh singing No Woman No Cry",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "lede": "Here’s <a href=\"/artists/tejas-singh/\">Tejas Singh</a> building the Bob Marley song from the ground up, recording each part on the spot and singing over it."
+      }
+     },
+     {
+      "type": "VideoGrid",
+      "props": {
+       "id": "VideoGrid-44",
+       "videos": [
+        {
+         "kind": "iframe",
+         "src": "https://www.youtube-nocookie.com/embed/Cp4cfviYj3M?rel=0",
+         "title": "Tejas Singh singing No Woman No Cry",
+         "loading": "lazy"
+        }
+       ],
+       "single": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Videos",
+   "props": {
+    "id": "Videos-45",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-46",
+       "eyebrow": "Spanish guitar",
+       "title": "Can’t Help Falling in Love on one guitar",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "lede": "Here’s the Elvis Presley song, played by our <a href=\"/ensembles/spanish-guitarist/\">Spanish guitarist</a>."
+      }
+     },
+     {
+      "type": "VideoGrid",
+      "props": {
+       "id": "VideoGrid-47",
+       "videos": [
+        {
+         "kind": "iframe",
+         "src": "https://www.youtube-nocookie.com/embed/Ck7tQx7YIik?rel=0",
+         "title": "A Spanish guitarist playing Can’t Help Falling in Love",
+         "loading": "lazy"
+        }
+       ],
+       "single": true
+      }
+     }
+    ]
    }
   },
   {
