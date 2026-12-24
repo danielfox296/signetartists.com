@@ -3694,30 +3694,12 @@ main:focus {
 
 /* ------------------------------------------------------------- sorting */
 
-/* Ships hidden and acts.js unhides it. With script off the chips never
-   appear and every act is on the page in its usual order. Since 2026-11-11
-   the chips sort the roster and never hide an act. */
-.roster-filters {
-  margin-top: 2.2rem;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 1rem;
-  padding-bottom: 1.5rem;
-  border-bottom: 1px solid var(--rule);
-}
-
-.roster-sort .catalog-chips {
-  margin-top: 0;
-}
-
-.roster-filters[hidden] {
-  display: none;
-}
+/* The sort bar ships hidden and acts.js unhides it. With script off it never
+   appears and every act is on the page in its usual order. It sorts the
+   roster and never hides an act. Its styles are with the roster's, below. */
 
 /* role="status": says which acts came first, for the eye and a screen reader. */
 .filter-count {
-  flex: 1 1 100%;
   margin: 0;
   font-size: 0.9625rem;
   color: var(--ink-faint);
@@ -3725,18 +3707,6 @@ main:focus {
 
 .filter-count:empty {
   display: none;
-}
-
-/* The heading between the acts that suit the pick and the rest of a lane. */
-.roster-more {
-  grid-column: 1 / -1;
-  margin: 0;
-  padding-top: 1.5rem;
-  border-top: 1px solid var(--rule);
-  font-size: 0.7563rem;
-  text-transform: uppercase;
-  letter-spacing: var(--track-caps);
-  color: var(--ink-faint);
 }
 
 /* The pill on a card that matches the kind of event picked. */
@@ -7088,89 +7058,289 @@ body {
   }
 }
 
-/* The roster's sort: a light bar that stays under the header while the
-   roster scrolls, so a pick shows its effect on the cards in view. */
-.roster-filters.roster-sort {
+/* The roster's sort bar: an edge to edge band, flush under the header for the
+   whole roster, so a pick shows its effect on the cards in view. The choices
+   are plain words; the picked one is a solid block. */
+.section.roster {
+  padding-top: 0;
+  border-top: 0;
+}
+.roster-bar {
   position: sticky;
-  top: var(--sort-top, 5.25rem);
+  top: var(--sort-top, 5.9rem);
   z-index: 5;
-  margin-top: 2rem;
-  padding: 0.6rem 0.75rem 0.6rem 0.6rem;
-  border: 0;
-  border-radius: 999px;
   background: var(--second);
   color: var(--near-black);
-  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.4);
-  gap: 0.5rem 0.75rem;
+  box-shadow: 0 10px 24px -12px rgba(0, 0, 0, 0.7);
 }
-.roster-sort .catalog-chips {
+.roster-bar[hidden] {
+  display: none;
+}
+.roster-bar-in {
+  display: grid;
+  grid-template-columns: auto auto auto 1fr;
+  grid-template-areas: "title event size reset";
+  align-items: center;
+  column-gap: 1.5rem;
+  min-height: 3.5rem;
+}
+/* What the bar is for. */
+.sort-title {
+  grid-area: title;
+  display: flex;
+  align-items: center;
   gap: 0.5rem;
+  margin: 0;
+  font-size: 0.8rem;
+  font-weight: 800;
+  line-height: 1;
+  text-transform: uppercase;
+  letter-spacing: var(--track-caps);
+  white-space: nowrap;
+  color: var(--near-black);
 }
-/* The size group follows the kind group after a thin rule. */
-.roster-sort .catalog-chips + .catalog-chips {
-  padding-left: 0.75rem;
-  border-left: 1.5px solid rgba(18, 18, 18, 0.25);
+.sort-title-mark {
+  flex: none;
 }
-.roster-sort .chip {
-  padding: 0.55rem 1.15rem;
+.sort-group {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 0.125rem;
+  min-width: 0;
+}
+.sort-group--event {
+  grid-area: event;
+}
+.sort-group--size {
+  grid-area: size;
+}
+/* Each group follows a thin rule. */
+.sort-group {
+  padding-left: 1.5rem;
+  border-left: 1px solid rgba(18, 18, 18, 0.28);
+}
+.sort-label {
+  flex: none;
+  margin-right: 0.5rem;
+  font-size: 0.7rem;
   font-weight: 600;
-  color: var(--near-black);
-  background: rgba(18, 18, 18, 0.06);
-  border: 1.5px solid rgba(18, 18, 18, 0.4);
+  line-height: 1.15;
+  text-transform: uppercase;
+  letter-spacing: var(--track-caps);
+  white-space: nowrap;
+  color: rgba(18, 18, 18, 0.66);
 }
-.roster-sort .chip:hover {
-  color: var(--near-black);
-  background: rgba(18, 18, 18, 0.14);
-  border-color: var(--near-black);
-}
-.roster-sort .chip[aria-pressed="true"] {
-  color: var(--near-black);
-  background: var(--red);
-  border-color: var(--red);
-}
-.roster-sort #filter-reset {
-  padding: 0.4rem 0.5rem;
+.sort-opt,
+.sort-reset {
+  appearance: none;
+  margin: 0;
   border: 0;
+  border-radius: 3px;
   background: none;
+  font: inherit;
+  font-size: 0.975rem;
+  font-weight: 600;
+  line-height: 1;
   color: var(--near-black);
+  cursor: pointer;
+}
+.sort-opt {
+  padding: 0.6rem 0.8rem;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+.sort-opt:hover {
+  background: rgba(18, 18, 18, 0.12);
+}
+.sort-opt[aria-pressed="true"] {
+  background: var(--near-black);
+  color: var(--near-white);
+}
+.sort-opt:disabled {
+  color: rgba(18, 18, 18, 0.38);
+  background: none;
+  cursor: default;
+}
+.sort-opt:focus-visible,
+.sort-reset:focus-visible {
+  outline: 2px solid var(--near-black);
+  outline-offset: 2px;
+}
+.sort-reset {
+  grid-area: reset;
+  justify-self: end;
+  padding: 0.6rem 0;
+  font-weight: 500;
   text-decoration: underline;
   text-underline-offset: 0.2em;
 }
-.roster-sort .filter-count {
-  flex: 1 1 14rem;
-  padding-right: 0.75rem;
-  font-size: 0.9rem;
-  color: #1f2b30;
+.sort-reset[hidden] {
+  display: none;
 }
-@media (max-width: 699px) {
-  .roster-filters.roster-sort {
-    top: var(--sort-top, 4.5rem);
-    flex-wrap: nowrap;
-    border-radius: 1rem;
-    padding: 0.5rem;
-    overflow-x: auto;
-    scrollbar-width: none;
+/* Narrower than one row holds: the title and Reset on a first row, the two
+   groups side by side under it. */
+@media (max-width: 1139px) {
+  .roster-bar-in {
+    grid-template-columns: auto 1fr auto;
+    grid-template-areas:
+      "title title reset"
+      "event size size";
+    min-height: 0;
+    padding-top: 0.25rem;
+    padding-bottom: 0.25rem;
   }
-  .roster-sort .catalog-chips {
-    flex: none;
-    flex-wrap: nowrap;
+  .sort-title {
+    min-height: 1.75rem;
+    font-size: 0.75rem;
   }
-  .roster-sort .chip {
-    flex: none;
-    padding: 0.5rem 0.9rem;
+  .sort-group {
+    min-height: 2.5rem;
   }
-  .roster-sort .filter-count,
-  .roster-sort #filter-reset {
+  .sort-group--event {
+    padding-left: 0;
+    border-left: 0;
+  }
+  .sort-reset {
+    padding: 0;
+    height: 1.75rem;
+    font-size: 0.9rem;
+  }
+}
+/* Narrower again: a row for each group, the labels in one column. */
+@media (max-width: 919px) {
+  .roster-bar-in {
+    grid-template-columns: 1fr auto;
+    grid-template-areas:
+      "title reset"
+      "event event"
+      "size size";
+  }
+  .sort-group--size {
+    padding-left: 0;
+    border-left: 0;
+    border-top: 1px solid rgba(18, 18, 18, 0.18);
+  }
+  .sort-group--event {
+    border-top: 1px solid rgba(18, 18, 18, 0.18);
+  }
+  .sort-label {
+    width: 5.75rem;
+    margin-right: 0.25rem;
+  }
+  .sort-opt {
+    padding: 0.55rem 0.6rem;
+    font-size: 0.95rem;
+  }
+}
+@media (max-width: 479px) {
+  .sort-label {
+    width: 2.75rem;
+    margin-right: 0.2rem;
+    white-space: normal;
+    font-size: 0.6rem;
+  }
+  .sort-opt {
+    padding: 0.55rem 0.35rem;
+    font-size: 0.875rem;
+  }
+}
+@media (max-width: 359px) {
+  .sort-label {
     display: none;
   }
-}
-.roster-lane {
-  scroll-margin-top: 12.5rem;
+  .sort-opt:first-of-type {
+    margin-left: -0.35rem;
+  }
 }
 
-/* Roster cards as panels: the photo, the size and tags and the line under
-   it read as one card, apart from the card below. A card that suits the
-   sort's pick takes a red edge. */
+/* Under the bar: what the sort does, in small type, then the lanes. While a
+   sort is on, the status line takes its place. */
+.roster-help {
+  max-width: 46rem;
+  margin-top: 1.75rem;
+}
+.roster-help-title {
+  margin: 0;
+  font-family: var(--sans);
+  font-size: 0.9625rem;
+  font-weight: 700;
+  letter-spacing: 0;
+  color: var(--ink);
+}
+.roster-help .roster-help-note {
+  margin: 0.3rem 0 0;
+  font-size: 0.9rem;
+  color: var(--ink-faint);
+}
+.roster.is-sorted .roster-help {
+  display: none;
+}
+/* After a pick: the line that names it, the acts that suit it in one group,
+   then the heading over the rest of the roster. */
+.roster .filter-count {
+  max-width: 46rem;
+  margin-top: 2rem;
+  font-size: clamp(1.2rem, 0.95rem + 1vw, 1.6rem);
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--ink);
+}
+.roster .roster-found {
+  margin-top: 1.5rem;
+}
+.roster-found[hidden],
+.roster-rest[hidden],
+.roster-lane[hidden] {
+  display: none;
+}
+.roster-rest {
+  margin: 4rem 0 0;
+  padding-top: 1.75rem;
+  border-top: 1px solid var(--rule);
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: var(--track-caps);
+  color: var(--ink-faint);
+}
+.roster .roster-lane {
+  margin-top: 2.5rem;
+  scroll-margin-top: calc(var(--sort-top, 5.9rem) + var(--sort-height, 3.5rem) + 1.25rem);
+}
+.roster .roster-lane + .roster-lane {
+  margin-top: 4.5rem;
+}
+.roster .roster-lane .heading {
+  max-width: 46rem;
+}
+.roster .roster-lane .heading .h2 {
+  font-size: clamp(1.55rem, 1.2rem + 1.1vw, 2.1rem);
+}
+.roster .roster-lane .heading .lede {
+  margin-top: 0.6rem;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: var(--ink-soft);
+}
+
+/* Roster cards: three across, two on a narrow screen, each a panel with the
+   photograph, then the size and the kinds of event in one line of small caps,
+   then a line about the act. A card that suits the sort takes a red edge. */
+.roster .roster-grid--photo {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+@media (min-width: 560px) {
+  .roster .roster-grid--photo {
+    gap: 1.5rem;
+  }
+}
+@media (min-width: 860px) {
+  .roster .roster-grid--photo {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
 .roster-grid--photo {
   gap: 2rem;
 }
@@ -7190,11 +7360,126 @@ body {
 .roster-grid--photo .roster-card-meta {
   margin-top: 1.25rem;
 }
-.roster-grid--photo .act-card--roster.is-fit {
-  border-color: var(--red);
+.roster .roster-grid--photo .roster-card-link {
+  padding-bottom: 1.25rem;
 }
-.roster-grid--photo .roster-more {
-  margin-top: 1rem;
+.roster .roster-grid--photo .roster-card-meta,
+.roster .roster-grid--photo .roster-card-line {
+  padding: 0 1.1rem;
+}
+.roster .roster-card-over {
+  padding: 4rem 1.1rem 0.95rem;
+}
+.roster .roster-card-over .act-kind {
+  margin-bottom: 0.3rem;
+  font-size: 0.7rem;
+}
+.roster .roster-card-name {
+  font-size: clamp(1.3rem, 0.9rem + 1vw, 1.65rem);
+  line-height: 1.05;
+}
+.roster .card-honor {
+  margin-top: 0.55rem;
+}
+.roster .roster-grid--photo .roster-card-meta {
+  display: block;
+  margin-top: 0.95rem;
+  font-size: 0.7rem;
+  line-height: 1.6;
+  text-transform: uppercase;
+  letter-spacing: var(--track-caps);
+  color: var(--ink-faint);
+}
+.roster .roster-card-size {
+  font-size: inherit;
+  color: var(--ink);
+}
+.roster .roster-card-meta .pill-row {
+  display: inline;
+  margin: 0;
+  padding: 0;
+}
+.roster .roster-card-meta .pill {
+  display: inline;
+  padding: 0;
+  border: 0;
+  background: none;
+  font-size: inherit;
+  color: inherit;
+  white-space: normal;
+}
+/* A dot after each item but the last, so a wrapped line never starts on one. */
+.roster .roster-card-size:has(+ .pill-row > .pill)::after,
+.roster .roster-card-meta .pill:not(:last-child)::after {
+  content: "\00a0\00b7";
+  color: var(--ink-faint);
+  font-weight: 400;
+}
+.roster .roster-card-meta .pill.pill--on {
+  background: none;
+  color: var(--ink);
+  font-weight: 700;
+}
+.roster .roster-card-line {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 4;
+  line-clamp: 4;
+  overflow: hidden;
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+@media (max-width: 559px) {
+  .roster .roster-grid--photo .roster-card-link {
+    padding-bottom: 0.9rem;
+  }
+  .roster .roster-grid--photo .roster-card-meta,
+  .roster .roster-grid--photo .roster-card-line {
+    padding: 0 0.7rem;
+  }
+  /* Two across on a phone the photograph is small, so the kind and the name
+     sit under it, not over it. */
+  .roster .roster-card-photo {
+    aspect-ratio: auto;
+    overflow: visible;
+    background: none;
+  }
+  .roster .roster-card-photo img {
+    height: auto;
+    aspect-ratio: 4 / 3;
+  }
+  .roster .roster-card-over {
+    position: static;
+    padding: 0.75rem 0.7rem 0;
+    background: none;
+  }
+  .roster .roster-card-over .act-kind {
+    margin: 0 0 0.25rem;
+    font-size: 0.6rem;
+    line-height: 1.4;
+    letter-spacing: 0.06em;
+  }
+  .roster .roster-card-name {
+    font-size: 1.05rem;
+    color: var(--ink);
+  }
+  .roster .card-honor {
+    display: none;
+  }
+  .roster .roster-grid--photo .roster-card-meta {
+    margin-top: 0.5rem;
+    font-size: 0.625rem;
+  }
+  .roster .roster-card-size {
+    display: block;
+  }
+  .roster .roster-card-size:has(+ .pill-row > .pill)::after {
+    content: none;
+  }
+  .roster .roster-card-line {
+    display: none;
+  }
 }
 @media (prefers-reduced-motion: no-preference) {
   .act-card--roster.is-moved {

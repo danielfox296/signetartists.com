@@ -972,9 +972,11 @@ const ContactForm = {
   },
 };
 
-// The roster page: the sort, then the two lanes of act cards, two across
-// with the photograph first. The sort never hides an act: the acts that suit
-// the kind of event picked move to the top of each lane, and the rest follow.
+// The roster page: the sort bar, then the two lanes of act cards. The bar is
+// the section's first child, outside the column, so it runs edge to edge and
+// stays under the header for the whole roster. The sort never hides an act:
+// the acts that suit the picks gather at the top of the roster, and the rest
+// follow in their lanes.
 const Roster = {
   label: "Roster",
   fields: {
@@ -992,11 +994,14 @@ const Roster = {
     const href = useHref();
     return (
       <>
-        <section className={bandClass(band)}>
+        <section className={`${bandClass(band)} roster`} id="roster">
+          <RosterSort more={more} sorted={sorted} />
           <div className="wrap" style={css(wrapStyle)}>
-            <H as="h2" className="h3" html={title} />
-            <H as="p" className="note" html={note} />
-            <RosterSort more={more} sorted={sorted} />
+            <div className="roster-help" id="roster-help">
+              <H as="h2" className="roster-help-title" html={title} />
+              <H as="p" className="note roster-help-note" html={note} />
+            </div>
+            <p className="filter-count" id="filter-count" role="status"></p>
             {(lanes || []).map((l, i) => (
               <div className="roster-lane" data-lane={l.lane} id={l.lane === "named" ? "featured-artists" : "house-ensembles"} key={i}>
                 <div className="heading">
@@ -1022,9 +1027,9 @@ const Roster = {
   },
 };
 
-// The sort: one chip for each kind of event some act on the roster carries,
-// leaving out a kind marked "chip": false in roster.json, then a second group
-// of chips by size.
+// The sort bar: one choice for each kind of event some act on the roster
+// carries, leaving out a kind marked "chip": false in roster.json, then the
+// sizes. One of each can be picked at a time.
 const SIZE_CHIPS = [
   { id: "solo", label: "Solo" },
   { id: "duo", label: "Duo" },
@@ -1039,15 +1044,22 @@ function RosterSort({ more, sorted }) {
   const kinds = m.roster.buckets.filter((b) => used.has(b.id) && b.chip !== false);
   const text = (h) => (h || "").replace(/<[^>]+>/g, "");
   return (
-    <div className="roster-filters roster-sort" id="roster-filters" data-more={text(more)} data-sorted={text(sorted)} hidden>
-      <div className="catalog-chips" role="group" aria-label="Kind of event">
-        {kinds.map((b) => <button key={b.id} type="button" className="chip" data-fit={b.id} aria-pressed="false" title={b.blurb}>{b.label}</button>)}
+    <div className="roster-bar" id="roster-filters" data-more={text(more)} data-sorted={text(sorted)} hidden>
+      <div className="wrap roster-bar-in" role="group" aria-labelledby="roster-bar-title">
+        <p className="sort-title" id="roster-bar-title">
+          <svg className="sort-title-mark" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M1 3.5h14M3.5 8h9M6 12.5h4" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" /></svg>
+          Filter acts
+        </p>
+        <div className="sort-group sort-group--event" role="group" aria-label="Event type">
+          <span className="sort-label" aria-hidden="true">Event type</span>
+          {kinds.map((b) => <button key={b.id} type="button" className="sort-opt" data-fit={b.id} aria-pressed="false" title={b.blurb}>{b.label}</button>)}
+        </div>
+        <div className="sort-group sort-group--size" role="group" aria-label="Size">
+          <span className="sort-label" aria-hidden="true">Size</span>
+          {SIZE_CHIPS.map((z) => <button key={z.id} type="button" className="sort-opt" data-size={z.id} aria-pressed="false">{z.label}</button>)}
+        </div>
+        <button type="button" className="sort-reset" id="filter-reset" hidden>Reset</button>
       </div>
-      <div className="catalog-chips" role="group" aria-label="Size">
-        {SIZE_CHIPS.map((z) => <button key={z.id} type="button" className="chip" data-size={z.id} aria-pressed="false">{z.label}</button>)}
-      </div>
-      <button type="button" className="btn btn--sm btn--outline" id="filter-reset" hidden>Reset</button>
-      <p className="filter-count" id="filter-count" role="status"></p>
     </div>
   );
 }

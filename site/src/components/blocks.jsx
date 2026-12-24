@@ -921,9 +921,9 @@ function RosterCard({ a }) {
           </div>
         </div>
         <div className="roster-card-meta">
-          <span className="roster-card-size">{m.actConfigRange(a)}</span>
+          <span className="roster-card-size">{m.actConfigRange(a)}</span>{" "}
           <ul className="pill-row">
-            {(a.bucket_tags || []).filter((b) => m.BUCKET_LABEL[b]).map((b) => <li key={b} className="pill" data-bucket={b}>{m.BUCKET_LABEL[b]}</li>)}
+            {(a.bucket_tags || []).filter((b) => m.BUCKET_LABEL[b]).map((b) => <Fragment key={b}><li className="pill" data-bucket={b}>{m.BUCKET_LABEL[b]}</li>{" "}</Fragment>)}
           </ul>
         </div>
         <p className="roster-card-line">{named ? m.actCardLine(a) : m.actByline(a) || m.actCardLine(a)}</p>
@@ -934,7 +934,7 @@ function RosterCard({ a }) {
 
 export function RosterGrid({ acts, id }) {
   return (
-    <div className="roster-grid roster-grid--photo" id={id}>
+    <div className="roster-grid roster-grid--photo roster-grid--sort" id={id}>
       {acts.map((a) => <RosterCard key={a.id} a={a} />)}
     </div>
   );

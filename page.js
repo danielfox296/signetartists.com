@@ -28,8 +28,9 @@
 // with one left over is allowed. A wrapping row of chips or logos that ends
 // on one item is narrowed until its rows even out. Runs on load and on every
 // width change, and again after a click or change, so filtered lists stay even.
+// The roster's sorted lanes keep their own rows even (acts.js).
 (function () {
-  var SKIP = '.breadcrumb ol, .blog-byline, .blog-row-meta, .wall-grid, .nav-mobile, .story-photos';
+  var SKIP = '.breadcrumb ol, .blog-byline, .blog-row-meta, .wall-grid, .nav-mobile, .story-photos, .roster-grid--sort';
   // Rows of award laurels and outlet marks never end on one alone, even
   // two-and-one; a photo gallery fills its last row when a count allows.
   var STRICT = '.laurels, .honor-marks';

@@ -264,6 +264,9 @@ export function buildSite(c, out) {
   if (fs.existsSync(analyticsPath)) headSite = { ...headSite, analyticsVersion: fingerprint(fs.readFileSync(analyticsPath, "utf8")) };
   const pagePath = path.join(REPO, "page.js");
   if (fs.existsSync(pagePath)) headSite = { ...headSite, pageVersion: fingerprint(fs.readFileSync(pagePath, "utf8")) };
+  // acts.js is loaded from the body of the pages that use it.
+  const actsPath = path.join(REPO, "acts.js");
+  const actsVersion = fs.existsSync(actsPath) ? fingerprint(fs.readFileSync(actsPath, "utf8")) : "";
   const enquiryPath = path.join(REPO, "enquiry.js");
   if (fs.existsSync(enquiryPath)) headSite = { ...headSite, enquiryVersion: fingerprint(fs.readFileSync(enquiryPath, "utf8")) };
 
@@ -321,6 +324,7 @@ export function buildSite(c, out) {
       ctx
     );
     if (first) body = hero(body);
+    if (actsVersion) body = body.replace(/(acts\.js)("><\/script>)/g, `$1?v=${actsVersion}$2`);
     body = hubOnce(body);
     if (m.site.crispId && !focus) body = chatButtons(body);
     const canonical = m.canonicalFor(output);
