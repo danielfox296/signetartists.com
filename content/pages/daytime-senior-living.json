@@ -40,6 +40,34 @@
       "description": "Autumn Leaves played live on one guitar, a good fit for a smaller group.",
       "uploadDate": "2026-09-06",
       "duration": "PT1M14S"
+     },
+     {
+      "id": "tUXYNlJQLUA",
+      "name": "Singer for a senior living community: Scott Fowler singing If You Want Me to Stay",
+      "description": "Scott Fowler sings If You Want Me to Stay, the Sly and the Family Stone song, live.",
+      "uploadDate": "2022-05-01",
+      "duration": "PT5M14S"
+     },
+     {
+      "id": "Cp4cfviYj3M",
+      "name": "Singer and guitarist for a senior living community: Tejas Singh live-looping No Woman No Cry",
+      "description": "Tejas Singh sings No Woman No Cry and plays guitar, with live looping.",
+      "uploadDate": "2026-09-06",
+      "duration": "PT2M12S"
+     },
+     {
+      "id": "Ck7tQx7YIik",
+      "name": "Spanish guitar for a senior living community: Can’t Help Falling in Love",
+      "description": "Can’t Help Falling in Love played live on solo Spanish guitar.",
+      "uploadDate": "2026-09-06",
+      "duration": "PT2M40S"
+     },
+     {
+      "id": "9OQuzySLntw",
+      "name": "Jazz duo for a senior living community: Blue Bossa on guitar and upright bass",
+      "description": "Blue Bossa played live on guitar and upright bass.",
+      "uploadDate": "2026-12-01",
+      "duration": "PT1M"
      }
     ]
    }
@@ -101,10 +129,10 @@
       "props": {
        "id": "Heading-6",
        "eyebrow": "Video Clips",
-       "title": "Watch a jazz duo and a solo guitarist play",
+       "title": "Watch a few of our musicians play",
        "titleTag": "h2",
        "titleClass": "h2",
-       "lede": "Here’s Autumn Leaves two ways. The first clip is upright bass and guitar, and the second is one guitar."
+       "lede": "Here’s Autumn Leaves two ways. The first clip is upright bass and guitar, and the second is one guitar. You can also hear Scott Fowler and Tejas Singh sing, along with Can’t Help Falling in Love on Spanish guitar and Blue Bossa from the jazz duo."
       }
      },
      {
@@ -122,6 +150,30 @@
          "kind": "iframe",
          "src": "https://www.youtube-nocookie.com/embed/hIPHFuxl9YI?rel=0",
          "title": "A solo jazz guitarist playing Autumn Leaves",
+         "loading": "lazy"
+        },
+        {
+         "kind": "iframe",
+         "src": "https://www.youtube-nocookie.com/embed/tUXYNlJQLUA?rel=0",
+         "title": "Scott Fowler singing If You Want Me to Stay",
+         "loading": "lazy"
+        },
+        {
+         "kind": "iframe",
+         "src": "https://www.youtube-nocookie.com/embed/Cp4cfviYj3M?rel=0",
+         "title": "Tejas Singh singing No Woman No Cry",
+         "loading": "lazy"
+        },
+        {
+         "kind": "iframe",
+         "src": "https://www.youtube-nocookie.com/embed/Ck7tQx7YIik?rel=0",
+         "title": "A Spanish guitarist playing Can’t Help Falling in Love",
+         "loading": "lazy"
+        },
+        {
+         "kind": "iframe",
+         "src": "https://www.youtube-nocookie.com/embed/9OQuzySLntw?rel=0",
+         "title": "A jazz duo playing Blue Bossa on guitar and upright bass",
          "loading": "lazy"
         }
        ],
