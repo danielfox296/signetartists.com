@@ -975,7 +975,8 @@ const ContactForm = {
 // The roster page: the sort bar, then the two lanes of act cards. The bar is
 // the section's first child, outside the column, so it runs edge to edge and
 // stays under the header for the whole roster. The sort never hides an act:
-// the acts that suit the picks move to the top of each lane, and the rest follow.
+// the acts that suit the picks gather at the top of the roster, and the rest
+// follow in their lanes.
 const Roster = {
   label: "Roster",
   fields: {
@@ -1044,12 +1045,16 @@ function RosterSort({ more, sorted }) {
   const text = (h) => (h || "").replace(/<[^>]+>/g, "");
   return (
     <div className="roster-bar" id="roster-filters" data-more={text(more)} data-sorted={text(sorted)} hidden>
-      <div className="wrap roster-bar-in">
-        <div className="sort-group" role="group" aria-label="Kind of event">
-          <span className="sort-label" aria-hidden="true">Event</span>
+      <div className="wrap roster-bar-in" role="group" aria-labelledby="roster-bar-title">
+        <p className="sort-title" id="roster-bar-title">
+          <svg className="sort-title-mark" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M1 3.5h14M3.5 8h9M6 12.5h4" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" /></svg>
+          Filter acts
+        </p>
+        <div className="sort-group sort-group--event" role="group" aria-label="Event type">
+          <span className="sort-label" aria-hidden="true">Event type</span>
           {kinds.map((b) => <button key={b.id} type="button" className="sort-opt" data-fit={b.id} aria-pressed="false" title={b.blurb}>{b.label}</button>)}
         </div>
-        <div className="sort-group" role="group" aria-label="Size">
+        <div className="sort-group sort-group--size" role="group" aria-label="Size">
           <span className="sort-label" aria-hidden="true">Size</span>
           {SIZE_CHIPS.map((z) => <button key={z.id} type="button" className="sort-opt" data-size={z.id} aria-pressed="false">{z.label}</button>)}
         </div>

@@ -3709,18 +3709,6 @@ main:focus {
   display: none;
 }
 
-/* The heading between the acts that suit the pick and the rest of a lane. */
-.roster-more {
-  grid-column: 1 / -1;
-  margin: 0;
-  padding-top: 1.5rem;
-  border-top: 1px solid var(--rule);
-  font-size: 0.7563rem;
-  text-transform: uppercase;
-  letter-spacing: var(--track-caps);
-  color: var(--ink-faint);
-}
-
 /* The pill on a card that matches the kind of event picked. */
 .pill.pill--on {
   background: var(--red);
@@ -7089,28 +7077,58 @@ body {
   display: none;
 }
 .roster-bar-in {
+  display: grid;
+  grid-template-columns: auto auto auto 1fr;
+  grid-template-areas: "title event size reset";
+  align-items: center;
+  column-gap: 1.5rem;
+  min-height: 3.5rem;
+}
+/* What the bar is for. */
+.sort-title {
+  grid-area: title;
   display: flex;
   align-items: center;
-  gap: 0 1.5rem;
-  min-height: 3.5rem;
+  gap: 0.5rem;
+  margin: 0;
+  font-size: 0.8rem;
+  font-weight: 800;
+  line-height: 1;
+  text-transform: uppercase;
+  letter-spacing: var(--track-caps);
+  white-space: nowrap;
+  color: var(--near-black);
+}
+.sort-title-mark {
+  flex: none;
 }
 .sort-group {
   display: flex;
   flex-wrap: nowrap;
   align-items: center;
   gap: 0.125rem;
+  min-width: 0;
 }
-/* The size group follows the kinds of event after a thin rule. */
-.sort-group + .sort-group {
+.sort-group--event {
+  grid-area: event;
+}
+.sort-group--size {
+  grid-area: size;
+}
+/* Each group follows a thin rule. */
+.sort-group {
   padding-left: 1.5rem;
   border-left: 1px solid rgba(18, 18, 18, 0.28);
 }
 .sort-label {
+  flex: none;
   margin-right: 0.5rem;
   font-size: 0.7rem;
   font-weight: 600;
+  line-height: 1.15;
   text-transform: uppercase;
   letter-spacing: var(--track-caps);
+  white-space: nowrap;
   color: rgba(18, 18, 18, 0.66);
 }
 .sort-opt,
@@ -7149,7 +7167,8 @@ body {
   outline-offset: 2px;
 }
 .sort-reset {
-  margin-left: auto;
+  grid-area: reset;
+  justify-self: end;
   padding: 0.6rem 0;
   font-weight: 500;
   text-decoration: underline;
@@ -7158,47 +7177,79 @@ body {
 .sort-reset[hidden] {
   display: none;
 }
-@media (max-width: 859px) {
+/* Narrower than one row holds: the title and Reset on a first row, the two
+   groups side by side under it. */
+@media (max-width: 1139px) {
   .roster-bar-in {
-    position: relative;
-    flex-direction: column;
-    align-items: stretch;
-    gap: 0;
+    grid-template-columns: auto 1fr auto;
+    grid-template-areas:
+      "title title reset"
+      "event size size";
     min-height: 0;
     padding-top: 0.25rem;
     padding-bottom: 0.25rem;
   }
+  .sort-title {
+    min-height: 1.75rem;
+    font-size: 0.75rem;
+  }
   .sort-group {
     min-height: 2.5rem;
   }
-  .sort-group + .sort-group {
+  .sort-group--event {
+    padding-left: 0;
+    border-left: 0;
+  }
+  .sort-reset {
+    padding: 0;
+    height: 1.75rem;
+    font-size: 0.9rem;
+  }
+}
+/* Narrower again: a row for each group, the labels in one column. */
+@media (max-width: 919px) {
+  .roster-bar-in {
+    grid-template-columns: 1fr auto;
+    grid-template-areas:
+      "title reset"
+      "event event"
+      "size size";
+  }
+  .sort-group--size {
     padding-left: 0;
     border-left: 0;
     border-top: 1px solid rgba(18, 18, 18, 0.18);
   }
+  .sort-group--event {
+    border-top: 1px solid rgba(18, 18, 18, 0.18);
+  }
   .sort-label {
-    width: 3rem;
+    width: 5.75rem;
     margin-right: 0.25rem;
   }
   .sort-opt {
     padding: 0.55rem 0.6rem;
     font-size: 0.95rem;
   }
-  .sort-reset {
-    position: absolute;
-    right: 1.25rem;
-    bottom: 0.25rem;
-    height: 2.5rem;
-    padding: 0;
-    font-size: 0.9rem;
+}
+@media (max-width: 479px) {
+  .sort-label {
+    width: 2.75rem;
+    margin-right: 0.2rem;
+    white-space: normal;
+    font-size: 0.6rem;
+  }
+  .sort-opt {
+    padding: 0.55rem 0.35rem;
+    font-size: 0.875rem;
   }
 }
-@media (max-width: 419px) {
+@media (max-width: 359px) {
   .sort-label {
     display: none;
   }
   .sort-opt:first-of-type {
-    margin-left: -0.6rem;
+    margin-left: -0.35rem;
   }
 }
 
@@ -7224,11 +7275,33 @@ body {
 .roster.is-sorted .roster-help {
   display: none;
 }
+/* After a pick: the line that names it, the acts that suit it in one group,
+   then the heading over the rest of the roster. */
 .roster .filter-count {
-  margin-top: 1.75rem;
-  font-size: 0.9625rem;
-  font-weight: 600;
+  max-width: 46rem;
+  margin-top: 2rem;
+  font-size: clamp(1.2rem, 0.95rem + 1vw, 1.6rem);
+  font-weight: 700;
+  line-height: 1.25;
   color: var(--ink);
+}
+.roster .roster-found {
+  margin-top: 1.5rem;
+}
+.roster-found[hidden],
+.roster-rest[hidden],
+.roster-lane[hidden] {
+  display: none;
+}
+.roster-rest {
+  margin: 4rem 0 0;
+  padding-top: 1.75rem;
+  border-top: 1px solid var(--rule);
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: var(--track-caps);
+  color: var(--ink-faint);
 }
 .roster .roster-lane {
   margin-top: 2.5rem;
@@ -7344,7 +7417,7 @@ body {
 }
 .roster .roster-card-meta .pill.pill--on {
   background: none;
-  color: var(--red);
+  color: var(--ink);
   font-weight: 700;
 }
 .roster .roster-card-line {
@@ -7356,12 +7429,6 @@ body {
   margin-top: 0.5rem;
   font-size: 0.9rem;
   line-height: 1.5;
-}
-.roster-grid--photo .act-card--roster.is-fit {
-  border-color: var(--red);
-}
-.roster-grid--photo .roster-more {
-  margin-top: 1rem;
 }
 @media (max-width: 559px) {
   .roster .roster-grid--photo .roster-card-link {

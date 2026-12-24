@@ -8,13 +8,14 @@
  * file unhides it. With script off, or if this file fails to load, every act
  * on the roster is still on the page in its usual order.
  *
- * The roster sorts and never hides. The bar carries two groups: the kinds of
+ * The roster sorts and never hides. The bar carries two groups: the types of
  * event (the cards' data-buckets) and the sizes (Solo, Duo, Trio, Band, DJ,
  * from the cards' data-configs). One of each can be picked. The acts that
- * suit every pick move to the top of each lane, their matching tags are
- * marked, and the rest follow under a heading. Picking a choice again, or
- * Reset, undoes it. A choice no act would suit beside the other pick is
- * switched off until that pick changes.
+ * suit every pick, from both lanes, gather in one group at the top of the
+ * roster under a line that names the pick, and the rest stay in their lanes
+ * under a heading. Picking a choice again, or Reset, undoes it. A choice no
+ * act would suit beside the other pick is switched off until that pick
+ * changes.
  *
  * ?night=<bucket> and ?size=<id> open the page sorted, and the address keeps
  * up with the picks, so coming back from an act's page finds the roster as
@@ -82,25 +83,39 @@
     return night || size;
   }
 
-  // A lane's rows never end on one card under three or more: the last two
-  // cards of such a run start a row of their own.
+  // The group the picked acts gather in, and the heading over the rest. Both
+  // sit between the status line and the first lane.
+  var lanes = grids.map(function (grid) { return grid.closest(".roster-lane"); });
+  var found = document.createElement("div");
+  found.className = "roster-grid roster-grid--photo roster-grid--sort roster-found";
+  found.hidden = true;
+  var restHead = document.createElement("p");
+  restHead.className = "roster-rest";
+  restHead.textContent = moreText;
+  restHead.hidden = true;
+  var first = lanes[0] || grids[0];
+  first.parentNode.insertBefore(found, first);
+  first.parentNode.insertBefore(restHead, first);
+
+  // Rows never end on one card under three or more: the last two cards of
+  // such a group start a row of their own.
   function tracks(grid) {
     var t = getComputedStyle(grid).gridTemplateColumns;
     if (!t || t === "none") return 1;
     return t.replace(/\[[^\]]*\]/g, " ").split(/\s+/).filter(Boolean).length;
   }
 
-  function even(grid, runs) {
+  function even(grid, cards) {
     var cols = tracks(grid);
-    runs.forEach(function (run) {
-      run.forEach(function (card) { card.style.gridColumnStart = ""; });
-      if (cols >= 3 && run.length > cols && run.length % cols === 1) {
-        run[run.length - 2].style.gridColumnStart = "1";
-      }
-    });
+    cards.forEach(function (card) { card.style.gridColumnStart = ""; });
+    if (cols >= 3 && cards.length > cols && cards.length % cols === 1) {
+      cards[cards.length - 2].style.gridColumnStart = "1";
+    }
   }
 
-  var runs = [];
+  // Each grid with the cards it holds now, for evening the rows again when
+  // the window changes width.
+  var laid = [];
 
   function apply() {
     var on = !!(picked.night || picked.size);
@@ -116,32 +131,30 @@
       opt.disabled = !pressed && !every.some(function (card) { return fits(card, trial); });
     });
 
-    runs = grids.map(function (grid, g) {
-      var old = grid.querySelector(".roster-more");
-      if (old) grid.removeChild(old);
-      var cards = order[g];
-      var top = on ? cards.filter(function (c) { return fits(c, picked); }) : cards;
-      var rest = on ? cards.filter(function (c) { return !fits(c, picked); }) : [];
-      cards.forEach(function (card) {
-        card.classList.toggle("is-fit", on && fits(card, picked));
-        card.classList.remove("is-moved");
-        var tags = card.querySelectorAll(".pill[data-bucket]");
-        for (var i = 0; i < tags.length; i += 1) {
-          tags[i].classList.toggle("pill--on", !!picked.night && tags[i].getAttribute("data-bucket") === picked.night);
-        }
-      });
-      top.forEach(function (card) { grid.appendChild(card); });
-      if (top.length && rest.length && moreText) {
-        var more = document.createElement("p");
-        more.className = "roster-more";
-        more.textContent = moreText;
-        grid.appendChild(more);
+    every.forEach(function (card) {
+      card.classList.toggle("is-fit", on && fits(card, picked));
+      card.classList.remove("is-moved");
+      var tags = card.querySelectorAll(".pill[data-bucket]");
+      for (var i = 0; i < tags.length; i += 1) {
+        tags[i].classList.toggle("pill--on", !!picked.night && tags[i].getAttribute("data-bucket") === picked.night);
       }
-      rest.forEach(function (card) { grid.appendChild(card); });
-      var lane = [top, rest].filter(function (run) { return run.length; });
-      even(grid, lane);
-      return lane;
     });
+
+    var top = on ? every.filter(function (c) { return fits(c, picked); }) : [];
+    top.forEach(function (card) { found.appendChild(card); });
+    found.hidden = !top.length;
+    laid = [[found, top]];
+
+    var left = 0;
+    grids.forEach(function (grid, g) {
+      var rest = on ? order[g].filter(function (c) { return !fits(c, picked); }) : order[g];
+      rest.forEach(function (card) { grid.appendChild(card); });
+      if (lanes[g]) lanes[g].hidden = !rest.length;
+      left += rest.length;
+      laid.push([grid, rest]);
+    });
+    restHead.hidden = !(top.length && left);
+    laid.forEach(function (pair) { even(pair[0], pair[1]); });
 
     if (countEl) countEl.textContent = on ? sortedText.replace("{label}", label()) : "";
     if (reset) reset.hidden = !on;
@@ -168,13 +181,13 @@
     var h = header ? header.offsetHeight : 0;
     section.style.setProperty("--sort-top", h + "px");
     section.style.setProperty("--sort-height", bar.offsetHeight + "px");
-    grids.forEach(function (grid, g) { if (runs[g]) even(grid, runs[g]); });
+    laid.forEach(function (pair) { even(pair[0], pair[1]); });
   }
   window.addEventListener("resize", place);
   window.addEventListener("load", place);
 
   // After a pick the top of the roster comes back under the bar, where the
-  // acts that suit it now sit, and those acts rise into place.
+  // acts that suit it are now gathered, and those acts rise into place.
   function show() {
     var top = section.getBoundingClientRect().top - (header ? header.offsetHeight : 0);
     if (top < -4) {
