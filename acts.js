@@ -1,82 +1,133 @@
-/* The acts UI. Restructure 2026-08-15, two lanes 2026-09-23.
+/* The acts UI.
  *
  * Two behaviours, both guarded on the elements they need, so the one file
  * loads on the roster page and the contact page and does the right thing on
  * each: sorting the roster, and preselecting the act on the contact form.
  *
- * Progressive enhancement: the controls ship hidden in the HTML and this file
- * unhides them. With script off, or if this file fails to load, every act on
- * the roster is still on the page in its usual order.
+ * Progressive enhancement: the sort bar ships hidden in the HTML and this
+ * file unhides it. With script off, or if this file fails to load, every act
+ * on the roster is still on the page in its usual order.
  *
- * Since 2026-11-11 the roster sorts and never hides. One chip per kind of
- * event (the cards' data-buckets); picking one moves the acts tagged with it
- * to the top of each lane, marks the matching pill on those cards, and puts
- * the rest under a heading below them. Picking it again, or Reset, puts every
- * card back in its built order. ?night=<bucket> opens the page sorted.
+ * The roster sorts and never hides. The bar carries two groups: the kinds of
+ * event (the cards' data-buckets) and the sizes (Solo, Duo, Trio, Band, DJ,
+ * from the cards' data-configs). One of each can be picked. The acts that
+ * suit every pick move to the top of each lane, their matching tags are
+ * marked, and the rest follow under a heading. Picking a choice again, or
+ * Reset, undoes it. A choice no act would suit beside the other pick is
+ * switched off until that pick changes.
  *
- * A second group of chips sorts by size (Solo, Duo, Trio, Band, DJ) from the
- * cards' data-configs. One sort at a time across both groups. ?size=<id>
- * opens the page sorted by size; ?night= wins when both are present.
+ * ?night=<bucket> and ?size=<id> open the page sorted, and the address keeps
+ * up with the picks, so coming back from an act's page finds the roster as
+ * it was left.
  */
 (function () {
   "use strict";
 
-  var form = document.getElementById("roster-filters");
-  var grids = Array.prototype.slice.call(document.querySelectorAll(".roster-grid"));
-  if (!form || !grids.length) return;
+  var bar = document.getElementById("roster-filters");
+  var grids = Array.prototype.slice.call(document.querySelectorAll(".roster-grid--sort"));
+  if (!bar || !grids.length) return;
 
-  var chips = Array.prototype.slice.call(form.querySelectorAll("[data-fit], [data-size]"));
-  if (!chips.length) return;
+  var opts = Array.prototype.slice.call(bar.querySelectorAll("[data-fit], [data-size]"));
+  if (!opts.length) return;
+  var section = bar.closest("section") || bar.parentNode;
   var reset = document.getElementById("filter-reset");
   var countEl = document.getElementById("filter-count");
-  var moreText = form.getAttribute("data-more") || "";
-  var sortedText = form.getAttribute("data-sorted") || "";
+  var moreText = bar.getAttribute("data-more") || "";
+  var sortedText = bar.getAttribute("data-sorted") || "";
 
   // Each grid's cards in the order the build wrote them.
   var order = grids.map(function (grid) {
     return Array.prototype.slice.call(grid.querySelectorAll(".act-card"));
   });
+  var every = [].concat.apply([], order);
 
-  // A pick is a key: "night:<bucket>" or "size:<id>". A chip's key comes from
-  // its data-fit (kind of event) or data-size attribute.
-  function keyOf(chip) {
-    var size = chip.getAttribute("data-size");
-    return size ? "size:" + size : "night:" + chip.getAttribute("data-fit");
-  }
+  // The picks: one kind of event and one size, either or both empty.
+  var picked = { night: "", size: "" };
+
+  function facetOf(opt) { return opt.hasAttribute("data-size") ? "size" : "night"; }
+  function idOf(opt) { return opt.getAttribute("data-size") || opt.getAttribute("data-fit"); }
 
   function words(card, attr) {
     return (card.getAttribute(attr) || "").split(/\s+/).filter(Boolean);
   }
 
-  function fits(card, key) {
-    var i = key.indexOf(":");
-    var kind = key.slice(0, i);
-    var id = key.slice(i + 1);
-    if (kind === "night") return words(card, "data-buckets").indexOf(id) !== -1;
+  function fitsNight(card, id) {
+    return !id || words(card, "data-buckets").indexOf(id) !== -1;
+  }
+
+  function fitsSize(card, id) {
+    if (!id) return true;
     return words(card, "data-configs").some(function (c) {
       if (id === "band") return c !== "dj" && c !== "solo" && c !== "duo" && c !== "trio";
       return c === id;
     });
   }
 
-  function apply(key) {
-    var id = key;
-    var night = key.indexOf("night:") === 0 ? key.slice(6) : "";
-    chips.forEach(function (chip) {
-      chip.setAttribute("aria-pressed", keyOf(chip) === key ? "true" : "false");
+  function fits(card, pick) {
+    return fitsNight(card, pick.night) && fitsSize(card, pick.size);
+  }
+
+  function labelOf(facet, id) {
+    for (var i = 0; i < opts.length; i += 1) {
+      if (facetOf(opts[i]) === facet && idOf(opts[i]) === id) return opts[i].textContent;
+    }
+    return "";
+  }
+
+  // "Cocktail", "Trio", or the two together as "Cocktail trio".
+  function label() {
+    var night = labelOf("night", picked.night);
+    var size = labelOf("size", picked.size);
+    if (night && size) return night + " " + (size === size.toUpperCase() ? size : size.toLowerCase());
+    return night || size;
+  }
+
+  // A lane's rows never end on one card under three or more: the last two
+  // cards of such a run start a row of their own.
+  function tracks(grid) {
+    var t = getComputedStyle(grid).gridTemplateColumns;
+    if (!t || t === "none") return 1;
+    return t.replace(/\[[^\]]*\]/g, " ").split(/\s+/).filter(Boolean).length;
+  }
+
+  function even(grid, runs) {
+    var cols = tracks(grid);
+    runs.forEach(function (run) {
+      run.forEach(function (card) { card.style.gridColumnStart = ""; });
+      if (cols >= 3 && run.length > cols && run.length % cols === 1) {
+        run[run.length - 2].style.gridColumnStart = "1";
+      }
+    });
+  }
+
+  var runs = [];
+
+  function apply() {
+    var on = !!(picked.night || picked.size);
+
+    opts.forEach(function (opt) {
+      var facet = facetOf(opt);
+      var id = idOf(opt);
+      var pressed = picked[facet] === id;
+      opt.setAttribute("aria-pressed", pressed ? "true" : "false");
+      // Would any act suit this choice beside the other group's pick?
+      var trial = { night: picked.night, size: picked.size };
+      trial[facet] = id;
+      opt.disabled = !pressed && !every.some(function (card) { return fits(card, trial); });
     });
 
-    grids.forEach(function (grid, g) {
+    runs = grids.map(function (grid, g) {
       var old = grid.querySelector(".roster-more");
       if (old) grid.removeChild(old);
       var cards = order[g];
-      var top = id ? cards.filter(function (c) { return fits(c, id); }) : cards;
-      var rest = id ? cards.filter(function (c) { return !fits(c, id); }) : [];
+      var top = on ? cards.filter(function (c) { return fits(c, picked); }) : cards;
+      var rest = on ? cards.filter(function (c) { return !fits(c, picked); }) : [];
       cards.forEach(function (card) {
-        card.classList.toggle("is-fit", !!id && fits(card, id));
-        var pills = card.querySelectorAll(".pill[data-bucket]");
-        for (var i = 0; i < pills.length; i += 1) {
-          pills[i].classList.toggle("pill--on", !!night && pills[i].getAttribute("data-bucket") === night);
+        card.classList.toggle("is-fit", on && fits(card, picked));
+        card.classList.remove("is-moved");
+        var tags = card.querySelectorAll(".pill[data-bucket]");
+        for (var i = 0; i < tags.length; i += 1) {
+          tags[i].classList.toggle("pill--on", !!picked.night && tags[i].getAttribute("data-bucket") === picked.night);
         }
       });
       top.forEach(function (card) { grid.appendChild(card); });
@@ -87,65 +138,92 @@
         grid.appendChild(more);
       }
       rest.forEach(function (card) { grid.appendChild(card); });
+      var lane = [top, rest].filter(function (run) { return run.length; });
+      even(grid, lane);
+      return lane;
     });
 
-    var label = "";
-    chips.forEach(function (chip) {
-      if (keyOf(chip) === key) label = chip.textContent;
-    });
-    countEl.textContent = id ? sortedText.replace("{label}", label) : "";
-    if (reset) reset.hidden = !id;
-    form.setAttribute("data-picked", id || "");
+    if (countEl) countEl.textContent = on ? sortedText.replace("{label}", label()) : "";
+    if (reset) reset.hidden = !on;
+    bar.setAttribute("data-picked", on ? "true" : "");
+    section.classList.toggle("is-sorted", on);
   }
 
-  // The bar stays just under the sticky header.
+  // The address keeps the picks, without adding a step to the Back button.
+  function remember() {
+    if (!window.history || !history.replaceState) return;
+    var kept = window.location.search.replace(/^\?/, "").split("&").filter(function (pair) {
+      return pair && !/^(night|size)=/.test(pair);
+    });
+    if (picked.night) kept.push("night=" + encodeURIComponent(picked.night));
+    if (picked.size) kept.push("size=" + encodeURIComponent(picked.size));
+    try {
+      history.replaceState(history.state, "", window.location.pathname + (kept.length ? "?" + kept.join("&") : "") + window.location.hash);
+    } catch (e) {}
+  }
+
+  // The bar sits flush under the sticky header.
   var header = document.querySelector(".site-header");
   function place() {
-    if (header) form.style.setProperty("--sort-top", header.offsetHeight + 12 + "px");
+    var h = header ? header.offsetHeight : 0;
+    section.style.setProperty("--sort-top", h + "px");
+    section.style.setProperty("--sort-height", bar.offsetHeight + "px");
+    grids.forEach(function (grid, g) { if (runs[g]) even(grid, runs[g]); });
   }
-  place();
   window.addEventListener("resize", place);
+  window.addEventListener("load", place);
 
-  // After a pick, the roster comes into view under the bar and the acts that
-  // suit it rise into place, so the pick visibly does something.
+  // After a pick the top of the roster comes back under the bar, where the
+  // acts that suit it now sit, and those acts rise into place.
   function show() {
-    var lane = document.querySelector(".roster-lane:not([hidden])");
-    if (lane) lane.scrollIntoView({ behavior: "smooth", block: "start" });
-    var fit = document.querySelectorAll(".act-card.is-fit");
+    var top = section.getBoundingClientRect().top - (header ? header.offsetHeight : 0);
+    if (top < -4) {
+      var calm = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      window.scrollBy({ top: top, behavior: calm ? "auto" : "smooth" });
+    }
+    var fit = section.querySelectorAll(".act-card.is-fit");
     for (var i = 0; i < fit.length; i += 1) {
-      fit[i].classList.remove("is-moved");
       void fit[i].offsetWidth;
       fit[i].classList.add("is-moved");
     }
   }
 
-  chips.forEach(function (chip) {
-    chip.addEventListener("click", function () {
-      var id = keyOf(chip);
-      var next = form.getAttribute("data-picked") === id ? "" : id;
-      apply(next);
-      if (next) show();
+  opts.forEach(function (opt) {
+    opt.addEventListener("click", function () {
+      var facet = facetOf(opt);
+      var id = idOf(opt);
+      picked[facet] = picked[facet] === id ? "" : id;
+      apply();
+      remember();
+      show();
     });
   });
 
-  if (reset) reset.addEventListener("click", function () { apply(""); });
+  if (reset) {
+    reset.addEventListener("click", function () {
+      picked = { night: "", size: "" };
+      apply();
+      remember();
+    });
+  }
 
-  // Open sorted from ?night=<bucket> or ?size=<id>; ?night= wins. A value no
-  // chip carries is ignored.
-  var start = "";
-  ["size", "night"].forEach(function (name) {
+  // Open sorted from ?night=<bucket> and ?size=<id>. A value no choice
+  // carries is ignored, and so is a size no act would suit beside the kind.
+  ["night", "size"].forEach(function (name) {
     var m = new RegExp("[?&]" + name + "=([^&]+)").exec(window.location.search);
     if (!m) return;
     var wanted;
-    try { wanted = name + ":" + decodeURIComponent(m[1]); } catch (e) { return; }
-    chips.forEach(function (chip) {
-      if (keyOf(chip) === wanted) start = wanted;
-    });
+    try { wanted = decodeURIComponent(m[1]); } catch (e) { return; }
+    if (!labelOf(name, wanted)) return;
+    var trial = { night: picked.night, size: picked.size };
+    trial[name] = wanted;
+    if (every.some(function (card) { return fits(card, trial); })) picked[name] = wanted;
   });
 
   // Unhide last: until the listeners are attached the controls would be inert.
-  form.hidden = false;
-  if (start) apply(start);
+  bar.hidden = false;
+  apply();
+  place();
 })();
 
 /* Contact form: preselect the act from ?act=<id>.

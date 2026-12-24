@@ -42,6 +42,42 @@
    }
   },
   {
+   "type": "Roster",
+   "props": {
+    "id": "Roster-12",
+    "band": "ruled",
+    "title": "Sort the roster by kind of event or by size",
+    "note": "Pick one and the acts that suit it come first. Many of our acts play in more than one size, so if you're not sure which fits, <a href=\"/contact/\">tell us the date</a> and what you have in mind, and we'll suggest a few.",
+    "more": "Also on the roster",
+    "sorted": "{label} acts come first, and every other act is still below.",
+    "lanes": [
+     {
+      "lane": "named",
+      "eyebrow": "Featured Artists",
+      "title": "Artists you can book by name",
+      "lede": "These acts each have their own sound, and you can look up every one of them."
+     },
+     {
+      "lane": "format",
+      "eyebrow": "House Ensembles",
+      "title": "Ensembles of every size for your event",
+      "lede": "We have everything from a jazz duo to a yacht rock band, played by professional Denver musicians. Open any of them to hear what it sounds like and see which events it suits."
+     }
+    ],
+    "script": true,
+    "_file": "02-roster.html"
+   }
+  },
+  {
+   "type": "Reviews",
+   "props": {
+    "id": "Reviews-42",
+    "band": "night",
+    "title": null,
+    "ids": "annette-m"
+   }
+  },
+  {
    "type": "LogoStrip",
    "props": {
     "id": "LogoStrip-5",
@@ -138,42 +174,6 @@
     ],
     "_file": "01b-which.html",
     "pin": true
-   }
-  },
-  {
-   "type": "Roster",
-   "props": {
-    "id": "Roster-12",
-    "band": "ruled",
-    "title": "Sort the roster by kind of event or by size",
-    "note": "Pick one and the acts that suit it come first. Many of our acts play in more than one size, so if you're not sure which fits, <a href=\"/contact/\">tell us the date</a> and what you have in mind, and we'll suggest a few.",
-    "more": "Also on the roster",
-    "sorted": "{label} acts come first, and every other act is still below.",
-    "lanes": [
-     {
-      "lane": "named",
-      "eyebrow": "Featured Artists",
-      "title": "Artists you can book by name",
-      "lede": "These acts each have their own sound, and you can look up every one of them."
-     },
-     {
-      "lane": "format",
-      "eyebrow": "House Ensembles",
-      "title": "Ensembles of every size for your event",
-      "lede": "We have everything from a jazz duo to a yacht rock band, played by professional Denver musicians. Open any of them to hear what it sounds like and see which events it suits."
-     }
-    ],
-    "script": true,
-    "_file": "02-roster.html"
-   }
-  },
-  {
-   "type": "Reviews",
-   "props": {
-    "id": "Reviews-42",
-    "band": "night",
-    "title": null,
-    "ids": "annette-m"
    }
   },
   {
