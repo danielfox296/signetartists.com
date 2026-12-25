@@ -239,7 +239,14 @@
   place();
 })();
 
-/* Contact form: preselect the act from ?act=<id>.
+/* Contact form: what the link that opened it carried, after the # or the ?.
+ * The site's own links use the #, so the form stays one address for search
+ * engines; links already out in the world may still use the ?. */
+function linkPicks() {
+  return (window.location.search || "?") + "&" + (window.location.hash || "").replace(/^#/, "");
+}
+
+/* Contact form: preselect the act from #act=<id>.
  *
  * Every "Inquire" link on the roster and every CTA on an act page carries the
  * act id. Without this the planner arrives at a blank form having already told
@@ -255,9 +262,9 @@
 
   var field = document.getElementById("act");
   var wrap = document.getElementById("act-field");
-  if (!field || !wrap || !window.location.search) return;
+  if (!field || !wrap) return;
 
-  var match = /[?&]act=([^&]+)/.exec(window.location.search);
+  var match = /[?&]act=([^&]+)/.exec(linkPicks());
   if (!match) return;
 
   var wanted = decodeURIComponent(match[1]);
@@ -274,35 +281,35 @@
 
 /* Contact form: tick a checkbox from the link, the same way. A checkbox with
  * data-param="photo-video" is ticked when the page was opened with
- * ?photo-video (any value). */
+ * #photo-video (any value). */
 (function () {
   "use strict";
 
-  if (!window.location.search) return;
+  var picks = linkPicks();
   var boxes = document.querySelectorAll("input[type=checkbox][data-param]");
   for (var i = 0; i < boxes.length; i += 1) {
     var key = boxes[i].getAttribute("data-param").replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-    if (new RegExp("[?&]" + key + "(=|&|$)").test(window.location.search)) boxes[i].checked = true;
+    if (new RegExp("[?&]" + key + "(=|&|$)").test(picks)) boxes[i].checked = true;
   }
 })();
 
 /* Contact form: a one-of choice with data-param="package" ships hidden and
  * disabled, and appears with its choice made when the page was opened with
- * ?package=<the choice in lower case, words joined by hyphens>, e.g.
- * ?package=photos-and-film. Opened any other way, the form never shows it.
+ * #package=<the choice in lower case, words joined by hyphens>, e.g.
+ * #package=photos-and-film. Opened any other way, the form never shows it.
  * A choice that carries data-date-hint also puts that line under the event
- * date while it is shown (?program=weekly: the first night of a weekly program). */
+ * date while it is shown (#program=weekly: the first night of a weekly program). */
 (function () {
   "use strict";
 
-  if (!window.location.search) return;
+  var picks = linkPicks();
   var sets = document.querySelectorAll("fieldset[data-param]");
   var slug = function (t) {
     return String(t).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
   };
   for (var i = 0; i < sets.length; i += 1) {
     var key = sets[i].getAttribute("data-param").replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-    var match = new RegExp("[?&]" + key + "=([^&]+)").exec(window.location.search);
+    var match = new RegExp("[?&]" + key + "=([^&]+)").exec(picks);
     if (!match) continue;
     var wanted;
     try {
@@ -326,12 +333,12 @@
 })();
 
 /* Contact form: fill the venue from the link. A venue page's button opens
- * the form with ?venue=<the venue's name>, and the venue field starts with it. */
+ * the form with #venue=<the venue's name>, and the venue field starts with it. */
 (function () {
   "use strict";
 
   var field = document.getElementById("venue");
-  var match = /[?&]venue=([^&]+)/.exec(window.location.search);
+  var match = /[?&]venue=([^&]+)/.exec(linkPicks());
   if (!field || !match || field.value) return;
   try {
     field.value = decodeURIComponent(match[1].replace(/\+/g, " "));

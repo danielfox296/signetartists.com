@@ -25,7 +25,7 @@ branch; Go live merges `staging` into `main`.
 ## Deploy
 
 `main` deploys. GitHub Actions builds `content/` with `site/`, publishes to
-GitHub Pages, and pings IndexNow with the URLs whose sitemap entry changed.
+GitHub Pages, and pings IndexNow with the pages whose content changed.
 `staging` builds the same way to staging.signetartists.com.
 
 ## Prices

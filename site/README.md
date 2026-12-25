@@ -24,7 +24,8 @@ Run everything from the repo root.
   - `config.jsx` the Puck configs, `registry.jsx` how the build renders stored items
 - `src/lib/model.js` everything derived from `content/`: act facts, trails, sibling and hub lists, posts by parent
 - `src/build/` the build: `main.jsx`, `head.js`, `schema.js` (JSON-LD; every act page carries an entity node, and empty
-  values are left out), `feeds.js` (sitemaps, `rss.xml`, `llms.txt`, the short index of main pages and acts, and
+  values are left out), `dates.js` (`page-dates.json`: each page's content hash and the date it
+  last changed, for the sitemaps and IndexNow), `feeds.js` (sitemaps, `rss.xml`, `llms.txt`, the short index of main pages and acts, and
   `llms-full.txt`, every page with its description), `sprites.js` (repeated drawings, written once as files under
   `img/sprites/`)
 - `page.js` (repo root) the behaviour every page shares, loaded with defer from the head: the mobile nav, even rows for

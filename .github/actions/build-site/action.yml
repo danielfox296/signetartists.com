@@ -5,6 +5,9 @@ inputs:
   install-args:
     description: Extra arguments for npm ci
     default: ""
+  previous:
+    description: The live site's page-dates.json, to date only the pages whose content changed
+    default: ""
 
 runs:
   using: composite
@@ -39,7 +42,9 @@ runs:
     - name: Build site
       id: build
       shell: bash
-      run: node site/scripts/build.mjs --out _gen --images ~/.cache/signet-pictures
+      env:
+        PREVIOUS: ${{ inputs.previous }}
+      run: node site/scripts/build.mjs --out _gen --images ~/.cache/signet-pictures --previous "$PREVIOUS"
 
     - name: Save pictures
       if: steps.build.outputs.pictures_made != '0'

@@ -1,39 +1,66 @@
 #!/usr/bin/env python3
-"""Submit changed URLs to IndexNow."""
+"""Tell IndexNow (Bing and others) which pages changed, from page-dates.json.
+
+    python3 ../scripts/indexnow.py --baseline /tmp/live-page-dates.json [--dry-run]
+
+Run in the built site. The build writes page-dates.json: each indexed page's
+content hash and date. A page is sent when it is new, when its hash differs
+from the baseline's (the live site's file, saved before the deploy), or when it
+was in the baseline and is gone. With no baseline every page is sent.
+"""
 
 import json
-import re
 import sys
+import time
 import urllib.request
 
 SITE = "signetartists.com"
 KEY = "54d6215e56b1e0da9b42f82791b125b0"
 ENDPOINT = "https://api.indexnow.org/indexnow"
-SITEMAPS = ("sitemap.xml", "video-sitemap.xml")
-
-_URL_RE = re.compile(r"<url>\s*<loc>(.*?)</loc>(?:\s*<lastmod>(.*?)</lastmod>)?", re.S)
-
-
-def parse_sitemap(text):
-    """{loc: lastmod-or-''} for every <url> block in a sitemap."""
-    return {loc.strip(): (lastmod or "").strip()
-            for loc, lastmod in _URL_RE.findall(text)}
+PAGES = "page-dates.json"
+TRIES = 3
 
 
-def changed_urls(new, baseline_path):
+def changed_urls(new, old):
     """(urls, reason): the URLs to submit and a one-line why."""
-    if not baseline_path:
-        return sorted(new), "no baseline given — submitting all"
-    try:
-        with open(baseline_path, encoding="utf-8") as f:
-            old = parse_sitemap(f.read())
-    except OSError as e:
-        return sorted(new), f"baseline unreadable ({e.__class__.__name__}) — submitting all"
     if not old:
-        return sorted(new), "baseline empty — submitting all"
-    urls = sorted(loc for loc, lm in new.items() if loc not in old or old[loc] != lm)
-    return urls, (f"{len(urls)} of {len(new)} URLs new or lastmod-changed "
-                  f"vs the pre-deploy live sitemaps")
+        return sorted(new), f"no baseline to compare with, sending all {len(new)} pages"
+    changed = [u for u, p in new.items() if (old.get(u) or {}).get("hash") != p["hash"]]
+    gone = [u for u in old if u not in new]
+    return sorted(changed + gone), f"{len(changed)} of {len(new)} pages new or changed, {len(gone)} removed"
+
+
+def read(path):
+    try:
+        with open(path, encoding="utf-8") as f:
+            return json.load(f)
+    except (OSError, ValueError) as e:
+        print(f"indexnow: {path} not read ({e.__class__.__name__})")
+        return {}
+
+
+def submit(urls):
+    payload = {
+        "host": SITE,
+        "key": KEY,
+        "keyLocation": f"https://{SITE}/{KEY}.txt",
+        "urlList": urls,
+    }
+    for n in range(1, TRIES + 1):
+        req = urllib.request.Request(
+            ENDPOINT,
+            data=json.dumps(payload).encode(),
+            headers={"Content-Type": "application/json; charset=utf-8"},
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                print(f"indexnow: submitted {len(urls)} URLs, HTTP {resp.status}")
+                return
+        except Exception as e:  # noqa: BLE001
+            if n == TRIES:
+                raise
+            print(f"indexnow: try {n} failed ({e}), trying again")
+            time.sleep(10 * n)
 
 
 def main(argv):
@@ -48,46 +75,24 @@ def main(argv):
         else:
             print(f"indexnow: unknown argument {arg!r} ignored", file=sys.stderr)
 
-    new = {}
-    for name in SITEMAPS:
-        try:
-            with open(name, encoding="utf-8") as f:
-                new.update(parse_sitemap(f.read()))
-        except OSError:
-            print(f"indexnow: {name} not in the build, skipping it")
+    new = read(PAGES)
     if not new:
-        print("indexnow: no URLs found in the sitemaps, skipping")
+        print("indexnow: no pages found, skipping")
         return
-
-    urls, reason = changed_urls(new, baseline_path)
-    if not urls:
-        print(f"indexnow: nothing changed ({reason}) — ping skipped")
-        return
+    urls, reason = changed_urls(new, read(baseline_path) if baseline_path else {})
     print(f"indexnow: {reason}")
-
-    if dry_run:
-        for url in urls:
-            print(f"  would submit {url}")
-        print(f"indexnow: dry run — {len(urls)} URL(s), nothing sent")
+    if not urls:
         return
-
-    payload = {
-        "host": SITE,
-        "key": KEY,
-        "keyLocation": f"https://{SITE}/{KEY}.txt",
-        "urlList": urls,
-    }
-    req = urllib.request.Request(
-        ENDPOINT,
-        data=json.dumps(payload).encode(),
-        headers={"Content-Type": "application/json; charset=utf-8"},
-    )
-    with urllib.request.urlopen(req, timeout=30) as resp:
-        print(f"indexnow: submitted {len(urls)} URLs, HTTP {resp.status}")
+    for url in urls:
+        print(f"  {url}")
+    if dry_run:
+        print(f"indexnow: dry run, {len(urls)} URL(s), nothing sent")
+        return
+    submit(urls)
 
 
 if __name__ == "__main__":
     try:
         main(sys.argv[1:])
-    except Exception as e:
-        print(f"indexnow: ping failed ({e}) — deploy unaffected", file=sys.stderr)
+    except Exception as e:  # noqa: BLE001
+        print(f"::warning::indexnow: ping failed ({e}), deploy unaffected")

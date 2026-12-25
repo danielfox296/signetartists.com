@@ -22,6 +22,7 @@ import { WatchPage, watchHeadExtra } from "../components/generated.jsx";
 import { makeSchema, schemaTag } from "./schema.js";
 import { document, head, redirectStub } from "./head.js";
 import { llmsFull, llmsIndex, rss, sitemap, videoSitemap } from "./feeds.js";
+import { pageDates } from "./dates.js";
 import { fingerprint, stylesheet, stylesOf } from "./styles.js";
 import { esc } from "../lib/util.js";
 import { LAYOUT_FILES } from "../lib/layouts.js";
@@ -145,6 +146,13 @@ function chatButtons(html) {
   return html.replace(CHECK_DATE, (a, href) => `${a}<button type="button" class="chat-link" data-chat="${href}">Or chat with us</button>`);
 }
 
+// A link that opens the Check a Date form with a pick (contact/?act=<id>)
+// carries it after a # instead, so every one of them is the same address to a
+// search engine. acts.js reads either.
+export function formLinks(html) {
+  return html.replace(/((?:href|data-chat)="[^"]*\bcontact\/)\?(?=(?:act|venue|program|package|photo-video)=)/g, "$1#");
+}
+
 // A hub's page index lists each page and post once on the page: a link the
 // page already makes above or below it (in its copy, cards or idea lists)
 // comes off the index, a group left empty goes, and so does an empty article
@@ -213,7 +221,7 @@ export function renderSections(c, reqs) {
   });
 }
 
-export function buildSite(c, out) {
+export function buildSite(c, out, previous = {}) {
   const { m, S, hubs, OG_DEFAULT, OG_DEFAULT_ALT, brandTitle, absImg, base: plain } = makeSite(c);
   const pictures = c.images ? picturesFor(c.images) : null;
   const files = {};
@@ -327,6 +335,7 @@ export function buildSite(c, out) {
     if (actsVersion) body = body.replace(/(acts\.js)("><\/script>)/g, `$1?v=${actsVersion}$2`);
     body = hubOnce(body);
     if (m.site.crispId && !focus) body = chatButtons(body);
+    body = formLinks(body);
     const canonical = m.canonicalFor(output);
     const ogMeta = shareImageMeta(ogImage, body, ogAlt);
     const h = head({ site: focus ? { ...headSite, crispId: "" } : headSite, title, description, robots, canonical, prefix, ogType, ogImage: ogMeta.url || ogImage, ogMeta, headExtra, schema: schema + (trail ? S.breadcrumbSchema(trail) : "") });
@@ -445,8 +454,17 @@ export function buildSite(c, out) {
   }
 
   const blogIndex = c.pages.find((d) => d.slug === "blog-index");
-  write("sitemap.xml", sitemap(m, built, lastmod, postModified));
-  write("video-sitemap.xml", videoSitemap(m, built, lastmod));
+  // Each indexed page's content hash and the date that content last changed.
+  // The sitemaps carry the date; scripts/indexnow.py compares the hashes.
+  const listed = [
+    ...built.map((b) => ({ output: b.output, robots: b.robots, date: lastmod(b) })),
+    ...m.published.map(({ root: { props: p } }) => ({ output: `blog/${p.slug}/index.html`, robots: p.robots, date: postModified(p) })),
+  ].filter((x) => !(x.robots || "").startsWith("noindex"));
+  const dates = pageDates(listed.map((x) => ({ url: m.canonicalFor(x.output), html: files[x.output], date: x.date })), previous);
+  const dateOf = (output) => (dates[m.canonicalFor(output)] || {}).date;
+  write("page-dates.json", JSON.stringify(dates, null, 1) + "\n");
+  write("sitemap.xml", sitemap(m, built, dateOf));
+  write("video-sitemap.xml", videoSitemap(m, dateOf));
   write("llms.txt", llmsIndex(m, built));
   write("llms-full.txt", llmsFull(m, built));
   write("rss.xml", rss(m, blogIndex ? blogIndex.root.props.description : ""));
@@ -462,7 +480,17 @@ export function buildSite(c, out) {
 
 const schemaFor = schemaTag;
 
-// A page's sitemap date: the date it had when it was converted while its
+// The live site's page-dates.json, or {} when there is none to compare with.
+function readPrevious(file) {
+  if (!file || !fs.existsSync(file)) return {};
+  try {
+    return j(path.resolve(file));
+  } catch {
+    return {};
+  }
+}
+
+// A page's own date: the date it had when it was converted while its
 // file is unchanged, then the file's own last commit. A page added since the
 // conversion has no seed and takes its file's last commit from the start.
 function lastmodFor(c) {
@@ -501,7 +529,7 @@ if (flag("--render-sections")) {
   const out = path.resolve(flag("--out"));
   const c = loadContent();
   c.images = await imageDims(REPO);
-  const r = buildSite(c, out);
+  const r = buildSite(c, out, readPrevious(flag("--previous")));
   console.log(`Built ${r.files.length} files into ${out}`);
   if (flag("--images")) {
     const { made } = await makeImages({ repo: REPO, out, cache: path.resolve(flag("--images")), used: r.pictures.used, yt: r.pictures.yt, share: r.pictures.share, dims: c.images });

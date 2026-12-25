@@ -11,30 +11,28 @@ export { isoSeconds };
 
 const noindex = (r) => (r || "").startsWith("noindex");
 
-// sitemap.xml lists every indexed page, the watch pages included;
-// video-sitemap.xml lists the watch pages again with their videos. Both
-// sitemaps carry the same lastmod because scripts/indexnow.py reads both
-// after a deploy and pings only the URLs whose date moved.
-export function sitemap(m, built, lastmod, postModified) {
+// sitemap.xml lists every indexed page but the watch pages, which are in
+// video-sitemap.xml with their videos: no URL is in two sitemaps. dateOf gives
+// each page the date its content last changed.
+export function sitemap(m, built, dateOf) {
   const urls = [];
   for (const b of built) {
-    if (noindex(b.robots)) continue;
+    if (noindex(b.robots) || b.watch) continue;
     const loc = esc(m.canonicalFor(b.output));
-    const d = lastmod(b);
+    const d = dateOf(b.output);
     urls.push(d ? `  <url><loc>${loc}</loc><lastmod>${d}</lastmod></url>` : `  <url><loc>${loc}</loc></url>`);
   }
   for (const d of m.published) {
     const p = d.root.props;
     if (noindex(p.robots)) continue;
-    urls.push(`  <url><loc>${esc(`${m.SITE_URL}/blog/${p.slug}/`)}</loc><lastmod>${postModified(p)}</lastmod></url>`);
+    urls.push(`  <url><loc>${esc(`${m.SITE_URL}/blog/${p.slug}/`)}</loc><lastmod>${dateOf(`blog/${p.slug}/index.html`)}</lastmod></url>`);
   }
   return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + urls.join("\n") + "\n</urlset>\n";
 }
 
-export function videoSitemap(m, built, lastmod) {
-  const dates = new Map(built.filter((b) => b.watch).map((b) => [b.output, lastmod(b)]));
+export function videoSitemap(m, dateOf) {
   const urls = m.FOOTAGE.map((v) => {
-    const d = dates.get(m.watchOutput(v));
+    const d = dateOf(m.watchOutput(v));
     const src = v.id
       ? `      <video:player_loc>https://www.youtube-nocookie.com/embed/${v.id}</video:player_loc>`
       : `      <video:content_loc>${esc(m.SITE_URL + "/" + v.file)}</video:content_loc>`;

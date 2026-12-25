@@ -25,29 +25,28 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url || steps.deployment2.outputs.page_url }}
     steps:
-      # Full history: a page's sitemap <lastmod> is its file's last commit.
+      # Full history: a page's own date is its file's last commit.
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 0
 
-      # BEFORE build/deploy — after the deploy the live sitemaps already equal
-      # the new ones, so a post-deploy fetch would always diff empty. This
-      # snapshot (both sitemaps, one file) is what makes the changed-only
-      # IndexNow ping meaningful; the watch pages live in video-sitemap.xml.
-      - name: Snapshot live sitemaps (IndexNow baseline)
+      # BEFORE build/deploy: the live site's page-dates.json, each page's content
+      # hash and date. The build keeps the date of a page whose content is the
+      # same and dates a changed one today; the IndexNow ping sends the changed
+      # ones. With no file (the first deploy, or the site unreachable) dates
+      # come from git and the ping sends every page.
+      - name: Save the live page dates
         run: |
-          : > /tmp/live-sitemap.xml
-          for f in sitemap.xml video-sitemap.xml; do
-            curl -fsS --max-time 30 "https://signetartists.com/$f" >> /tmp/live-sitemap.xml \
-              || echo "live $f unavailable — IndexNow will submit its URLs"
-          done
+          curl -fsS --max-time 30 "https://signetartists.com/page-dates.json" -o /tmp/live-page-dates.json \
+            || echo "no live page-dates.json to compare with"
 
       # Setup, install, build, stage and check: the steps staging shares.
       - name: Build site
         uses: ./.github/actions/build-site
         with:
           install-args: --omit=dev
+          previous: /tmp/live-page-dates.json
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
@@ -74,10 +73,10 @@ jobs:
         if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
 
-      # Tell IndexNow-participating engines (Bing, etc.) what changed — only
-      # URLs new or lastmod-moved vs the pre-deploy snapshot; skips the ping
-      # when nothing did. The script swallows its own errors, so a dead
-      # endpoint never fails a deploy. It reads both built sitemaps.
-      - name: Ping IndexNow (changed URLs only)
+      # Tell IndexNow-participating engines (Bing, etc.) what changed: pages
+      # that are new, removed, or whose content differs from the live file saved
+      # above. The script swallows its own errors, so a dead endpoint never
+      # fails a deploy.
+      - name: Ping IndexNow (changed pages only)
         working-directory: _site
-        run: python3 ../scripts/indexnow.py --baseline /tmp/live-sitemap.xml
+        run: python3 ../scripts/indexnow.py --baseline /tmp/live-page-dates.json
