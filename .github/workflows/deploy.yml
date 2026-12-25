@@ -38,7 +38,7 @@ jobs:
       # come from git and the ping sends every page.
       - name: Save the live page dates
         run: |
-          curl -fsS --max-time 30 "https://signetartists.com/page-dates.json" -o /tmp/live-page-dates.json \
+          curl -fsS --retry 3 --max-time 30 "https://signetartists.com/page-dates.json" -o /tmp/live-page-dates.json \
             || echo "no live page-dates.json to compare with"
 
       # Setup, install, build, stage and check: the steps staging shares.
