@@ -125,31 +125,37 @@
       "type": "DefRows",
       "props": {
        "id": "DefRows-ask-venue",
-       "cls": "def-list",
+       "cls": "def-list def-list--icons",
        "rows": [
         {
          "term": "Who runs the sound?",
-         "text": "Many hotels have an AV company on site. Ask whether an outside act can bring its own sound system, or whether it has to play through theirs."
+         "text": "Many hotels have an AV company on site. Ask whether an outside act can bring its own sound system, or whether it has to play through theirs.",
+         "art": "speaker"
         },
         {
          "term": "When can the act load in?",
-         "text": "Ask for a time at the loading dock and the elevator, especially if another group has the ballroom that day."
+         "text": "Ask for a time at the loading dock and the elevator, especially if another group has the ballroom that day.",
+         "art": "box"
         },
         {
          "term": "Is there power for the act?",
-         "text": "Ask for a dedicated circuit, which means nothing else is plugged into it, close to where the act will play."
+         "text": "Ask for a dedicated circuit, which means nothing else is plugged into it, close to where the act will play.",
+         "art": "spotlight"
         },
         {
          "term": "Is there a sound limit or an end time?",
-         "text": "Ask about each space you’re using, indoors and outdoors."
+         "text": "Ask about each space you’re using, indoors and outdoors.",
+         "art": "clock"
         },
         {
          "term": "What do outside vendors need to send?",
-         "text": "It’s usually a certificate of insurance, and sometimes a vendor form. We can take care of both."
+         "text": "It’s usually a certificate of insurance, and sometimes a vendor form. We can take care of both.",
+         "art": "document"
         },
         {
          "term": "Where do we go if it rains?",
-         "text": "If your reception is outdoors, ask which indoor space the venue will hold for you and who makes the call that day."
+         "text": "If your reception is outdoors, ask which indoor space the venue will hold for you and who makes the call that day.",
+         "art": "tree"
         }
        ]
       }
@@ -189,7 +195,8 @@
        "rows": [
         {
          "term": "Colorado Convention Center",
-         "text": "The Bluebird Ballroom is about 80,000 sq ft, up on the terrace level, with a 20,000 sq ft rooftop terrace beside it and views of the mountains and downtown. The center asks for anything on wheels to come in through the loading docks, so we’d plan load-in with your event manager there."
+         "text": "The Bluebird Ballroom is about 80,000 sq ft, up on the terrace level, with a 20,000 sq ft rooftop terrace beside it and views of the mountains and downtown. The center asks for anything on wheels to come in through the loading docks, so we’d plan load-in with your event manager there.",
+         "art": "building"
         },
         {
          "term": "Hyatt Regency Denver",
