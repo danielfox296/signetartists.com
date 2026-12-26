@@ -2,9 +2,9 @@
  "root": {
   "props": {
    "path": "/venues/gaylord-rockies/",
-   "title": "Gaylord Rockies wedding and event music | Signet Artists",
+   "title": "Live music at Gaylord Rockies for conferences and weddings",
    "titleExact": true,
-   "description": "Live music at Gaylord Rockies: the Colorado, Adams, Aurora and Juniper ballrooms, the Mountain View Pavilion and the Grand Lodge, for conferences and weddings.",
+   "description": "Live music at Gaylord Rockies for conference receptions, company parties and weddings: the ballrooms, patios and lawns, with the act we’d pick for each.",
    "nav": "planners",
    "breadcrumb": "Gaylord Rockies",
    "indexLabel": "Gaylord Rockies",
@@ -30,7 +30,7 @@
       "type": "Heading",
       "props": {
        "id": "Heading-g1",
-       "eyebrow": "Wedding and event music at an Aurora resort and convention center",
+       "eyebrow": "Event and wedding music at an Aurora resort and convention center",
        "slab": true,
        "title": "Gaylord Rockies Resort & Convention Center",
        "titleTag": "h1",
@@ -38,7 +38,7 @@
        "lede": "Gaylord Rockies is the biggest resort in Colorado for events, on 85 acres out by Denver International Airport. It has four ballrooms, almost 555,000 sq ft of meeting space and lawns that look west to the mountains.",
        "headingText": [
         {
-         "html": "Most events here are conferences, company meetings and big weddings, with guests flying in from all over. Live music works in every part of it, from a duo at the welcome reception to a string quartet at the ceremony and a full band in the ballroom."
+         "html": "Most events here are conferences, company meetings and big weddings, with guests flying in from all over. Live music works in every part of it, from a duo at a <a href=\"/corporate/conference-reception/\">conference reception</a> to a full band in the ballroom and a string quartet at a wedding ceremony."
         }
        ]
       }
@@ -132,8 +132,55 @@
   {
    "type": "VenueMoments",
    "props": {
-    "id": "VenueMoments-gaylord-rockies-w",
+    "id": "VenueMoments-gaylord-rockies-c",
     "band": "sunk",
+    "title": "Conference receptions and company events at Gaylord Rockies",
+    "moments": [
+     {
+      "label": "The welcome reception",
+      "space": "The Grand Lodge Lawn",
+      "act": "chelsey-webb",
+      "line": "Chelsey Webb’s country out by the firepits, as a duo or with her full band."
+     },
+     {
+      "label": "The networking hour",
+      "space": "Outside the Colorado Ballroom",
+      "act": "jazz-duo",
+      "line": "A jazz duo in the foyer as people come out of the last session."
+     },
+     {
+      "label": "A themed evening",
+      "space": "The Juniper Patio",
+      "act": "dirty-flamenco",
+      "line": "Flamenco guitar out on the patio, with a dancer if you’d like one."
+     },
+     {
+      "label": "The closing party",
+      "space": "The Aurora Ballroom",
+      "act": "millennial-party-band",
+      "line": "The Millennial Party Rock Band on the last night, playing the songs everyone still knows from high school and college."
+     },
+     {
+      "label": "The gala",
+      "space": "The Aurora Ballroom",
+      "act": "changes-jazz-trio",
+      "line": "Changes for the gala, playing modern jazz through dinner in the Aurora Ballroom."
+     },
+     {
+      "label": "The holiday party",
+      "space": "The Colorado Ballroom",
+      "act": "soul-rnb",
+      "line": "A soul and R&B band for a company holiday party in the Colorado Ballroom."
+     }
+    ],
+    "note": "We also have ideas for <a href=\"/corporate/holiday-party/denver/\">holiday parties in Denver</a> and other <a href=\"/corporate/\">corporate events</a>."
+   }
+  },
+  {
+   "type": "VenueMoments",
+   "props": {
+    "id": "VenueMoments-gaylord-rockies-w",
+    "band": "ruled",
     "title": "Wedding music at Gaylord Rockies",
     "moments": [
      {
@@ -156,35 +203,6 @@
      }
     ],
     "note": "Want some more ideas? Check out live music for <a href=\"/weddings/\">a Colorado wedding</a>."
-   }
-  },
-  {
-   "type": "VenueMoments",
-   "props": {
-    "id": "VenueMoments-gaylord-rockies-c",
-    "band": "ruled",
-    "title": "Company events at Gaylord Rockies",
-    "moments": [
-     {
-      "label": "The holiday party",
-      "space": "The Colorado Ballroom",
-      "act": "soul-rnb",
-      "line": "A soul and R&B band for a company holiday party in the Colorado Ballroom."
-     },
-     {
-      "label": "The gala",
-      "space": "The Aurora Ballroom",
-      "act": "changes-jazz-trio",
-      "line": "Changes for the gala, playing modern jazz through dinner in the Aurora Ballroom."
-     },
-     {
-      "label": "The welcome night",
-      "space": "The Grand Lodge Lawn",
-      "act": "chelsey-webb",
-      "line": "Chelsey Webb’s country for a welcome night on the Grand Lodge Lawn, as a duo or with her full band."
-     }
-    ],
-    "note": "We also have ideas for <a href=\"/corporate/holiday-party/denver/\">holiday parties in Denver</a> and other <a href=\"/corporate/\">corporate events</a>."
    }
   },
   {
@@ -264,6 +282,18 @@
        "schema": true,
        "items": [
         {
+         "q": "What kind of act works for a conference welcome night at Gaylord Rockies?",
+         "a": "If everyone’s coming, we’d put a full band on one of the lawns or in a ballroom, with a duo somewhere people can step away and talk. For a smaller group, a duo is plenty."
+        },
+        {
+         "q": "Where can we hold an outdoor reception at Gaylord Rockies?",
+         "a": "The resort lists the Juniper Patio for receptions of up to 900, the Adams Terrace for up to 1,200 and the Front Range Lawn for up to 3,600. Ask the events team which indoor space they’ll hold for you if the weather turns."
+        },
+        {
+         "q": "Can we bring in our own band for a conference at Gaylord Rockies?",
+         "a": "Yes. The resort asks for the act’s details and a certificate of insurance ahead of the event, and we’ll send both to the events team for you."
+        },
+        {
          "q": "How much does live music add to a Gaylord Rockies wedding?",
          "a": "That comes down to the act and how much of the day you’d like music for. You can see what live music generally costs in Denver on our <a href=\"/pricing/\">pricing page</a>, and we’ll quote your date when you’re ready."
         }
@@ -293,7 +323,7 @@
        "id": "CloseRow-g5",
        "boxed": true,
        "boxStyle": "max-width: 32rem;",
-       "title": "Planning a wedding or a conference at Gaylord Rockies?",
+       "title": "Planning a conference or a wedding at Gaylord Rockies?",
        "buttons": [
         {
          "label": "Check a Date",

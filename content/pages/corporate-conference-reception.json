@@ -3,17 +3,17 @@
   "props": {
    "path": "/corporate/conference-reception/",
    "heroImage": "img/acts/little-moses-jones-lineup.jpg",
-   "title": "Live music for a conference reception in Denver",
+   "title": "Live music for conference & convention receptions in Denver",
    "titleExact": true,
-   "description": "Live music for a conference reception in downtown Denver, from a jazz duo in the foyer to an Americana band for attendees flying in.",
+   "description": "Live music for a conference or convention reception in Denver: the act for each evening, what to ask the venue, and what comes with the booking.",
    "nav": "corporate",
    "breadcrumb": "Conference receptions",
    "indexLabel": "Conference receptions",
    "schema": {
     "service": {
-     "name": "Conference reception entertainment in downtown Denver",
+     "name": "Conference reception entertainment in Denver",
      "serviceType": "Live music for conference and convention receptions",
-     "description": "We book live music for conference receptions, sponsor parties and closing nights at downtown Denver hotels near the Colorado Convention Center.",
+     "description": "We book live music for conference receptions, sponsor parties and closing nights at the downtown Denver hotels near the Colorado Convention Center and at Gaylord Rockies.",
      "areaServed": [
       "Denver",
       "Aurora"
@@ -41,13 +41,13 @@
        "id": "Heading-1",
        "eyebrow": "Conferences & conventions",
        "slab": true,
-       "title": "Live music for a conference reception in downtown Denver.",
+       "title": "Live music for conference receptions in Denver.",
        "titleTag": "h1",
        "titleClass": "h2 display",
-       "lede": "After a long day of sessions, the evening reception is where your attendees finally get to talk to each other. A jazz duo in the foyer or an Americana band on a rooftop terrace is an easy way to make that reception feel like Denver.",
+       "lede": "After a long day of sessions, the evening reception is where your attendees finally get to talk to each other. We’d start with a jazz duo or a singer with a guitar, playing songs people know at a volume they can talk over, and save the full band for the closing night.",
        "headingText": [
         {
-         "html": "We can play a welcome reception, a sponsor party, an awards dinner or the closing night, at the hotels around the Colorado Convention Center and anywhere else downtown. Learn more about our <a href=\"/corporate/\">corporate entertainment</a>."
+         "html": "We can play a welcome reception, a sponsor party, an awards dinner or the closing night, at the hotels around the Colorado Convention Center, out at Gaylord Rockies or anywhere else in Denver. Learn more about our <a href=\"/corporate/\">corporate entertainment</a>."
         }
        ]
       }
@@ -56,45 +56,110 @@
    }
   },
   {
-   "type": "ActCards",
+   "type": "VenueMoments",
    "props": {
-    "id": "ActCards-5",
+    "id": "VenueMoments-conference",
     "band": "sunk",
+    "eyebrow": "Who plays",
+    "title": "Acts for each part of your conference",
+    "lede": "Start with what you’d like people to do that evening, and pick the music from there.",
+    "moments": [
+     {
+      "label": "The welcome reception",
+      "space": "In the foyer",
+      "act": "jazz-duo",
+      "line": "Guitar and upright bass, playing jazz standards while people meet for the first time."
+     },
+     {
+      "label": "The networking hour",
+      "space": "On the rooftop",
+      "act": "tejas-singh",
+      "line": "Tejas sings songs people know, and he’s a great pick when your attendees are all different ages."
+     },
+     {
+      "label": "A Colorado evening",
+      "space": "For attendees flying in",
+      "act": "chelsey-webb",
+      "line": "Country, rock and pop from a Denver singer, as a duo or with her full band."
+     },
+     {
+      "label": "A themed night",
+      "space": "With the food to match",
+      "act": "dirty-flamenco",
+      "line": "Flamenco guitar, bass and cajón (a box drum), with a dancer if you’d like one."
+     },
+     {
+      "label": "The awards dinner",
+      "space": "In the ballroom",
+      "act": "changes-jazz-trio",
+      "line": "Changes plays modern jazz through dinner and stops for the awards."
+     },
+     {
+      "label": "The closing night",
+      "space": "On the dance floor",
+      "act": "little-moses-jones",
+      "line": "A six-piece band playing 90s and 2000s R&B and hip-hop, with its own sound engineer."
+     }
+    ],
+    "note": "Want songs by John Denver and the Grateful Dead? Our <a href=\"/ensembles/americana-band/\">Americana band</a> plays both, as a trio or a quartet. For a themed night, we also have a <a href=\"/ensembles/mariachi-band/\">mariachi band</a> and <a href=\"/artists/roma-ransom/\">Roma Ransom</a>, a violin and guitar duo."
+   }
+  },
+  {
+   "type": "Rows",
+   "props": {
+    "id": "Rows-ask-venue",
+    "band": "ruled",
     "blocks": [
      {
       "type": "Heading",
       "props": {
-       "id": "Heading-3",
-       "eyebrow": "Who plays",
-       "title": "Acts for a conference reception",
+       "id": "Heading-ask-venue",
+       "eyebrow": "Before you sign",
+       "title": "What to ask a venue about evening entertainment",
        "titleTag": "h2",
-       "titleClass": "h2"
+       "titleClass": "h2",
+       "lede": "If you’re choosing a venue for a conference or a sales kickoff, ask the events team these six questions first. Once we have the answers, we can tell you what size of act will work there."
       }
      },
      {
-      "type": "Cards",
+      "type": "DefRows",
       "props": {
-       "id": "Cards-4",
-       "source": "acts",
-       "look": "photos",
-       "acts": [
+       "id": "DefRows-ask-venue",
+       "cls": "def-list",
+       "rows": [
         {
-         "act": "jazz-duo",
-         "kicker": "Jazz standards"
+         "term": "Who runs the sound?",
+         "text": "Many hotels have an AV company on site. Ask whether an outside act can bring its own sound system, or whether it has to play through theirs."
         },
         {
-         "act": "americana-band",
-         "kicker": "Colorado favorites"
+         "term": "When can the act load in?",
+         "text": "Ask for a time at the loading dock and the elevator, especially if another group has the ballroom that day."
         },
         {
-         "act": "dirty-flamenco",
-         "kicker": "Flamenco guitar"
+         "term": "Is there power for the act?",
+         "text": "Ask for a dedicated circuit, which means nothing else is plugged into it, close to where the act will play."
         },
         {
-         "act": "little-moses-jones",
-         "kicker": "The closing party"
+         "term": "Is there a sound limit or an end time?",
+         "text": "Ask about each space you’re using, indoors and outdoors."
+        },
+        {
+         "term": "What do outside vendors need to send?",
+         "text": "It’s usually a certificate of insurance, and sometimes a vendor form. We can take care of both."
+        },
+        {
+         "term": "Where do we go if it rains?",
+         "text": "If your reception is outdoors, ask which indoor space the venue will hold for you and who makes the call that day."
         }
        ]
+      }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-ask-venue",
+       "html": "Have a venue in mind already? Send them our <a href=\"/planners/technical/\">technical page</a>, which has the stage size, power and load-in time for each size of act.",
+       "cls": "note"
       }
      }
     ]
@@ -110,11 +175,11 @@
       "type": "Heading",
       "props": {
        "id": "Heading-6",
-       "eyebrow": "The hotels",
-       "title": "Conference reception venues in downtown Denver",
+       "eyebrow": "The venues",
+       "title": "Conference reception venues in Denver",
        "titleTag": "h2",
        "titleClass": "h2",
-       "lede": "Many conference receptions in Denver happen at the hotels near the convention center, and each one has its own way in for the band."
+       "lede": "Many conference receptions in Denver happen at the convention center or the hotels near it, and each one has its own way in for the band."
       }
      },
      {
@@ -123,8 +188,16 @@
        "id": "DefRows-7",
        "rows": [
         {
+         "term": "Colorado Convention Center",
+         "text": "The Bluebird Ballroom is about 80,000 sq ft, up on the terrace level, with a 20,000 sq ft rooftop terrace beside it and views of the mountains and downtown. The center asks for anything on wheels to come in through the loading docks, so we’d plan load-in with your event manager there."
+        },
+        {
          "term": "Hyatt Regency Denver",
          "text": "It’s connected to the Colorado Convention Center and has the largest hotel ballroom in the state, plus a rooftop terrace with skyline views for up to 300. When a big convention is in town, we build in extra time to get the act in. Learn more about live music at <a href=\"/venues/hyatt-regency-denver/\">Hyatt Regency Denver</a>."
+        },
+        {
+         "term": "Hyatt Centric Downtown Denver",
+         "text": "The rooftop bar and patio is a great spot for a smaller reception. Tejas Singh played a conference reception up there as a duo. Learn more about live music at <a href=\"/venues/hyatt-centric-downtown-denver/\">Hyatt Centric Downtown Denver</a>."
         },
         {
          "term": "Grand Hyatt Denver",
@@ -217,7 +290,7 @@
       "type": "Paragraph",
       "props": {
        "id": "Paragraph-13",
-       "html": "Planning with the hotel’s events team? Share our <a href=\"/planners/technical/\">technical page</a> and our <a href=\"/planners/run-of-show/\">run of show page</a> with them.",
+       "html": "Have a different question? Take a look at our <a href=\"/planners/faq/\">planner questions</a>.",
        "cls": "note"
       }
      },
@@ -227,16 +300,40 @@
        "id": "Faq-14",
        "items": [
         {
+         "q": "How big should the act be for a conference reception?",
+         "a": "It depends on the space and what you’d like people to do. A duo works well in a foyer, on a terrace or in a small ballroom, where people are there to talk. We’d suggest a trio for a larger space or a longer evening, and a full band when you want people dancing. Tell us the venue and roughly how many attendees you expect, and we’ll recommend a size."
+        },
+        {
+         "q": "How long does the act play?",
+         "a": "Two or three hours is common for a reception, and we can play longer. Sets usually run 45 to 60 minutes with a break of 15 to 20 minutes, and we can keep music going through the breaks if you’d like."
+        },
+        {
+         "q": "What comes with the booking?",
+         "a": "You get the act, a sound system sized to your venue, a microphone for remarks and one point of contact you can reach from load-in to load-out. We also send the contract, a certificate of insurance, a W-9 and one itemized invoice. Stage lighting and a dedicated sound engineer are extra, and we’ll quote each one on its own line."
+        },
+        {
          "q": "Can the music stop for a welcome speech?",
-         "a": "Yes. Send us the run of show, and the act will stop for remarks and pick back up when the speaker is done. We can bring a microphone for the speaker, too."
+         "a": "Yes. Send us the run of show, and the act will stop for remarks and pick back up when the speaker is done. We can bring a microphone for the speaker, too. If you’re still putting the schedule together, you’re welcome to copy one of our <a href=\"/planners/run-of-show/\">run of show templates</a>."
+        },
+        {
+         "q": "Can we have music on more than one night, or in more than one space?",
+         "a": "Yes. Tell us each night and each space, and we can plan them together, with the same act or a different one each time."
+        },
+        {
+         "q": "Can you photograph or film the reception, too?",
+         "a": "Yes. We can add a photographer and a videographer, and it all goes on the same contract as the music. Learn more about <a href=\"/event-photo-video/#packages\">event photos and video</a>."
+        },
+        {
+         "q": "What does live music cost for a conference reception?",
+         "a": "It depends on the size of the act, the hours it plays and the date, so we quote each event on its own. You can see what live music generally costs in Denver on our <a href=\"/pricing/\">pricing page</a>."
+        },
+        {
+         "q": "How far ahead should we book?",
+         "a": "Whenever you’re ready. If your company or association needs to set us up as a vendor first, we’d start on that early, since getting through the paperwork can take longer than booking the act."
         },
         {
          "q": "Can you be set up as a vendor for our company or association?",
          "a": "Yes. Send us your vendor forms, and we can work from a purchase order if that’s how your finance team pays."
-        },
-        {
-         "q": "Can we have music on more than one night of the conference?",
-         "a": "Yes. Tell us each night you’d like music, and we can plan them together, with the same act or a different one each night."
         }
        ],
        "schema": true
