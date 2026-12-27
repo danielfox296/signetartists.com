@@ -699,6 +699,8 @@ function deal(m, pool) {
   const out = {};
   let at = Math.floor(pool.length / 2);
   for (const d of order) {
+    // "dealt": false in a page's props: it draws its own photos and takes none here.
+    if (d.root.props.dealt === false) continue;
     const shown = shownOn(d);
     let hero = null;
     if (ownHero(m, d) === undefined) {
