@@ -1425,6 +1425,10 @@ img {
   .def-row dd {
     flex-shrink: 1;
     min-width: 0;
+  }
+  /* Only the side-by-side list sets its value to the right. In every other
+     layout the text sits with its label. */
+  .def-list:where(:not([class*="def-list--"])) dd {
     text-align: right;
   }
 }
