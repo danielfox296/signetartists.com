@@ -233,6 +233,14 @@
        "cls": "def-list def-list--tiles",
        "style": "grid-template-columns: repeat(auto-fill, minmax(min(100%, 14rem), 1fr));"
       }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-96",
+       "html": "Keeping the guest list short? Here’s how we’d plan <a href=\"/weddings/small-weddings/\">live music for a small wedding</a>.",
+       "cls": "note"
+      }
      }
     ],
     "_file": "03-formats.html"
@@ -453,6 +461,10 @@
        {
         "path": "mountain-weekend",
         "label": "A mountain wedding weekend"
+       },
+       {
+        "path": "small-weddings",
+        "label": "Small weddings"
        }
       ],
       "art": "rings"
