@@ -1,0 +1,538 @@
+{
+ "root": {
+  "props": {
+   "path": "/weddings/small-weddings/",
+   "title": "Live music for small weddings in Denver and Colorado",
+   "description": "Planning a small wedding in Colorado? Meet singers, duos and bands who can play your ceremony, dinner and first dance, in a backyard or up in the mountains.",
+   "titleExact": true,
+   "ogImage": "img/acts/roma-ransom-mountains.jpg",
+   "ogImageAlt": "Signet's violin and guitar duo Roma Ransom playing on a mountain hillside, with peaks and big clouds behind them.",
+   "nav": "weddings",
+   "breadcrumb": "Small weddings",
+   "dealt": false,
+   "schema": {
+    "service": {
+     "name": "Live music for small weddings",
+     "serviceType": "Live music for small weddings and elopements: singers, duos, bands and DJs",
+     "description": "We book singers, duos, bands and DJs for small weddings and elopements in Denver, along the Front Range and in the Colorado mountains, and the same musicians can play the ceremony, the cocktail hour, dinner and the first dance.",
+     "areaServed": [
+      "Denver",
+      "Boulder",
+      "Colorado Springs",
+      "Fort Collins",
+      "Vail",
+      "Aspen",
+      "Beaver Creek",
+      "Breckenridge",
+      "Telluride"
+     ],
+     "configs": [
+      "solo",
+      "duo",
+      "trio",
+      "quartet",
+      "dj"
+     ]
+    },
+    "videos": [
+     {
+      "id": "JXJSqV6KYJg",
+      "name": "Roma Ransom: Waltz in the Mountains",
+      "description": "Roma Ransom playing a waltz on violin and guitar in the Colorado mountains.",
+      "uploadDate": "2021-11-18",
+      "duration": "PT48S"
+     },
+     {
+      "id": "A8E_XRwkhTk",
+      "name": "Meghan Clarisse live: Copper & Quartz",
+      "description": "Meghan Clarisse singing her song Copper & Quartz live on stage with an acoustic guitar.",
+      "uploadDate": "2026-03-13",
+      "duration": "PT2M37S"
+     },
+     {
+      "id": "FchP_e3GIWk",
+      "name": "Emily Barnes: Say It Again, live at The Black Rose Acoustic Society",
+      "description": "Emily Barnes playing her song Say It Again live at The Black Rose Acoustic Society in Black Forest, Colorado.",
+      "uploadDate": "2025-08-10",
+      "duration": "PT3M56S"
+     },
+     {
+      "id": "tUXYNlJQLUA",
+      "name": "Scott Fowler playing If You Want Me to Stay",
+      "description": "Scott Fowler singing Sly and the Family Stone’s If You Want Me to Stay live, with Mike Van Lowe on percussion.",
+      "uploadDate": "2022-05-01",
+      "duration": "PT5M14S"
+     },
+     {
+      "id": "8sVxHJ9ql2g",
+      "name": "Tejas Singh live for Sofar Sounds",
+      "description": "Tejas Singh's full live set at Sofar Sounds, with his voice, his guitar and live looping.",
+      "uploadDate": "2022-05-12",
+      "duration": "PT13M5S"
+     },
+     {
+      "id": "zw6UykewGx0",
+      "name": "Jazz duo playing There Will Never Be Another You on guitar and upright bass",
+      "description": "Our jazz duo plays There Will Never Be Another You on guitar and upright bass.",
+      "uploadDate": "2026-12-01",
+      "duration": "PT1M45S"
+     },
+     {
+      "id": "Ck7tQx7YIik",
+      "name": "Spanish guitar: Can’t Help Falling in Love",
+      "description": "A Spanish guitarist playing Can’t Help Falling in Love.",
+      "uploadDate": "2026-09-06",
+      "duration": "PT2M40S"
+     }
+    ]
+   }
+  }
+ },
+ "content": [
+  {
+   "type": "Intro",
+   "props": {
+    "id": "Intro-3",
+    "band": "top",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-1",
+       "eyebrow": "Small weddings",
+       "title": "Live music for a small wedding in Colorado.",
+       "titleTag": "h1",
+       "titleClass": "h2 display",
+       "lede": "You’re inviting the people you’re closest to, and maybe everyone fits around one long table. The singer who plays while you walk down the aisle can stay and play through dinner, too, and take a request from your grandmother before the night is over.",
+       "slab": true,
+       "headingText": [
+        {
+         "html": "You can book one singer, a duo or a full band. We can come to your backyard, a restaurant, a hotel or a cabin in the mountains, and the same musicians can stay with you from the ceremony to the last dance."
+        }
+       ],
+       "buttons": [
+        {
+         "label": "Check a Date",
+         "href": "/contact/",
+         "cls": "btn"
+        }
+       ]
+      }
+     },
+     {
+      "type": "ActVideo",
+      "props": {
+       "id": "ActVideo-2",
+       "kind": "iframe",
+       "src": "https://www.youtube-nocookie.com/embed/JXJSqV6KYJg?rel=0",
+       "title": "Roma Ransom playing a waltz on violin and guitar in the Colorado mountains",
+       "loading": "lazy"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "LogoStrip",
+   "props": {
+    "id": "LogoStrip-4",
+    "band": "ruled",
+    "label": "Where our artists have played",
+    "showAlso": false
+   }
+  },
+  {
+   "type": "Rows",
+   "props": {
+    "id": "Rows-7",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-5",
+       "eyebrow": "The day",
+       "title": "Can the same musicians play your whole wedding?",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "lede": "Yes, and it’s how we like to do it. We put our bands together so the same players can cover each part of the day, and more of them can join in when you’re ready to dance."
+      }
+     },
+     {
+      "type": "DefRows",
+      "props": {
+       "id": "DefRows-6",
+       "rows": [
+        {
+         "term": "The ceremony",
+         "text": "A singer with a guitar, or a duo, can play while your guests sit down and while you walk in. They’ll watch the aisle and finish the song once you’re standing at the front. Here’s <a href=\"/weddings/ceremony/\">how ceremony music works</a>, and how many songs you’ll need.",
+         "art": "rings"
+        },
+        {
+         "term": "Drinks and photos",
+         "text": "While the two of you are taking photos, the same musicians can move over to wherever everyone is having a drink. They’ll keep it soft enough for people to talk. We have more ideas for <a href=\"/weddings/cocktail-hour/\">the cocktail hour</a>.",
+         "art": "glass"
+        },
+        {
+         "term": "Dinner and toasts",
+         "text": "They’ll play softly through dinner and stop for each toast. If your venue doesn’t have a microphone, we can bring one with a small speaker.",
+         "art": "plate"
+        },
+        {
+         "term": "The first dance",
+         "text": "Send us your song when you book, and we can usually learn it. Would you like to keep dancing after that? The rest of the band can come in, or our <a href=\"/ensembles/dj/\">DJ</a> can take over for the night.",
+         "art": "heart"
+        }
+       ],
+       "cls": "def-list def-list--stack"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "ActCards",
+   "props": {
+    "id": "ActCards-11",
+    "band": "sunk",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-8",
+       "eyebrow": "Featured Artists",
+       "title": "Artists we’d suggest for a small wedding",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "lede": "You can book any of these six with one or two musicians, and Meghan Clarisse and Tejas Singh can each bring a full band."
+      }
+     },
+     {
+      "type": "Cards",
+      "props": {
+       "id": "Cards-9",
+       "source": "acts",
+       "look": "photos",
+       "acts": [
+        {
+         "act": "meghan-clarisse",
+         "kicker": "Country and Americana"
+        },
+        {
+         "act": "emily-barnes",
+         "kicker": "Folk songs and harmonies"
+        },
+        {
+         "act": "roma-ransom",
+         "kicker": "Violin and guitar"
+        },
+        {
+         "act": "scott-fowler",
+         "kicker": "Soul and sing-alongs"
+        },
+        {
+         "act": "tejas-singh",
+         "kicker": "Covers your guests know"
+        },
+        {
+         "act": "jazz-duo",
+         "kicker": "Jazz standards"
+        }
+       ]
+      }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-10",
+       "html": "Would you like strings for the ceremony? We can bring <a href=\"/ensembles/solo-violinist/\">a solo violinist</a> or <a href=\"/ensembles/string-quartet/\">a string duo</a>. You can also look through <a href=\"/music/\">all of our artists</a>.",
+       "cls": "note"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Videos",
+   "props": {
+    "id": "Videos-14",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-12",
+       "eyebrow": "Video Clips",
+       "title": "Watch them play",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "lede": "That’s Roma Ransom at the top of the page, playing a waltz up in the mountains. Here are the others, along with Can’t Help Falling in Love on Spanish guitar."
+      }
+     },
+     {
+      "type": "VideoGrid",
+      "props": {
+       "id": "VideoGrid-13",
+       "single": false,
+       "videos": [
+        {
+         "kind": "iframe",
+         "src": "https://www.youtube-nocookie.com/embed/A8E_XRwkhTk?rel=0",
+         "title": "Meghan Clarisse playing her song Copper & Quartz live",
+         "loading": "lazy"
+        },
+        {
+         "kind": "iframe",
+         "src": "https://www.youtube-nocookie.com/embed/FchP_e3GIWk?rel=0",
+         "title": "Emily Barnes playing her song Say It Again live at The Black Rose Acoustic Society",
+         "loading": "lazy"
+        },
+        {
+         "kind": "iframe",
+         "src": "https://www.youtube-nocookie.com/embed/tUXYNlJQLUA?rel=0",
+         "title": "Scott Fowler singing If You Want Me to Stay, with Mike Van Lowe on percussion",
+         "loading": "lazy"
+        },
+        {
+         "kind": "iframe",
+         "src": "https://www.youtube-nocookie.com/embed/8sVxHJ9ql2g?rel=0",
+         "title": "Tejas Singh live for Sofar Sounds",
+         "loading": "lazy"
+        },
+        {
+         "kind": "iframe",
+         "src": "https://www.youtube-nocookie.com/embed/zw6UykewGx0?rel=0",
+         "title": "Jazz duo playing There Will Never Be Another You on guitar and upright bass",
+         "loading": "lazy"
+        },
+        {
+         "kind": "iframe",
+         "src": "https://www.youtube-nocookie.com/embed/Ck7tQx7YIik?rel=0",
+         "title": "Spanish guitar playing Can’t Help Falling in Love",
+         "loading": "lazy"
+        }
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Rows",
+   "props": {
+    "id": "Rows-17",
+    "band": "sunk",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-15",
+       "eyebrow": "How many musicians",
+       "title": "Do you want one musician, a duo or a full band?",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "lede": "You can have any of them at a small wedding. Start with the music you love, and think about whether you’ll want a dance floor."
+      }
+     },
+     {
+      "type": "DefRows",
+      "props": {
+       "id": "DefRows-16",
+       "rows": [
+        {
+         "term": "One musician",
+         "text": "One singer with a guitar can play your ceremony, dinner and first dance, and can set up in the corner of a restaurant or on a back porch. If you’d like music without singing, take a look at our <a href=\"/ensembles/spanish-guitarist/\">Spanish guitarist</a>.",
+         "art": "guitar"
+        },
+        {
+         "term": "A duo",
+         "text": "You could have two voices in harmony, violin and guitar, or guitar and upright bass. We usually suggest at least a duo for an outdoor ceremony, because there aren’t any walls outside to send the sound back to your guests.",
+         "art": "musicians"
+        },
+        {
+         "term": "A full band",
+         "text": "If you and your friends love to dance, book the band. Meghan Clarisse has a five-piece, Tejas Singh’s quartet plays covers, and we have a <a href=\"/ensembles/soul-band/\">soul band</a> and a <a href=\"/ensembles/yacht-rock/\">yacht rock band</a>, too. Tell us about the space and we’ll bring a sound system that fits it.",
+         "art": "microphone"
+        },
+        {
+         "term": "Live music, then a DJ",
+         "text": "Live musicians can play the ceremony and dinner, and a DJ can play after your first dance. Still deciding? We compared <a href=\"/blog/band-or-dj-denver/\">a band and a DJ</a> side by side.",
+         "art": "headphones"
+        }
+       ],
+       "cls": "def-list def-list--stack"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "TwoColumns",
+   "props": {
+    "id": "TwoColumns-22",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "Columns",
+      "props": {
+       "id": "Columns-21",
+       "cls": "split split--two",
+       "n": 2,
+       "c1": [
+        {
+         "type": "Heading",
+         "props": {
+          "id": "Heading-18",
+          "eyebrow": "Where",
+          "title": "Backyards, restaurants, mountain towns and elopements",
+          "titleTag": "h2",
+          "titleClass": "h2"
+         }
+        },
+        {
+         "type": "Picture",
+         "props": {
+          "id": "Picture-19",
+          "image": {
+           "src": "/img/acts/acoustic-outdoor.jpg",
+           "alt": "An acoustic guitarist from Signet's acoustic duo singing under pine trees at an outdoor wedding, in a flat cap and a cream shirt.",
+           "width": "1024",
+           "height": "1536",
+           "style": "margin-top: 1.5rem; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 25%;",
+           "loading": "lazy",
+           "decoding": "async"
+          }
+         }
+        }
+       ],
+       "c2": [
+        {
+         "type": "DefRows",
+         "props": {
+          "id": "DefRows-20",
+          "rows": [
+           {
+            "term": "In a backyard",
+            "text": "We’ll work out where the musicians can set up, where they can plug in and what we’ll do if it rains. If your street or your HOA has a noise limit, let us know. Here’s more on <a href=\"/private-parties/backyard-party/\">live music in a backyard</a>.",
+            "art": "tree"
+           },
+           {
+            "term": "At a restaurant or a hotel",
+            "text": "One or two musicians can play from a corner of a private dining space, and we’ll let the venue know they’re coming. For hotels, here’s <a href=\"/venues/\">who we’d pick for each one</a>.",
+            "art": "plate"
+           },
+           {
+            "term": "In the mountains",
+            "text": "We’ll include the musicians’ travel and a place for them to stay in your price. They check all of their equipment before they leave, because spare gear is a long drive away. Making a weekend of it? Here’s <a href=\"/weddings/mountain-weekend/\">music for each day</a>.",
+            "art": "mountain"
+           },
+           {
+            "term": "Eloping",
+            "text": "One musician can play while you say your vows, even if it’s just the two of you. If you’re getting married in a park or at a trailhead, tell us where, and we’ll help you find out what’s allowed there.",
+            "art": "heart"
+           }
+          ],
+          "cls": "def-list def-list--stack"
+         }
+        }
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Reviews",
+   "props": {
+    "id": "Reviews-23",
+    "band": "sunk",
+    "title": "What clients say",
+    "ids": "colleen-s-2022-09"
+   }
+  },
+  {
+   "type": "Questions",
+   "props": {
+    "id": "Questions-27",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "Title",
+      "props": {
+       "id": "Title-24",
+       "html": "Small wedding questions",
+       "tag": "h2",
+       "cls": "h3"
+      }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-25",
+       "html": "Planning something bigger? Take a look at all of our <a href=\"/weddings/\">wedding musicians in Colorado</a>.",
+       "cls": "note"
+      }
+     },
+     {
+      "type": "Faq",
+      "props": {
+       "id": "Faq-26",
+       "schema": true,
+       "items": [
+        {
+         "q": "Can our guests ask for songs?",
+         "a": "Yes. If the musicians know the song and it fits the moment, they’ll play it. If there are songs you already know you’d like to hear, send them to us ahead of time."
+        },
+        {
+         "q": "Can one musician play our first dance?",
+         "a": "Yes. Emily Barnes sings Landslide and Scott Fowler sings I Won’t Give Up, and either one would be lovely for a first dance. If your song isn’t on their list, let us know when you book, because our musicians usually need a few weeks to learn a new one."
+        },
+        {
+         "q": "Can we book music for just the ceremony?",
+         "a": "Yes. You’ll usually need about an hour, counting the songs while people sit down, the ceremony and your walk back up the aisle. We do have a booking minimum, and we’ll give you the number when you send us the date."
+        },
+        {
+         "q": "What does live music cost for a small wedding?",
+         "a": "It depends on the date, the place, how many musicians you’d like and how long they’ll play. You can see what live music costs in the Denver market on our <a href=\"/pricing/\">pricing page</a>, and we’ll send you a price for your own wedding once we have the details."
+        },
+        {
+         "q": "How far ahead should we book?",
+         "a": "Whenever you’re ready. Some couples write to us more than a year ahead, and others write a few weeks before the day. We wrote more about <a href=\"/blog/how-far-ahead-to-book-wedding-musicians-colorado/\">when to book wedding musicians in Colorado</a>."
+        }
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "CallToAction",
+   "props": {
+    "id": "CallToAction-29",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "CloseRow",
+      "props": {
+       "id": "CloseRow-28",
+       "buttons": [
+        {
+         "label": "Check a Date",
+         "href": "/contact/",
+         "cls": "btn"
+        }
+       ],
+       "boxed": true,
+       "boxStyle": "max-width: 32rem;",
+       "title": "Tell us about your wedding.",
+       "lede": "Send us the date, the place and the parts of the day you’d like music for, and we’ll help you find the right musicians. If you already have a song picked out, send us the title.",
+       "image": {
+        "src": "/img/acts/emily-barnes-hat.jpg"
+       }
+      }
+     }
+    ]
+   }
+  }
+ ]
+}
