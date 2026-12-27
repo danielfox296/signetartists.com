@@ -2,8 +2,8 @@
  "root": {
   "props": {
    "path": "/ensembles/string-quartet/",
-   "title": "String quartet and wedding violinist in Denver",
-   "description": "A string quartet, trio, duo or solo violinist for wedding ceremonies, cocktail hours, galas and memorials in Denver, playing everything from Bach to Coldplay.",
+   "title": "String quartet in Denver for weddings, galas and dinners",
+   "description": "A string quartet, trio or duo for wedding ceremonies, cocktail hours, galas and memorials in Denver, playing everything from Bach to Coldplay.",
    "titleExact": true,
    "ogImage": "img/classical-strings-card.jpg",
    "ogImageAlt": "A Signet violinist playing an outdoor mountain wedding ceremony, with the couple at a flowered arch in the background.",
@@ -31,12 +31,6 @@
      ]
     },
     "act": "classical-strings",
-    "video": {
-     "name": "Solo violin for a wedding ceremony: the Andante from Bach's Sonata No. 2",
-     "description": "The Andante from Bach's second solo sonata on solo violin, played live.",
-     "uploadDate": "2025-11-20",
-     "duration": "PT3M55S"
-    },
     "videos": [
      {
       "id": "K-ADcBUHePE",
@@ -46,11 +40,11 @@
       "duration": "PT14M39S"
      },
      {
-      "id": "Q8IErG9h694",
-      "name": "Solo violin: the Allegro from Bach's Sonata No. 2",
-      "description": "The Allegro from Bach's second solo sonata on one violin.",
+      "id": "NfkVbgovXQU",
+      "name": "Solo violin for a wedding ceremony: the Andante from Bach's Sonata No. 2",
+      "description": "The Andante from Bach's second solo sonata on solo violin, played live.",
       "uploadDate": "2025-11-20",
-      "duration": "PT3M6S"
+      "duration": "PT3M55S"
      },
      {
       "id": "uDopMwnLx50",
@@ -58,13 +52,6 @@
       "description": "Paganini's Caprice No. 19 in E-flat major on one violin.",
       "uploadDate": "2025-11-20",
       "duration": "PT3M8S"
-     },
-     {
-      "id": "6LkA27z6c38",
-      "name": "Violin: the first movement of the Sibelius Violin Concerto",
-      "description": "The Allegro moderato of the Sibelius Violin Concerto in D minor, Op. 47.",
-      "uploadDate": "2025-11-23",
-      "duration": "PT13M28S"
      }
     ]
    },
@@ -85,13 +72,13 @@
        "id": "Heading-1",
        "eyebrow": "Classical strings",
        "slab": true,
-       "title": "A string quartet or a solo violinist for weddings, galas and dinners.",
+       "title": "A string quartet for weddings, galas and dinners.",
        "titleTag": "h1",
        "titleClass": "h2 display",
-       "lede": "The first notes of Canon in D begin, and everyone at the wedding stands up and turns toward the aisle. That’s what a lot of couples are picturing when they ask for strings. You can book a solo violinist, a duo, a trio or a full string quartet, and they can play anything from Bach to Coldplay arranged for strings.",
+       "lede": "The first notes of Canon in D begin, and everyone at the wedding stands up and turns toward the aisle. That’s what a lot of couples are picturing when they ask for strings. You can book a duo, a trio or a full string quartet, and they can play anything from Bach to Coldplay arranged for strings.",
        "headingText": [
         {
-         "html": "Strings are just as lovely at a gala, a dinner, a party at home or a memorial service."
+         "html": "Strings are just as lovely at a gala, a dinner, a party at home or a memorial service. Would you like just one player? We can bring <a href=\"/ensembles/solo-violinist/\">a solo violinist</a>, too."
         }
        ],
        "buttons": [
@@ -109,8 +96,8 @@
       "props": {
        "id": "ActVideo-2",
        "kind": "iframe",
-       "src": "https://www.youtube-nocookie.com/embed/NfkVbgovXQU?rel=0",
-       "title": "Solo violin playing the Andante from Bach’s Sonata No. 2 in A minor",
+       "src": "https://www.youtube-nocookie.com/embed/K-ADcBUHePE?rel=0",
+       "title": "A string quartet playing the first two movements of Beethoven’s Op. 18 No. 6",
        "loading": "lazy"
       }
      }
@@ -754,7 +741,7 @@
        "rows": [
         {
          "term": "Solo violin",
-         "text": "A solo violinist can play a whole ceremony, an hour of music at a dinner, or a single song at a proposal."
+         "text": "A <a href=\"/ensembles/solo-violinist/\">solo violinist</a> can play a whole ceremony, an hour of music at a dinner, or a single song at a proposal."
         },
         {
          "term": "Duo",
@@ -852,10 +839,10 @@
       "props": {
        "id": "Heading-32",
        "eyebrow": "Video Clips",
-       "title": "Watch a string quartet and a solo violinist play",
+       "title": "Watch one of our violinists play",
        "titleTag": "h2",
        "titleClass": "h2",
-       "lede": "Here’s a string quartet playing the first two movements of a Beethoven quartet, along with a violinist playing Bach, Paganini and Sibelius."
+       "lede": "Here’s one of our violinists playing Bach and Paganini alone."
       }
      },
      {
@@ -865,26 +852,14 @@
        "videos": [
         {
          "kind": "iframe",
-         "src": "https://www.youtube-nocookie.com/embed/K-ADcBUHePE?rel=0",
-         "title": "A string quartet playing the first two movements of Beethoven’s Op. 18 No. 6",
-         "loading": "lazy"
-        },
-        {
-         "kind": "iframe",
-         "src": "https://www.youtube-nocookie.com/embed/Q8IErG9h694?rel=0",
-         "title": "Solo violin playing the Allegro from Bach’s Sonata No. 2 in A minor",
+         "src": "https://www.youtube-nocookie.com/embed/NfkVbgovXQU?rel=0",
+         "title": "Solo violin playing the Andante from Bach’s Sonata No. 2 in A minor",
          "loading": "lazy"
         },
         {
          "kind": "iframe",
          "src": "https://www.youtube-nocookie.com/embed/uDopMwnLx50?rel=0",
          "title": "Solo violin playing Paganini’s Caprice No. 19",
-         "loading": "lazy"
-        },
-        {
-         "kind": "iframe",
-         "src": "https://www.youtube-nocookie.com/embed/6LkA27z6c38?rel=0",
-         "title": "Violin playing the first movement of the Sibelius Violin Concerto",
          "loading": "lazy"
         }
        ],
@@ -1023,7 +998,7 @@
        ],
        "boxed": true,
        "boxStyle": "max-width: 32rem;",
-       "title": "Looking for a string quartet or a violinist?",
+       "title": "Looking for a string quartet?",
        "lede": "Send us your date and venue, and we’ll get back to you about availability and costs.",
        "note": "Want photos or video of your event? <a href=\"/event-photo-video/\">Add them to your booking</a>."
       }

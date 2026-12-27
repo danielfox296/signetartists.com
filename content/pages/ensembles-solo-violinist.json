@@ -1,0 +1,461 @@
+{
+ "root": {
+  "props": {
+   "path": "/ensembles/solo-violinist/",
+   "title": "Violinist in Denver for dinners, parties and weddings",
+   "description": "Hire a solo violinist in Denver for a client dinner, a party at home or a wedding ceremony, and find out when one violin is enough and when to add a cello.",
+   "titleExact": true,
+   "ogImage": "img/acts/classical-strings-meadow.jpg",
+   "ogImageAlt": "A Signet violinist playing solo violin outdoors in a wildflower meadow.",
+   "nav": "music",
+   "breadcrumb": "Solo violinist",
+   "schema": {
+    "service": {
+     "name": "Solo violinist",
+     "serviceType": "Solo violinist for client dinners, private parties, weddings and memorial services",
+     "description": "A solo violinist for client dinners, galas, anniversaries, proposals, wedding ceremonies and memorial services across Denver, the Front Range and the Colorado mountain towns, playing classical pieces, hymns, love songs and pop songs written out for one violin. We can add a cellist, or a full string quartet, for a bigger space.",
+     "areaServed": [
+      "Denver",
+      "Boulder",
+      "Colorado Springs",
+      "Vail",
+      "Aspen",
+      "Beaver Creek",
+      "Breckenridge"
+     ],
+     "configs": [
+      "solo"
+     ]
+    },
+    "videos": [
+     {
+      "id": "NfkVbgovXQU",
+      "name": "Solo violin for a wedding ceremony: the Andante from Bach's Sonata No. 2",
+      "description": "The Andante from Bach's second solo sonata on solo violin, played live.",
+      "uploadDate": "2025-11-20",
+      "duration": "PT3M55S"
+     },
+     {
+      "id": "Q8IErG9h694",
+      "name": "Solo violin: the Allegro from Bach's Sonata No. 2",
+      "description": "The Allegro from Bach's second solo sonata on one violin.",
+      "uploadDate": "2025-11-20",
+      "duration": "PT3M6S"
+     },
+     {
+      "id": "uDopMwnLx50",
+      "name": "Solo violin: Paganini's Caprice No. 19",
+      "description": "Paganini's Caprice No. 19 in E-flat major on one violin.",
+      "uploadDate": "2025-11-20",
+      "duration": "PT3M8S"
+     },
+     {
+      "id": "6LkA27z6c38",
+      "name": "Violin: the first movement of the Sibelius Violin Concerto",
+      "description": "The Allegro moderato of the Sibelius Violin Concerto in D minor, Op. 47.",
+      "uploadDate": "2025-11-23",
+      "duration": "PT13M28S"
+     }
+    ]
+   }
+  }
+ },
+ "content": [
+  {
+   "type": "Intro",
+   "props": {
+    "id": "Intro-4",
+    "band": "top",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-1",
+       "eyebrow": "Solo violin",
+       "title": "A solo violinist in Denver for dinners, parties and weddings.",
+       "titleTag": "h1",
+       "titleClass": "h2 display",
+       "lede": "Your guests are coming in from cocktails, and a few steps from the tables a violinist is playing Moon River. You can book a solo violinist for a client dinner, a party at home, a proposal, a wedding ceremony or a memorial service.",
+       "slab": true,
+       "headingText": [
+        {
+         "html": "One violinist works best indoors, with your guests close by. For a big crowd or an outdoor ceremony, we’ll often suggest a second player, and here’s <a href=\"#sizes\">how we’d choose</a>."
+        }
+       ],
+       "buttons": [
+        {
+         "label": "Check a Date",
+         "href": "/contact/?act=classical-strings",
+         "cls": "btn"
+        }
+       ],
+       "headingNote": "We’ll plan the songs with you, along with what the violinist wears. <a href=\"/planners/booking/\">Here’s how booking through Signet works</a>."
+      }
+     },
+     {
+      "type": "ActVideo",
+      "props": {
+       "id": "ActVideo-2",
+       "kind": "iframe",
+       "src": "https://www.youtube-nocookie.com/embed/NfkVbgovXQU?rel=0",
+       "title": "Solo violin playing the Andante from Bach’s Sonata No. 2 in A minor",
+       "loading": "lazy"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "LogoStrip",
+   "props": {
+    "id": "LogoStrip-6",
+    "band": "ruled",
+    "label": "Where our artists have played",
+    "showAlso": false
+   }
+  },
+  {
+   "type": "Rows",
+   "props": {
+    "id": "Rows-10",
+    "band": "ruled",
+    "anchor": "sizes",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-8",
+       "eyebrow": "Sizes",
+       "title": "Do you need one violinist, a duo or a string quartet?",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "lede": "It mostly comes down to how big the space is, and how much people will be talking while the music plays."
+      }
+     },
+     {
+      "type": "DefRows",
+      "props": {
+       "id": "DefRows-9",
+       "rows": [
+        {
+         "term": "One violinist",
+         "text": "Book one violinist when you’re planning a dinner in a private dining space, a small ceremony indoors, a party at home or a single song at a proposal. Your guests are close enough to hear the violin on its own, and one musician fits just about anywhere."
+        },
+        {
+         "term": "Violin and cello",
+         "text": "The cellist plays the low notes under the tune, so the music sounds fuller and more of your guests can hear it. It’s the size we’d usually suggest for an outdoor ceremony, or when the same musicians are playing the ceremony and the cocktail hour."
+        },
+        {
+         "term": "Trio or quartet",
+         "text": "Go with three or four players for a church, a ballroom or the first hour of a gala, where one violin could get lost once everyone is talking. You can watch all four of them on our <a href=\"/ensembles/string-quartet/\">string quartet page</a>."
+        },
+        {
+         "term": "Violin and guitar",
+         "text": "Would you like more folk and swing? <a href=\"/artists/roma-ransom/\">Roma Ransom</a> is our violin and guitar duo. They play old-time ballads, swing tunes and Eastern European folk, and Grace sings, too."
+        }
+       ],
+       "cls": "def-list def-list--stack"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "TwoColumns",
+   "props": {
+    "id": "TwoColumns-15",
+    "band": "sunk",
+    "blocks": [
+     {
+      "type": "Columns",
+      "props": {
+       "id": "Columns-14",
+       "cls": "split split--two",
+       "n": 2,
+       "c1": [
+        {
+         "type": "Heading",
+         "props": {
+          "id": "Heading-11",
+          "eyebrow": "Outdoors",
+          "title": "Can one violinist play outdoors?",
+          "titleTag": "h2",
+          "titleClass": "h2",
+          "lede": "Yes, though a lot of the time we’d suggest adding a cello or a guitar. There aren’t any walls outdoors to send the sound back, so people in the last rows might have a hard time hearing one violin."
+         }
+        },
+        {
+         "type": "Picture",
+         "props": {
+          "id": "Picture-13",
+          "image": {
+           "src": "/img/acts/classical-strings-meadow.jpg",
+           "alt": "A Signet violinist playing solo violin outdoors in a wildflower meadow.",
+           "width": "1200",
+           "height": "750",
+           "loading": "lazy",
+           "decoding": "async"
+          }
+         }
+        }
+       ],
+       "c2": [
+        {
+         "type": "DefRows",
+         "props": {
+          "id": "DefRows-12",
+          "rows": [
+           {
+            "term": "The sound",
+            "text": "If you’d still like just one violinist, we can bring a small sound system, and your officiant or speaker can use a microphone with it. We’ll need power nearby."
+           },
+           {
+            "term": "The spot",
+            "text": "We’ll look for level ground with shade and cover from rain, since a violin can’t sit in direct sun or get wet."
+           },
+           {
+            "term": "The weather",
+            "text": "Violins go out of tune and fingers slow down once it drops into the fifties. For an evening event or a mountain ceremony, we’ll work out an indoor backup with you ahead of time."
+           }
+          ],
+          "cls": "def-list def-list--stack"
+         }
+        }
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Rows",
+   "props": {
+    "id": "Rows-20",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-16",
+       "eyebrow": "Songs",
+       "title": "What can a violinist play alone?",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "lede": "Some songs work beautifully on one violin, and for a few others we’d bring a second player."
+      }
+     },
+     {
+      "type": "DefRows",
+      "props": {
+       "id": "DefRows-17",
+       "rows": [
+        {
+         "term": "Written for one violin",
+         "text": "Bach and Paganini both wrote music for a violinist to play alone, and you can watch one of our violinists play both on this page. We’d choose the Bach while your guests are arriving, and save the Paganini for a moment when you want everyone to stop and watch."
+        },
+        {
+         "term": "Songs your guests know",
+         "text": "Can’t Help Falling in Love, A Thousand Years, Moon River, Here Comes the Sun and Ave Maria all work on one violin, because people know them by the tune."
+        },
+        {
+         "term": "Better with a cello",
+         "text": "Canon in D is built on a bass line that repeats from start to finish, and that’s the cellist’s part. If it’s the song you’re picturing for the walk down the aisle, we’d book the duo."
+        }
+       ],
+       "cls": "def-list def-list--stack"
+      }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-18",
+       "html": "Take a look at the <a href=\"/ensembles/string-quartet/\">full song list</a> our string players use. If your song isn’t on it, send us the title and we can usually have it written out for one violin.",
+       "cls": "note"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Rows",
+   "props": {
+    "id": "Rows-24",
+    "band": "sunk",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-21",
+       "eyebrow": "Occasions",
+       "title": "Good events for a solo violinist",
+       "titleTag": "h2",
+       "titleClass": "h2"
+      }
+     },
+     {
+      "type": "DefRows",
+      "props": {
+       "id": "DefRows-22",
+       "rows": [
+        {
+         "term": "<a href=\"/corporate/client-dinners/\">Client dinners</a>",
+         "text": "For a small dinner in a private dining space, a violinist can play while everyone sits down and on through the first courses, softly enough that people can keep talking."
+        },
+        {
+         "term": "<a href=\"/corporate/galas-and-awards/\">Galas and award nights</a>",
+         "text": "A violinist by the door is a lovely way to welcome guests while they check in. Once they’re seated in a ballroom, we’d switch to a string quartet or a jazz duo."
+        },
+        {
+         "term": "<a href=\"/private-parties/anniversary-party/\">Anniversaries and birthdays</a>",
+         "text": "A violinist can play through dinner at home or at your club. If you tell us the song from your wedding, we can play that, too."
+        },
+        {
+         "term": "<a href=\"/private-parties/proposals/\">Proposals</a>",
+         "text": "One song might be all you need. The violinist can already be playing when the two of you walk up, and change to your song when you give the signal."
+        },
+        {
+         "term": "<a href=\"/weddings/ceremony/\">Small wedding ceremonies</a>",
+         "text": "One violinist can play the prelude, the processional and the recessional, and watch the aisle so the music ends when the walk does. With a smaller guest list, the same violinist can stay for the cocktail hour."
+        },
+        {
+         "term": "<a href=\"/daytime/funerals-and-memorials/\">Memorial services</a>",
+         "text": "A violinist can play Ave Maria, Amazing Grace and the hymns your family chooses, in a chapel or at the graveside."
+        }
+       ],
+       "cls": "def-list def-list--cards"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Videos",
+   "props": {
+    "id": "Videos-28",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-25",
+       "eyebrow": "Video Clips",
+       "title": "Watch one of our violinists play",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "lede": "In the Bach and the Paganini, you’ll hear one violin on its own. A pianist joins in for the Sibelius concerto."
+      }
+     },
+     {
+      "type": "VideoGrid",
+      "props": {
+       "id": "VideoGrid-26",
+       "videos": [
+        {
+         "kind": "iframe",
+         "src": "https://www.youtube-nocookie.com/embed/Q8IErG9h694?rel=0",
+         "title": "Solo violin playing the Allegro from Bach’s Sonata No. 2 in A minor",
+         "loading": "lazy"
+        },
+        {
+         "kind": "iframe",
+         "src": "https://www.youtube-nocookie.com/embed/uDopMwnLx50?rel=0",
+         "title": "Solo violin playing Paganini’s Caprice No. 19",
+         "loading": "lazy"
+        },
+        {
+         "kind": "iframe",
+         "src": "https://www.youtube-nocookie.com/embed/6LkA27z6c38?rel=0",
+         "title": "A violinist and a pianist playing the first movement of the Sibelius Violin Concerto",
+         "loading": "lazy"
+        }
+       ],
+       "single": false
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Questions",
+   "props": {
+    "id": "Questions-33",
+    "band": "sunk",
+    "blocks": [
+     {
+      "type": "Title",
+      "props": {
+       "id": "Title-29",
+       "html": "Violinist questions",
+       "tag": "h2",
+       "cls": "h3"
+      }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-30",
+       "html": "Wondering about something else? Our <a href=\"/planners/faq/\">full question list</a> covers substitutions, contracts and more.",
+       "cls": "note"
+      }
+     },
+     {
+      "type": "Faq",
+      "props": {
+       "id": "Faq-31",
+       "items": [
+        {
+         "q": "How loud is one violin?",
+         "a": "In a quiet dining space, everyone can hear the violin and still talk at a normal volume. When a big crowd is talking all at once, one violin gets hard to hear, so we’d bring a small sound system or add players."
+        },
+        {
+         "q": "What does it cost to hire a violinist in Denver?",
+         "a": "It depends on the date, the venue and how long you’d like music for. Our <a href=\"/pricing/\">pricing page</a> covers what live music costs in the Denver market, and we’ll send you a price for your own event once we have the details."
+        },
+        {
+         "q": "Should we book a wedding violinist or a string quartet?",
+         "a": "For a small ceremony indoors, one violinist is plenty. For a church, a ballroom or a big outdoor ceremony, we’d go with a quartet, or with a violin and cello if you’d like something in between."
+        },
+        {
+         "q": "How much notice do you need for a special song?",
+         "a": "We usually need a few weeks to have a new song written out and learned, so let us know the title when you book."
+        },
+        {
+         "q": "Who will the violinist be?",
+         "a": "It’ll be a violinist from our roster, and we’ll tell you their name when you book."
+        }
+       ],
+       "schema": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "CallToAction",
+   "props": {
+    "id": "CallToAction-36",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "CloseRow",
+      "props": {
+       "id": "CloseRow-34",
+       "buttons": [
+        {
+         "label": "Check a Date",
+         "href": "/contact/?act=classical-strings",
+         "cls": "btn"
+        }
+       ],
+       "boxed": true,
+       "boxStyle": "max-width: 32rem;",
+       "title": "Looking for a violinist in Denver?",
+       "lede": "Send us the date, the venue and about how many guests you’re expecting, and we’ll tell you whether we’d send one violinist or add a second player.",
+       "note": "Want photos or video of your event? <a href=\"/event-photo-video/\">Add them to your booking</a>."
+      }
+     }
+    ]
+   }
+  }
+ ]
+}
