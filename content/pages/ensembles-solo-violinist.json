@@ -141,19 +141,23 @@
        "rows": [
         {
          "term": "One violinist",
-         "text": "Book one violinist when you’re planning a dinner in a private dining space, a small ceremony indoors, a party at home or a single song at a proposal. Your guests are close enough to hear the violin on its own, and one musician fits just about anywhere."
+         "text": "Book one violinist when you’re planning a dinner in a private dining space, a small ceremony indoors, a party at home or a single song at a proposal. Your guests are close enough to hear the violin on its own, and one musician fits just about anywhere.",
+         "art": "notes"
         },
         {
          "term": "Violin and cello",
-         "text": "The cellist plays the low notes under the tune, so the music sounds fuller and more of your guests can hear it. It’s the size we’d usually suggest for an outdoor ceremony, or when the same musicians are playing the ceremony and the cocktail hour."
+         "text": "The cellist plays the low notes under the tune, so the music sounds fuller and more of your guests can hear it. It’s the size we’d usually suggest for an outdoor ceremony, or when the same musicians are playing the ceremony and the cocktail hour.",
+         "art": "musicians"
         },
         {
          "term": "Trio or quartet",
-         "text": "Go with three or four players for a church, a ballroom or the first hour of a gala, where one violin could get lost once everyone is talking. You can watch all four of them on our <a href=\"/ensembles/string-quartet/\">string quartet page</a>."
+         "text": "Go with three or four players for a church, a ballroom or the first hour of a gala, where one violin could get lost once everyone is talking. You can watch all four of them on our <a href=\"/ensembles/string-quartet/\">string quartet page</a>.",
+         "art": "building"
         },
         {
          "term": "Violin and guitar",
-         "text": "Would you like more folk and swing? <a href=\"/artists/roma-ransom/\">Roma Ransom</a> is our violin and guitar duo. They play old-time ballads, swing tunes and Eastern European folk, and Grace sings, too."
+         "text": "Would you like more folk and swing? <a href=\"/artists/roma-ransom/\">Roma Ransom</a> is our violin and guitar duo. They play old-time ballads, swing tunes and Eastern European folk, and Grace sings, too.",
+         "art": "guitar"
         }
        ],
        "cls": "def-list def-list--stack"
@@ -195,6 +199,7 @@
            "alt": "A Signet violinist playing solo violin outdoors in a wildflower meadow.",
            "width": "1200",
            "height": "750",
+           "style": "margin-top: 1.5rem; width: 100%; height: auto;",
            "loading": "lazy",
            "decoding": "async"
           }
@@ -209,15 +214,18 @@
           "rows": [
            {
             "term": "The sound",
-            "text": "If you’d still like just one violinist, we can bring a small sound system, and your officiant or speaker can use a microphone with it. We’ll need power nearby."
+            "text": "If you’d still like just one violinist, we can bring a small sound system, and your officiant or speaker can use a microphone with it. We’ll need power nearby.",
+            "art": "speaker"
            },
            {
             "term": "The spot",
-            "text": "We’ll look for level ground with shade and cover from rain, since a violin can’t sit in direct sun or get wet."
+            "text": "We’ll look for level ground with shade and cover from rain, since a violin can’t sit in direct sun or get wet.",
+            "art": "sun"
            },
            {
             "term": "The weather",
-            "text": "Violins go out of tune and fingers slow down once it drops into the fifties. For an evening event or a mountain ceremony, we’ll work out an indoor backup with you ahead of time."
+            "text": "Violins go out of tune and fingers slow down once it drops into the fifties. For an evening event or a mountain ceremony, we’ll work out an indoor backup with you ahead of time.",
+            "art": "mountain"
            }
           ],
           "cls": "def-list def-list--stack"
@@ -253,15 +261,18 @@
        "rows": [
         {
          "term": "Written for one violin",
-         "text": "Bach and Paganini both wrote music for a violinist to play alone, and you can watch one of our violinists play both on this page. We’d choose the Bach while your guests are arriving, and save the Paganini for a moment when you want everyone to stop and watch."
+         "text": "Bach and Paganini both wrote music for a violinist to play alone, and you can watch one of our violinists play both on this page. We’d choose the Bach while your guests are arriving, and save the Paganini for a moment when you want everyone to stop and watch.",
+         "art": "notes"
         },
         {
          "term": "Songs your guests know",
-         "text": "Can’t Help Falling in Love, A Thousand Years, Moon River, Here Comes the Sun and Ave Maria all work on one violin, because people know them by the tune."
+         "text": "Can’t Help Falling in Love, A Thousand Years, Moon River, Here Comes the Sun and Ave Maria all work on one violin, because people know them by the tune.",
+         "art": "heart"
         },
         {
          "term": "Better with a cello",
-         "text": "Canon in D is built on a bass line that repeats from start to finish, and that’s the cellist’s part. If it’s the song you’re picturing for the walk down the aisle, we’d book the duo."
+         "text": "Canon in D is built on a bass line that repeats from start to finish, and that’s the cellist’s part. If it’s the song you’re picturing for the walk down the aisle, we’d book the duo.",
+         "art": "musicians"
         }
        ],
        "cls": "def-list def-list--stack"
@@ -301,27 +312,33 @@
        "rows": [
         {
          "term": "<a href=\"/corporate/client-dinners/\">Client dinners</a>",
-         "text": "For a small dinner in a private dining space, a violinist can play while everyone sits down and on through the first courses, softly enough that people can keep talking."
+         "text": "For a small dinner in a private dining space, a violinist can play while everyone sits down and on through the first courses, softly enough that people can keep talking.",
+         "art": "plate"
         },
         {
          "term": "<a href=\"/corporate/galas-and-awards/\">Galas and award nights</a>",
-         "text": "A violinist by the door is a lovely way to welcome guests while they check in. Once they’re seated in a ballroom, we’d switch to a string quartet or a jazz duo."
+         "text": "A violinist by the door is a lovely way to welcome guests while they check in. Once they’re seated in a ballroom, we’d switch to a string quartet or a jazz duo.",
+         "art": "bowtie"
         },
         {
          "term": "<a href=\"/private-parties/anniversary-party/\">Anniversaries and birthdays</a>",
-         "text": "A violinist can play through dinner at home or at your club. If you tell us the song from your wedding, we can play that, too."
+         "text": "A violinist can play through dinner at home or at your club. If you tell us the song from your wedding, we can play that, too.",
+         "art": "cake"
         },
         {
          "term": "<a href=\"/private-parties/proposals/\">Proposals</a>",
-         "text": "One song might be all you need. The violinist can already be playing when the two of you walk up, and change to your song when you give the signal."
+         "text": "One song might be all you need. The violinist can already be playing when the two of you walk up, and change to your song when you give the signal.",
+         "art": "rings"
         },
         {
          "term": "<a href=\"/weddings/ceremony/\">Small wedding ceremonies</a>",
-         "text": "One violinist can play the prelude, the processional and the recessional, and watch the aisle so the music ends when the walk does. With a smaller guest list, the same violinist can stay for the cocktail hour."
+         "text": "One violinist can play the prelude, the processional and the recessional, and watch the aisle so the music ends when the walk does. With a smaller guest list, the same violinist can stay for the cocktail hour.",
+         "art": "heart"
         },
         {
          "term": "<a href=\"/daytime/funerals-and-memorials/\">Memorial services</a>",
-         "text": "A violinist can play Ave Maria, Amazing Grace and the hymns your family chooses, in a chapel or at the graveside."
+         "text": "A violinist can play Ave Maria, Amazing Grace and the hymns your family chooses, in a chapel or at the graveside.",
+         "art": "notes"
         }
        ],
        "cls": "def-list def-list--cards"
