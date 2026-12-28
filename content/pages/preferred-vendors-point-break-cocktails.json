@@ -1,0 +1,300 @@
+{
+ "root": {
+  "props": {
+   "path": "/preferred-vendors/point-break-cocktails/",
+   "title": "Point Break Cocktails: Mobile Bar in Colorado",
+   "description": "Gracie and Michael Gutierrez run a mobile bar for company events, private parties and weddings. They’ll plan the cocktails and mocktails with you.",
+   "titleExact": true,
+   "nav": "planners",
+   "breadcrumb": "Point Break Cocktails",
+   "schema": {
+    "vendor": {
+     "@id": "https://signetartists.com/preferred-vendors/point-break-cocktails/#vendor",
+     "name": "Point Break Cocktails",
+     "url": "https://www.instagram.com/pointbreakcocktails/",
+     "description": "Point Break Cocktails is a mobile bar run by Gracie and Michael Gutierrez, serving company events, private parties and weddings.",
+     "areaServed": [
+      {
+       "@type": "Place",
+       "name": "Colorado"
+      },
+      {
+       "@type": "Place",
+       "name": "California"
+      },
+      {
+       "@type": "Place",
+       "name": "Massachusetts"
+      }
+     ],
+     "knowsAbout": [
+      "Mobile bar service",
+      "Craft cocktails",
+      "Mocktails",
+      "Grazing tables",
+      "Cocktail classes"
+     ],
+     "sameAs": [
+      "https://www.instagram.com/pointbreakcocktails/"
+     ]
+    }
+   },
+   "heroImage": "img/vendors/point-break-cocktails/outdoor-bar.jpg",
+   "ogImage": "img/vendors/point-break-cocktails/outdoor-bar.jpg",
+   "ogImageAlt": "GG Gutierrez beside the Point Break Cocktails mobile bar, on Signet's preferred vendor list, set up on a lawn with a printed drink menu."
+  }
+ },
+ "content": [
+  {
+   "type": "Intro",
+   "props": {
+    "id": "Intro-1",
+    "band": "top",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-1",
+       "eyebrow": "On our Preferred Vendor List",
+       "slab": true,
+       "title": "Point Break Cocktails: a mobile bar for events in Colorado.",
+       "titleTag": "h1",
+       "titleClass": "h2 display",
+       "lede": "If you’re hosting somewhere without a bar, Gracie and Michael Gutierrez will bring you one. They run <a href=\"https://www.instagram.com/pointbreakcocktails/\" target=\"_blank\" rel=\"noopener\">Point Break Cocktails</a>, a mobile bar for company events, private parties and weddings.",
+       "headingText": [
+        {
+         "html": "They’re married, and they tend bar together. Gracie goes by GG."
+        }
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Rows",
+   "props": {
+    "id": "Rows-2",
+    "band": "sunk",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-2",
+       "title": "Point Break Cocktails at a glance",
+       "titleTag": "h2",
+       "titleClass": "h2"
+      }
+     },
+     {
+      "type": "DefRows",
+      "props": {
+       "id": "DefRows-2",
+       "cls": "def-list def-list--cards",
+       "rows": [
+        {
+         "term": "What they bring",
+         "text": "The bar and the bartenders. If you’d like, they’ll also bring the mixers, ice, garnishes, cups, straws and napkins. They’re licensed and insured.",
+         "art": "box"
+        },
+        {
+         "term": "The drinks",
+         "text": "They’ll plan a menu of cocktails and mocktails with you. GG makes a rose petal salt for the margaritas, too."
+        },
+        {
+         "term": "Where they work",
+         "text": "Colorado, California and Massachusetts, and they travel for events in other states, too.",
+         "art": "pin"
+        },
+        {
+         "term": "Weddings",
+         "text": "You’ll have at least two bartenders at your wedding.",
+         "art": "calendar"
+        }
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Text",
+   "props": {
+    "id": "Text-3",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "Title",
+      "props": {
+       "id": "Title-3",
+       "html": "Drinks planned around your event",
+       "tag": "h2",
+       "cls": "h3"
+      }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-3a",
+       "cls": "prose",
+       "html": "For a rooftop party on Colorado’s 150th birthday, they made Colorado Gold Rushes, Red Rocks Ritas and Mile High Mules. For a jazz night in Denver, GG made spiced apple old fashioneds and brought drinks to the tables."
+      }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-3b",
+       "cls": "prose",
+       "html": "If you manage an apartment building, GG can plan the whole resident event for you. They’ve done movie nights, comedy nights and paint and sips."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Images",
+   "props": {
+    "id": "Images-6",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-6",
+       "title": "Drinks and food by Point Break Cocktails",
+       "titleTag": "h2",
+       "titleClass": "h2"
+      }
+     },
+     {
+      "type": "MediaGrid",
+      "props": {
+       "id": "MediaGrid-6",
+       "single": false,
+       "images": [
+        {
+         "src": "/img/vendors/point-break-cocktails/spritz-bar.jpg",
+         "alt": "GG Gutierrez of Point Break Cocktails behind a bar with a spritz menu and two finished drinks.",
+         "loading": "lazy",
+         "decoding": "async"
+        },
+        {
+         "src": "/img/vendors/point-break-cocktails/michael-garnishes.jpg",
+         "alt": "Michael Gutierrez of Point Break Cocktails behind a bar set with fresh herbs, cherries, straws and cocktail garnishes.",
+         "loading": "lazy",
+         "decoding": "async"
+        },
+        {
+         "src": "/img/vendors/point-break-cocktails/four-drinks.jpg",
+         "alt": "Four drinks by Point Break Cocktails in a row, green, red, purple and yellow, with mint, lime and flower garnishes.",
+         "loading": "lazy",
+         "decoding": "async"
+        },
+        {
+         "src": "/img/vendors/point-break-cocktails/grazing-table.jpg",
+         "alt": "A grazing table by Point Break Cocktails with cheeses, sliced meats, hummus, pita, grapes, peppers, broccoli and carrots.",
+         "loading": "lazy",
+         "decoding": "async"
+        }
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Text",
+   "props": {
+    "id": "Text-7",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "Title",
+      "props": {
+       "id": "Title-7",
+       "html": "Food and cocktail classes",
+       "tag": "h2",
+       "cls": "h3"
+      }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-7a",
+       "cls": "prose",
+       "html": "They can set up a grazing table for your guests, with cheese, charcuterie, fruit, vegetables, dips and dessert. They bring the utensils and clean up afterward."
+      }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-7b",
+       "cls": "prose",
+       "html": "Ask about a cocktail class if you’d like to give your guests something to do. They’ll split into groups of five or six and learn how to muddle a mojito or shake a cucumber martini."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Text",
+   "props": {
+    "id": "Text-4",
+    "band": "sunk",
+    "blocks": [
+     {
+      "type": "Title",
+      "props": {
+       "id": "Title-4",
+       "html": "Checking your date",
+       "tag": "h2",
+       "cls": "h3"
+      }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-4a",
+       "cls": "prose",
+       "html": "Send GG a message on <a href=\"https://www.instagram.com/pointbreakcocktails/\" target=\"_blank\" rel=\"noopener\">Instagram</a> with your date, the location, how many guests you’re expecting and how many hours you’d like the bar open. GG will send you a quote."
+      }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-4b",
+       "cls": "prose",
+       "html": "If you’d like a grazing table, mention that as well."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "CallToAction",
+   "props": {
+    "id": "CallToAction-5",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "CloseRow",
+      "props": {
+       "id": "CloseRow-5",
+       "boxed": true,
+       "boxStyle": "max-width: 32rem;",
+       "buttons": [
+        {
+         "label": "Check a Date",
+         "href": "/contact/",
+         "cls": "btn"
+        }
+       ],
+       "title": "Need live music for your event, too?",
+       "lede": "We book live music all over Colorado. Take a look at what we do for <a href=\"/corporate/\">company events</a>, <a href=\"/private-parties/\">private parties</a> and <a href=\"/weddings/\">weddings</a>, or just send us your date."
+      }
+     }
+    ]
+   }
+  }
+ ]
+}
