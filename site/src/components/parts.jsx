@@ -89,7 +89,9 @@ export function Boxed({ style, children }) {
 // otherwise add a <link rel="preload"> for every image not marked lazy,
 // which the site has never had. Given `sizes`, a local picture gains a srcset
 // of its WebP copies, and its width and height; it stays the same <img>.
-export function Pic({ sizes, ...attrs }) {
+// `phone` is another crop shown on phones, up to PHONE wide, in a <picture>.
+const PHONE = "(max-width: 640px)";
+export function Pic({ sizes, phone, ...attrs }) {
   const s = useSite();
   const d = describe(s, attrs.src);
   if (d) attrs = { ...attrs, alt: d };
@@ -105,11 +107,13 @@ export function Pic({ sizes, ...attrs }) {
       }
     }
     const html = "<img" + a.map(([k, v]) => (k === "style" && typeof v === "object" ? "" : ` ${k === "className" ? "class" : k.toLowerCase()}="${escAttr(v)}"`)).join("") + ">";
-    s.raw.push(html);
+    const small = phone && sizes && s.pictures ? s.pictures.of(phone) : null;
+    const source = small ? `srcset="${escAttr(srcsetOf(phone, small.widths))}" sizes="100vw" width="${small.w}" height="${small.h}"` : `srcset="${escAttr(phone || "")}"`;
+    s.raw.push(phone ? `<picture><source media="${PHONE}" ${source}>${html}</picture>` : html);
     return <raw-html data-k={s.raw.length - 1} />;
   }
   const props = Object.fromEntries(a.map(([k, v]) => [k === "fetchpriority" ? "fetchPriority" : k === "class" ? "className" : k, k === "style" && typeof v === "string" ? css(v) : v]));
-  return <img {...props} />;
+  return phone ? <picture><source media={PHONE} srcSet={phone} /><img {...props} /></picture> : <img {...props} />;
 }
 
 // A picture's description by its repo path (the model's IMAGE_ALTS), used in
