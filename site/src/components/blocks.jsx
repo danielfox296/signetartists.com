@@ -733,7 +733,8 @@ function heroPhoto(s) {
   const src = ownHero(s.model, s.page);
   if (src === null) return null;
   if (src) {
-    if (s.page.root.props.heroImage) return { src, side: true };
+    const { heroImage, heroImagePhone } = s.page.root.props;
+    if (heroImage) return { src, side: true, ...(heroImagePhone ? { phone: slash(heroImagePhone) } : {}) };
     // An artist's photo sits beside the words, so the face it frames is kept
     // in view: the photo's focus point (content/photo-focus.json) places it.
     const focus = (s.model.c && s.model.c.photoFocus) || {};
@@ -752,7 +753,7 @@ function PhotoLayer({ className, photo, sizes, lazy }) {
   const href = useHref();
   return (
     <div className={className} aria-hidden="true">
-      <Pic src={href(photo.src)} alt="" sizes={sizes} loading={lazy ? "lazy" : undefined} decoding={lazy ? "async" : undefined} style={photo.pos ? `object-position: ${photo.pos}` : undefined} />
+      <Pic src={href(photo.src)} phone={photo.phone ? href(photo.phone) : undefined} alt="" sizes={sizes} loading={lazy ? "lazy" : undefined} decoding={lazy ? "async" : undefined} style={photo.pos ? `object-position: ${photo.pos}` : undefined} />
     </div>
   );
 }

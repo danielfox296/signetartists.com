@@ -4552,6 +4552,7 @@ main:focus {
 }
 /* The photo itself: a picture filling its layer, cropped like a cover. */
 .hero-photo .hero-photo__bg > img,
+.hero-photo .hero-photo__bg > picture > img,
 .close-row .close-photo > img {
   position: absolute;
   inset: 0;
