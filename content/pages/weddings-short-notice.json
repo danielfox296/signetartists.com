@@ -1,0 +1,515 @@
+{
+ "root": {
+  "props": {
+   "path": "/weddings/short-notice/",
+   "title": "Short-notice wedding bands and musicians in Denver, 2027",
+   "description": "Planning a 2027 wedding on short notice, or eloping and having a party after? Book a live band, a singer or a DJ in Denver and along the Front Range.",
+   "titleExact": true,
+   "ogImage": "img/acts/little-moses-jones-wedding.jpg",
+   "ogImageAlt": "Signet wedding band Little Moses Jones: the saxophonist playing on the dance floor as wedding guests dance all around.",
+   "nav": "weddings",
+   "breadcrumb": "Short-notice weddings",
+   "dealt": false,
+   "schema": {
+    "service": {
+     "name": "Live music for non-traditional weddings on short notice",
+     "serviceType": "Short-notice and last-minute live music for weddings, elopement parties and non-traditional receptions: bands, singers and DJs",
+     "description": "We book bands, singers and DJs for non-traditional weddings, elopement parties and receptions after eloping, in Denver, along the Front Range and in the Colorado mountains. Couples can write to us four to six months ahead, three or four months ahead, and in some cases one or two weeks before the day.",
+     "areaServed": [
+      "Denver",
+      "Golden",
+      "Boulder",
+      "Fort Collins",
+      "Colorado Springs",
+      "Vail",
+      "Breckenridge"
+     ],
+     "configs": [
+      "solo",
+      "duo",
+      "trio",
+      "quartet",
+      "dj"
+     ]
+    },
+    "videos": [
+     {
+      "id": "oIa-i9C4T7g",
+      "name": "Little Moses Jones live: 90s and 2000s R&B and hip-hop band for parties in Denver",
+      "description": "Here’s the band’s 2026 promo, clean version, with two singers out front and the verses rapped live.",
+      "uploadDate": "2026-10-12",
+      "duration": "PT2M42S"
+     },
+     {
+      "id": "Cp4cfviYj3M",
+      "name": "Singer and guitarist for a private party: Tejas Singh live-looping No Woman No Cry",
+      "description": "Tejas Singh builds No Woman No Cry from the ground up with live looping.",
+      "uploadDate": "2026-09-06",
+      "duration": "PT2M12S"
+     },
+     {
+      "id": "6LUk0Uy2Rlg",
+      "name": "Scott Fowler live: Inch X Inch",
+      "description": "Scott Fowler playing his song Inch X Inch live with a full band.",
+      "uploadDate": "2025-07-17",
+      "duration": "PT58S"
+     },
+     {
+      "id": "3CcVsA-hkCA",
+      "name": "Emily Barnes playing her song Comets",
+      "description": "Emily Barnes playing Comets, the song that won the 2025 Hey Nonny Songwriting Contest.",
+      "uploadDate": "2024-11-28",
+      "duration": "PT3M34S"
+     },
+     {
+      "id": "v0nKiT2_7RE",
+      "name": "Afro house DJ for an after-party: live DJ set",
+      "description": "Here’s the DJ playing a live outdoor set. The DJ plays Afro house, deep house, amapiano, techno and electronic music, and can play live tabla on request.",
+      "uploadDate": "2026-11-04",
+      "duration": "PT2M31S"
+     }
+    ]
+   }
+  }
+ },
+ "content": [
+  {
+   "type": "Intro",
+   "props": {
+    "id": "Intro-3",
+    "band": "top",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-1",
+       "eyebrow": "2027 weddings on short notice",
+       "title": "Live music for a non-traditional wedding on short notice.",
+       "titleTag": "h1",
+       "titleClass": "h2 display",
+       "lede": "Maybe you got engaged in January and you’d like to be married by summer. Maybe you already eloped, and now your friends want a party. We’d love to help you with the music, even if you’re starting late and skipping half the traditions.",
+       "slab": true,
+       "headingText": [
+        {
+         "html": "We book bands, singers and DJs for weddings in Denver, along the Front Range and in the mountains. You can write to us four to six months before the day, three months before, and in some cases only a week or two."
+        }
+       ],
+       "buttons": [
+        {
+         "label": "Check a Date",
+         "href": "/contact/",
+         "cls": "btn"
+        }
+       ]
+      }
+     },
+     {
+      "type": "ActVideo",
+      "props": {
+       "id": "ActVideo-2",
+       "kind": "iframe",
+       "src": "https://www.youtube-nocookie.com/embed/oIa-i9C4T7g?rel=0",
+       "title": "Little Moses Jones, the 2026 promo, clean version",
+       "loading": "lazy"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "LogoStrip",
+   "props": {
+    "id": "LogoStrip-4",
+    "band": "ruled",
+    "label": "Where our artists have played",
+    "showAlso": false
+   }
+  },
+  {
+   "type": "Rows",
+   "props": {
+    "id": "Rows-7",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-5",
+       "eyebrow": "How much notice",
+       "title": "How much notice do you need to book music for a 2027 wedding?",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "lede": "You’ve probably been told to start a year ahead. Here’s what we can do with less time than that."
+      }
+     },
+     {
+      "type": "DefRows",
+      "props": {
+       "id": "DefRows-6",
+       "rows": [
+        {
+         "term": "Four to six months",
+         "text": "You can look through <a href=\"/music/\">all of our artists</a>, pick the one you love and send them your first dance song to learn.",
+         "art": "calendar"
+        },
+        {
+         "term": "Three or four months",
+         "text": "A lot of couples would call this short notice. You can still book a band and plan the party around it. When you write, give us a second choice, too, in case your favorite act already has a gig that night.",
+         "art": "clock"
+        },
+        {
+         "term": "A month or two",
+         "text": "Tell us the date, the place and the kind of music you love, and we’ll ask the acts we think you’d like. Our musicians usually need about four weeks to learn a new song, so put the title in your first email.",
+         "art": "guitar"
+        },
+        {
+         "term": "One or two weeks",
+         "text": "This is last minute, and in some cases we can still do it. We’d start by asking a solo singer, a duo or a DJ, since that’s only one or two people’s calendars to check. They’d play songs they already know.",
+         "art": "phone"
+        }
+       ],
+       "cls": "def-list def-list--stack"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Reviews",
+   "props": {
+    "id": "Reviews-8",
+    "band": "sunk",
+    "title": "A wedding band, booked with a month to go",
+    "ids": "lmj-jessica-d"
+   }
+  },
+  {
+   "type": "Rows",
+   "props": {
+    "id": "Rows-11",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-9",
+       "eyebrow": "Non-traditional weddings",
+       "title": "Ideas for a non-traditional wedding with live music",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "lede": "You can have the party you’d want to go to. Here are a few ways to do it, and who we’d suggest for each one."
+      }
+     },
+     {
+      "type": "DefRows",
+      "props": {
+       "id": "DefRows-10",
+       "rows": [
+        {
+         "term": "Elope now, party later",
+         "text": "You said your vows on a mountain or at the courthouse, and now you want to celebrate with your friends. You can book music for the party alone. <a href=\"/artists/tejas-singh/\">Tejas Singh</a> can sing as a duo while people are arriving, then bring in his full band when everyone’s ready to dance.",
+         "art": "mountain"
+        },
+        {
+         "term": "Dinner at a favorite restaurant",
+         "text": "Skip the reception hall and take over a restaurant for the night. <a href=\"/artists/scott-fowler/\">Scott Fowler</a> can sing James Taylor and Stevie Wonder softly enough for everyone to talk over dinner, then get the whole place singing Free Fallin’ with him.",
+         "art": "plate"
+        },
+        {
+         "term": "A concert for your friends",
+         "text": "Get married in the backyard, hand out blankets and give everybody a show. <a href=\"/artists/emily-barnes/\">Emily Barnes</a> plays Fleetwood Mac and Brandi Carlile along with the songs she writes, and she can bring one or two more musicians to play with her.",
+         "art": "tree"
+        },
+        {
+         "term": "Straight to the dance floor",
+         "text": "If you’d rather skip the bouquet toss, start the dancing early. <a href=\"/artists/little-moses-jones/\">Little Moses Jones</a> plays 90s and 2000s R&B and hip-hop with the verses rapped live, and our <a href=\"/ensembles/afro-house-dj/\">Afro house DJ</a> can play the drums live over a house set.",
+         "art": "headphones"
+        },
+        {
+         "term": "Let your friends sing",
+         "text": "With <a href=\"/ensembles/live-band-karaoke/\">live band karaoke</a>, your friends can get up and sing with a real band behind them. The words are on a screen, and nobody has to sing if they don’t want to.",
+         "art": "microphone"
+        }
+       ],
+       "cls": "def-list def-list--stack"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "ActCards",
+   "props": {
+    "id": "ActCards-14",
+    "band": "sunk",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-12",
+       "eyebrow": "Featured Artists",
+       "title": "Artists we’d suggest for a non-traditional wedding",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "lede": "Start with these six. When you send us your date, we’ll find out who’s free."
+      }
+     },
+     {
+      "type": "Cards",
+      "props": {
+       "id": "Cards-13",
+       "source": "acts",
+       "look": "photos",
+       "acts": [
+        {
+         "act": "tejas-singh",
+         "kicker": "From a duo to a dance band"
+        },
+        {
+         "act": "scott-fowler",
+         "kicker": "Dinner and a sing-along"
+        },
+        {
+         "act": "emily-barnes",
+         "kicker": "A backyard concert"
+        },
+        {
+         "act": "little-moses-jones",
+         "kicker": "90s and 2000s R&B and hip-hop"
+        },
+        {
+         "act": "live-band-karaoke",
+         "kicker": "Your friends on the mic"
+        },
+        {
+         "act": "afro-house-dj",
+         "kicker": "House music and live drums"
+        }
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Videos",
+   "props": {
+    "id": "Videos-17",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-15",
+       "eyebrow": "Video Clips",
+       "title": "Watch them play",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "lede": "That’s Little Moses Jones at the top of the page. Here are Tejas, Scott, Emily and our Afro house DJ."
+      }
+     },
+     {
+      "type": "VideoGrid",
+      "props": {
+       "id": "VideoGrid-16",
+       "single": false,
+       "videos": [
+        {
+         "kind": "iframe",
+         "src": "https://www.youtube-nocookie.com/embed/Cp4cfviYj3M?rel=0",
+         "title": "Tejas Singh live looping a Bob Marley cover",
+         "loading": "lazy"
+        },
+        {
+         "kind": "iframe",
+         "src": "https://www.youtube-nocookie.com/embed/6LUk0Uy2Rlg?rel=0",
+         "title": "Scott Fowler live: Inch X Inch",
+         "loading": "lazy"
+        },
+        {
+         "kind": "iframe",
+         "src": "https://www.youtube-nocookie.com/embed/3CcVsA-hkCA?rel=0",
+         "title": "Emily Barnes playing her song Comets",
+         "loading": "lazy"
+        },
+        {
+         "kind": "iframe",
+         "src": "https://www.youtube-nocookie.com/embed/v0nKiT2_7RE?rel=0",
+         "title": "The Afro house DJ playing a live outdoor set",
+         "loading": "lazy"
+        }
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "TwoColumns",
+   "props": {
+    "id": "TwoColumns-22",
+    "band": "sunk",
+    "blocks": [
+     {
+      "type": "Columns",
+      "props": {
+       "id": "Columns-21",
+       "cls": "split split--two",
+       "n": 2,
+       "c1": [
+        {
+         "type": "Heading",
+         "props": {
+          "id": "Heading-18",
+          "eyebrow": "Booking",
+          "title": "How to book wedding music with a quick turnaround",
+          "titleTag": "h2",
+          "titleClass": "h2"
+         }
+        },
+        {
+         "type": "Picture",
+         "props": {
+          "id": "Picture-19",
+          "image": {
+           "src": "/img/acts/little-moses-jones-wedding.jpg",
+           "alt": "Signet wedding band Little Moses Jones: the saxophonist playing on the dance floor as wedding guests dance all around.",
+           "width": "1800",
+           "height": "1225",
+           "style": "margin-top: 1.5rem; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; object-position: 55% 50%;",
+           "loading": "lazy",
+           "decoding": "async"
+          }
+         }
+        }
+       ],
+       "c2": [
+        {
+         "type": "DefRows",
+         "props": {
+          "id": "DefRows-20",
+          "rows": [
+           {
+            "term": "Put it all in one email",
+            "text": "Send us the date, the venue or the city, about how many people are coming and the music you love. We’ll get you a price within 24 hours.",
+            "art": "phone"
+           },
+           {
+            "term": "Tell us what can change",
+            "text": "If a Friday would work as well as a Saturday, or you’d be happy with a duo in place of a full band, let us know. We’ll have more acts to ask, and you may pay less on an early weeknight, too.",
+            "art": "calendar"
+           },
+           {
+            "term": "Ask your venue three questions",
+            "text": "Find out how late you can have music, how loud it can be and whether they need a certificate of insurance. We’ll send you the certificate with your contract.",
+            "art": "building"
+           },
+           {
+            "term": "Sign the contract",
+            "text": "We’ll hold your date once we have your signed contract and a deposit. If a musician can’t make it after that, you’re covered by <a href=\"/pricing/#backup-promise\">the Backup Promise</a>.",
+            "art": "document"
+           }
+          ],
+          "cls": "def-list def-list--stack"
+         }
+        }
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Questions",
+   "props": {
+    "id": "Questions-26",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "Title",
+      "props": {
+       "id": "Title-23",
+       "html": "Short-notice wedding questions",
+       "tag": "h2",
+       "cls": "h3"
+      }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-24",
+       "html": "Planning a small ceremony, too? Here’s how we’d plan <a href=\"/weddings/small-weddings/\">live music for a small wedding</a>, from the vows to dinner.",
+       "cls": "note"
+      }
+     },
+     {
+      "type": "Faq",
+      "props": {
+       "id": "Faq-25",
+       "schema": true,
+       "items": [
+        {
+         "q": "Is it too late to book a band for a 2027 wedding in Colorado?",
+         "a": "No. We can book music for a wedding four to six months away, and three or four months can work, too. In some cases we can help a week or two before the day. Send us the date and the place, and we’ll tell you which acts are free."
+        },
+        {
+         "q": "What counts as short notice for wedding music?",
+         "a": "Couples are often told to start looking for musicians nine to twelve months ahead, so anything closer than six months can feel like short notice. If you’re planning an elopement and a party for your friends, you may only have three or four months, and that’s fine with us."
+        },
+        {
+         "q": "We’re eloping. Can we book a band just for the party?",
+         "a": "Yes. You can have the party a week after you elope or months later, and book one act for that night and nothing else. If you’d like someone to play while you say your vows, too, take a look at <a href=\"/weddings/small-weddings/\">music for small weddings and elopements</a>."
+        },
+        {
+         "q": "Can you help with a last-minute wedding?",
+         "a": "In some cases, yes, even with a week or two to go. It depends on who’s free that day, so send us the date and the place and we’ll start asking around. A solo singer, a duo or a DJ is usually the best place to start."
+        },
+        {
+         "q": "Can the band learn our first dance on short notice?",
+         "a": "With about four weeks, usually yes. With less time, you can pick a song the act already plays. Tejas Singh sings Can’t Help Falling in Love and Thinking Out Loud, and Emily Barnes sings The Story and Yellow."
+        },
+        {
+         "q": "What does live music cost for a wedding on short notice?",
+         "a": "We price each wedding by the date, the place, how many musicians you’d like and how long they’ll play. To see what couples pay for bands, duos and DJs, take a look at <a href=\"/guides/live-music-cost-denver-2027/#weddings\">what live music costs in Denver in 2027</a>."
+        },
+        {
+         "q": "Where can you play?",
+         "a": "All along the Front Range, including Denver, Golden, <a href=\"/weddings/boulder/\">Boulder</a>, <a href=\"/weddings/fort-collins/\">Fort Collins</a> and <a href=\"/weddings/colorado-springs/\">Colorado Springs</a>, and up in the mountains. For a mountain wedding, we’ll include the musicians’ travel in your price."
+        }
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "CallToAction",
+   "props": {
+    "id": "CallToAction-28",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "CloseRow",
+      "props": {
+       "id": "CloseRow-27",
+       "buttons": [
+        {
+         "label": "Check a Date",
+         "href": "/contact/",
+         "cls": "btn"
+        }
+       ],
+       "boxed": true,
+       "boxStyle": "max-width: 32rem;",
+       "title": "Tell us the date, even if it’s soon.",
+       "lede": "Let us know where you’ll be, how many friends are coming and a few songs you love, and we’ll help you find the right act.",
+       "image": {
+        "src": "/img/acts/quadrasonic-hands-up.jpg"
+       }
+      }
+     }
+    ]
+   }
+  }
+ ]
+}
