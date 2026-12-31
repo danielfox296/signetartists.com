@@ -1,0 +1,633 @@
+{
+ "root": {
+  "props": {
+   "path": "/weddings/formal-weddings/",
+   "title": "String quartet and band for a formal wedding in Denver",
+   "description": "Planning a formal or black-tie wedding in Denver, Boulder or Colorado Springs? Book a string quartet for the ceremony, jazz for cocktails and a dance band.",
+   "titleExact": true,
+   "ogImage": "img/venues/four-seasons-denver/ballroom-wedding.jpg",
+   "ogImageAlt": "The ballroom at Four Seasons Hotel Denver set for a wedding reception, with tall white flower centerpieces under crystal chandeliers.",
+   "nav": "weddings",
+   "breadcrumb": "Formal weddings",
+   "dealt": false,
+   "schema": {
+    "service": {
+     "name": "Live music for formal and black-tie weddings",
+     "serviceType": "Live music for formal and black-tie weddings: string quartet, jazz duo, pianist, dance band and DJ",
+     "description": "We book string quartets, trios and duos for formal and black-tie wedding ceremonies in Denver, Boulder, Colorado Springs and along the Front Range, along with jazz for cocktails and dinner and a band or a DJ for the dancing, all on one contract.",
+     "areaServed": [
+      "Denver",
+      "Boulder",
+      "Golden",
+      "Fort Collins",
+      "Colorado Springs"
+     ],
+     "configs": [
+      "duo",
+      "trio",
+      "quartet",
+      "quintet",
+      "dj"
+     ]
+    },
+    "videos": [
+     {
+      "id": "K-ADcBUHePE",
+      "name": "String quartet for a formal wedding: Beethoven's Op. 18 No. 6, first two movements",
+      "description": "A string quartet of two violins, viola and cello playing the first two movements of Beethoven's Op. 18 No. 6.",
+      "uploadDate": "2025-08-04",
+      "duration": "PT14M39S"
+     },
+     {
+      "id": "NfkVbgovXQU",
+      "name": "Solo violin for a wedding ceremony: the Andante from Bach's Sonata No. 2",
+      "description": "The Andante from Bach's second solo sonata on solo violin, played live.",
+      "uploadDate": "2025-11-20",
+      "duration": "PT3M55S"
+     },
+     {
+      "id": "zw6UykewGx0",
+      "name": "Jazz duo playing There Will Never Be Another You on guitar and upright bass",
+      "description": "Our jazz duo plays There Will Never Be Another You on guitar and upright bass.",
+      "uploadDate": "2026-12-01",
+      "duration": "PT1M45S"
+     },
+     {
+      "id": "iklrXQw9KIA",
+      "name": "Chantil Dukart: Imagination, live with her trio at Rocky Mountain Recorders",
+      "description": "Chantil Dukart on piano and vocals with her trio, Chantil and the Dukes of Art, playing the standard Imagination live at Rocky Mountain Recorders in Denver.",
+      "uploadDate": "2023-06-22",
+      "duration": "PT6M58S"
+     },
+     {
+      "id": "oIa-i9C4T7g",
+      "name": "Little Moses Jones live: 90s and 2000s R&B and hip-hop band for parties in Denver",
+      "description": "Here’s the band’s 2026 promo, clean version, with two singers out front and the verses rapped live.",
+      "uploadDate": "2026-10-12",
+      "duration": "PT2M42S"
+     }
+    ]
+   }
+  }
+ },
+ "content": [
+  {
+   "type": "Intro",
+   "props": {
+    "id": "Intro-3",
+    "band": "top",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-1",
+       "eyebrow": "Formal and black-tie weddings",
+       "title": "Live music for a formal wedding on the Front Range.",
+       "titleTag": "h1",
+       "titleClass": "h2 display",
+       "slab": true,
+       "lede": "Your guests have dressed up for this. They stand and turn toward the aisle, and four string players start Air on the G String. We can bring you that quartet, then a jazz duo for cocktails and a band for the dancing.",
+       "headingText": [
+        {
+         "html": "You can book strings for the ceremony alone, or let us plan the music for your whole wedding. We’ll come to your church, hotel or club in Denver, Boulder, Colorado Springs or anywhere else along the Front Range."
+        }
+       ],
+       "buttons": [
+        {
+         "label": "Check a Date",
+         "href": "/contact/",
+         "cls": "btn"
+        }
+       ]
+      }
+     },
+     {
+      "type": "ActVideo",
+      "props": {
+       "id": "ActVideo-2",
+       "kind": "iframe",
+       "src": "https://www.youtube-nocookie.com/embed/K-ADcBUHePE?rel=0",
+       "title": "A string quartet playing the first two movements of Beethoven’s Op. 18 No. 6",
+       "loading": "lazy"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "LogoStrip",
+   "props": {
+    "id": "LogoStrip-4",
+    "band": "ruled",
+    "label": "Where our artists have played",
+    "showAlso": false
+   }
+  },
+  {
+   "type": "Rows",
+   "props": {
+    "id": "Rows-7",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-5",
+       "eyebrow": "The day",
+       "title": "What music do you need for a formal wedding?",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "lede": "Think about four parts of the day. You can have different musicians for each one, or keep your string players from the ceremony through dinner."
+      }
+     },
+     {
+      "type": "DefRows",
+      "props": {
+       "id": "DefRows-6",
+       "rows": [
+        {
+         "term": "The ceremony",
+         "text": "The string players start while your guests are finding their seats. They’ll watch the aisle and time the processional to your walk, then play something bright as the two of you walk back out. Here’s more on <a href=\"/weddings/ceremony/\">how ceremony music works</a>.",
+         "art": "rings"
+        },
+        {
+         "term": "The cocktail hour",
+         "text": "The quartet can stay and play the Beatles, Coldplay and Taylor Swift. If you’d like a different sound, our <a href=\"/ensembles/jazz-duo-trio/\">jazz duo</a> plays standards on guitar and upright bass, softly enough for everyone to talk.",
+         "art": "glass"
+        },
+        {
+         "term": "Dinner and toasts",
+         "text": "We love a singer at the piano for dinner. <a href=\"/artists/chantil-dukart/\">Chantil Dukart</a> sings Nat King Cole and Ella Fitzgerald, on her own or with her jazz trio, and she can stop for each toast.",
+         "art": "plate"
+        },
+        {
+         "term": "The dancing",
+         "text": "Our <a href=\"/ensembles/soul-band/\">soul and R&amp;B band</a> can learn your first dance, then go straight into Stevie Wonder and Aretha Franklin, with a horn if you’d like one. If you and your friends grew up on Usher and TLC, book <a href=\"/artists/little-moses-jones/\">Little Moses Jones</a>. Our <a href=\"/ensembles/dj/\">DJ</a> can take over for the last hour or two.",
+         "art": "heart"
+        }
+       ],
+       "cls": "def-list def-list--stack"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Rows",
+   "props": {
+    "id": "Rows-11",
+    "band": "sunk",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-8",
+       "eyebrow": "The strings",
+       "title": "How many string players do you need?",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "lede": "It depends on where you’re saying your vows and how many people you’ve invited."
+      }
+     },
+     {
+      "type": "DefRows",
+      "props": {
+       "id": "DefRows-9",
+       "rows": [
+        {
+         "term": "In a church",
+         "text": "We’d bring all four: two violins, a viola and a cello. Your guests in the back pews will hear four players more easily than one. They can play hymns as well as Bach. Before you pick your songs, ask your church if there are any rules about the music.",
+         "art": "notes"
+        },
+        {
+         "term": "In a hotel ballroom",
+         "text": "A quartet is a good size here, too. If you’re having the ceremony and dinner in the same ballroom, plan on about 90 minutes for cocktails. The string players can keep your guests company while the hotel staff sets the tables.",
+         "art": "building"
+        },
+        {
+         "term": "On a terrace or a lawn",
+         "text": "Outdoors, we’d suggest a violin and cello duo or the full quartet, with a small sound system so people in the last rows can hear. The players will need shade, level ground and cover from rain, and we’ll plan an indoor spot with your venue in case it’s cold or wet.",
+         "art": "tree"
+        }
+       ],
+       "cls": "def-list def-list--stack"
+      }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-10",
+       "html": "Want to compare a duo, a trio and a quartet? You can read about each size on our <a href=\"/ensembles/string-quartet/\">string quartet page</a>.",
+       "cls": "note"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Rows",
+   "props": {
+    "id": "Rows-15",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-12",
+       "eyebrow": "Songs",
+       "title": "String quartet songs for a formal ceremony",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "lede": "These are all on our string players’ song list. Pick a few you love, or tell us the mood you’d like and we’ll suggest some."
+      }
+     },
+     {
+      "type": "DefRows",
+      "props": {
+       "id": "DefRows-13",
+       "rows": [
+        {
+         "term": "While your guests sit down",
+         "text": "Bach’s Air on the G String, his Arioso and Sheep May Safely Graze, or Clair de Lune by Debussy.",
+         "art": "notes"
+        },
+        {
+         "term": "Your families and the wedding party",
+         "text": "Jesu, Joy of Man’s Desiring, the Largo from Vivaldi’s Winter, or Schubert’s Ave Maria.",
+         "art": "musicians"
+        },
+        {
+         "term": "Your walk down the aisle",
+         "text": "Canon in D, the Bridal Chorus or Trumpet Voluntary, if you’d like to keep it traditional. A Thousand Years and Can’t Help Falling in Love are both lovely on strings, too.",
+         "art": "rings"
+        },
+        {
+         "term": "Your walk back out together",
+         "text": "Mendelssohn’s Wedding March, Vivaldi’s Spring or Here Comes the Sun by the Beatles.",
+         "art": "heart"
+        }
+       ],
+       "cls": "def-list def-list--stack"
+      }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-14",
+       "html": "If your song isn’t on our <a href=\"/ensembles/string-quartet/\">full list</a>, send us the title a few weeks ahead and we can usually have it written out for strings.",
+       "cls": "note"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "ActCards",
+   "props": {
+    "id": "ActCards-18",
+    "band": "sunk",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-16",
+       "eyebrow": "Who we’d suggest",
+       "title": "Musicians for a black-tie wedding",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "lede": "Book one of these, or a different act for each part of the day. We’ll plan the timing with you, so every group knows when to start."
+      }
+     },
+     {
+      "type": "Cards",
+      "props": {
+       "id": "Cards-17",
+       "source": "acts",
+       "look": "photos",
+       "acts": [
+        {
+         "act": "classical-strings",
+         "kicker": "The ceremony",
+         "photo": "img/acts/classical-strings-meadow.jpg"
+        },
+        {
+         "act": "jazz-duo",
+         "kicker": "The cocktail hour"
+        },
+        {
+         "act": "chantil-dukart",
+         "kicker": "Dinner, at the piano"
+        },
+        {
+         "act": "changes-jazz-trio",
+         "kicker": "Dinner, with a jazz trio"
+        },
+        {
+         "act": "soul-rnb",
+         "kicker": "The first dance and after"
+        },
+        {
+         "act": "little-moses-jones",
+         "kicker": "90s and 2000s R&B and hip-hop"
+        }
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Videos",
+   "props": {
+    "id": "Videos-21",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-19",
+       "eyebrow": "Video Clips",
+       "title": "Watch them play",
+       "titleTag": "h2",
+       "titleClass": "h2",
+       "lede": "You can watch our string quartet play Beethoven at the top of the page. Here’s one of our violinists playing Bach, our jazz duo in black suits, Chantil Dukart with her trio and Little Moses Jones."
+      }
+     },
+     {
+      "type": "VideoGrid",
+      "props": {
+       "id": "VideoGrid-20",
+       "single": false,
+       "videos": [
+        {
+         "kind": "iframe",
+         "src": "https://www.youtube-nocookie.com/embed/NfkVbgovXQU?rel=0",
+         "title": "Solo violin playing the Andante from Bach’s Sonata No. 2 in A minor",
+         "loading": "lazy"
+        },
+        {
+         "kind": "iframe",
+         "src": "https://www.youtube-nocookie.com/embed/zw6UykewGx0?rel=0",
+         "title": "Jazz duo playing There Will Never Be Another You on guitar and upright bass",
+         "loading": "lazy"
+        },
+        {
+         "kind": "iframe",
+         "src": "https://www.youtube-nocookie.com/embed/iklrXQw9KIA?rel=0",
+         "title": "Chantil Dukart and her trio playing Imagination live at Rocky Mountain Recorders",
+         "loading": "lazy"
+        },
+        {
+         "kind": "iframe",
+         "src": "https://www.youtube-nocookie.com/embed/oIa-i9C4T7g?rel=0",
+         "title": "Little Moses Jones, the 2026 promo, clean version",
+         "loading": "lazy"
+        }
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "TwoColumns",
+   "props": {
+    "id": "TwoColumns-27",
+    "band": "sunk",
+    "blocks": [
+     {
+      "type": "Columns",
+      "props": {
+       "id": "Columns-26",
+       "cls": "split split--two",
+       "n": 2,
+       "c1": [
+        {
+         "type": "Heading",
+         "props": {
+          "id": "Heading-22",
+          "eyebrow": "Where",
+          "title": "Formal wedding venues from Boulder to Colorado Springs",
+          "titleTag": "h2",
+          "titleClass": "h2",
+          "lede": "Here are five hotels we like for a formal wedding, with the music we’d suggest for each one."
+         }
+        },
+        {
+         "type": "MediaGrid",
+         "props": {
+          "id": "MediaGrid-23",
+          "single": true,
+          "tall": false,
+          "images": [
+           {
+            "src": "/img/venues/hotel-boulderado/mezzanine.jpg",
+            "alt": "A long dinner table with flowers on the Mezzanine at Hotel Boulderado, under the stained-glass ceiling.",
+            "loading": "lazy",
+            "decoding": "async",
+            "caption": "Hotel Boulderado. Photo: Danna Frost Photography"
+           }
+          ]
+         }
+        }
+       ],
+       "c2": [
+        {
+         "type": "DefRows",
+         "props": {
+          "id": "DefRows-24",
+          "rows": [
+           {
+            "term": "<a href=\"/venues/brown-palace/\">The Brown Palace, Denver</a>",
+            "text": "The hotel opened in 1892, and the Grand Ballroom seats up to 400. We’d bring a string quartet for the ceremony, a jazz duo for cocktails and a dance band for the ballroom.",
+            "art": "building"
+           },
+           {
+            "term": "<a href=\"/venues/four-seasons-denver/\">Four Seasons Hotel Denver</a>",
+            "text": "You can have the ceremony outside on the Pool Terrace and dinner under the ballroom’s chandeliers. We’d suggest a string quartet, then a soul band.",
+            "art": "building"
+           },
+           {
+            "term": "<a href=\"/venues/grand-hyatt-denver/\">Grand Hyatt Denver</a>",
+            "text": "The Pinnacle Club is on the 38th floor, and your guests can see the mountains from there. A string quartet and a jazz duo would both be lovely.",
+            "art": "building"
+           },
+           {
+            "term": "<a href=\"/venues/hotel-boulderado/\">Hotel Boulderado, Boulder</a>",
+            "text": "You can get married on the Grand Staircase, with up to 180 guests watching from the Mezzanine under a stained-glass ceiling. We’d put a string quartet there.",
+            "art": "building"
+           },
+           {
+            "term": "<a href=\"/venues/broadmoor/\">The Broadmoor, Colorado Springs</a>",
+            "text": "The Main Ballroom dates back to 1918 and seats up to 240 for dinner. We’d book a string quartet and have the same players stay through dinner.",
+            "art": "building"
+           }
+          ],
+          "cls": "def-list def-list--stack"
+         }
+        },
+        {
+         "type": "Paragraph",
+         "props": {
+          "id": "Paragraph-25",
+          "html": "Getting married somewhere else? Take a look at <a href=\"/venues/\">all of our hotel pages</a>, or at wedding music in <a href=\"/weddings/fort-collins/\">Fort Collins</a> and <a href=\"/weddings/colorado-springs/\">Colorado Springs</a>.",
+          "cls": "note"
+         }
+        }
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Rows",
+   "props": {
+    "id": "Rows-30",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "Heading",
+      "props": {
+       "id": "Heading-28",
+       "eyebrow": "Planning",
+       "title": "What to ask before you book musicians for a formal wedding",
+       "titleTag": "h2",
+       "titleClass": "h2"
+      }
+     },
+     {
+      "type": "DefRows",
+      "props": {
+       "id": "DefRows-29",
+       "rows": [
+        {
+         "term": "What will they wear?",
+         "text": "Our musicians can wear black tie or all black. Tell us the dress code for your guests, and if you’d like something specific, we’ll put it in the contract.",
+         "art": "bowtie"
+        },
+        {
+         "term": "Who gives them their cues?",
+         "text": "Your planner can, or a friend you trust. We’ll go over the timing with that person before the wedding, so the string players know when you’re ready to walk and the band knows when the toasts are over.",
+         "art": "clock"
+        },
+        {
+         "term": "What will they need from the venue?",
+         "text": "Indoors, a string quartet can play your ceremony with nothing plugged in. A dance band needs its own power circuits, and we’ll check those with your venue ahead of time. We’ll bring the sound system.",
+         "art": "speaker"
+        },
+        {
+         "term": "Can you send our venue the insurance paperwork?",
+         "text": "Yes. We’ll send a certificate of insurance with your venue’s name on it, along with your contract.",
+         "art": "document"
+        }
+       ],
+       "cls": "def-list def-list--stack"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "Reviews",
+   "props": {
+    "id": "Reviews-31",
+    "band": "sunk",
+    "title": "What clients say",
+    "ids": "annette-m"
+   }
+  },
+  {
+   "type": "Questions",
+   "props": {
+    "id": "Questions-35",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "Title",
+      "props": {
+       "id": "Title-32",
+       "html": "Formal wedding music questions",
+       "tag": "h2",
+       "cls": "h3"
+      }
+     },
+     {
+      "type": "Paragraph",
+      "props": {
+       "id": "Paragraph-33",
+       "html": "Keeping the guest list short? Here’s how we’d plan <a href=\"/weddings/small-weddings/\">music for a small wedding</a>.",
+       "cls": "note"
+      }
+     },
+     {
+      "type": "Faq",
+      "props": {
+       "id": "Faq-34",
+       "schema": true,
+       "items": [
+        {
+         "q": "Who can we contact for strings at the ceremony and a band for the dancing?",
+         "a": "You can book both with us. We’ll put the string quartet, the jazz and the dance band on one contract, and you’ll have one person to call from your first email until the band packs up. We book musicians for weddings in Denver, Boulder, Colorado Springs and all along the Front Range."
+        },
+        {
+         "q": "What kind of music is right for a black-tie wedding?",
+         "a": "We’d start with strings for the ceremony, then have jazz for cocktails, a pianist or a jazz trio for dinner and a soul band for the dancing. If you’d rather dance to 90s hip-hop in a tuxedo, we have a band for that, too."
+        },
+        {
+         "q": "Do we need a full string quartet, or is a duo enough?",
+         "a": "For a church, a ballroom or a long guest list, we’d go with the quartet. A violin and cello duo works well for a smaller ceremony, indoors or out. Indoors, with just a few rows of guests, you could also have <a href=\"/ensembles/solo-violinist/\">one violinist</a>."
+        },
+        {
+         "q": "Can a string quartet play pop songs at a formal wedding?",
+         "a": "Yes. Viva La Vida, A Thousand Years and Here Comes the Sun are all on their song list. You could walk in to Bach and walk out to Coldplay."
+        },
+        {
+         "q": "Can the string quartet and the dance band both play in one ballroom?",
+         "a": "Yes. The band can set up and check their sound before your guests arrive, so they’re ready to play once dinner is over."
+        },
+        {
+         "q": "What does music cost for a formal wedding in Denver?",
+         "a": "It depends on the date, the venue, how many musicians you’d like and how long they’ll play. To see what couples pay for strings, bands and DJs, take a look at <a href=\"/guides/live-music-cost-denver-2027/#weddings\">what wedding music costs in Denver in 2027</a>. We’ll price your own wedding when you send us the date."
+        },
+        {
+         "q": "How far ahead should we book musicians for a 2027 wedding?",
+         "a": "Whenever you’re ready. If there’s one band you really want, or you’d like a song written out for the quartet, write to us as soon as you have a date. Here’s more on <a href=\"/blog/how-far-ahead-to-book-wedding-musicians-colorado/\">when to book wedding musicians in Colorado</a>."
+        }
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "CallToAction",
+   "props": {
+    "id": "CallToAction-37",
+    "band": "ruled",
+    "blocks": [
+     {
+      "type": "CloseRow",
+      "props": {
+       "id": "CloseRow-36",
+       "buttons": [
+        {
+         "label": "Check a Date",
+         "href": "/contact/",
+         "cls": "btn"
+        }
+       ],
+       "boxed": true,
+       "boxStyle": "max-width: 32rem;",
+       "title": "Planning a formal wedding?",
+       "lede": "Send us the date, the venue and any songs you already know you want, and we’ll suggest musicians for each part of the day.",
+       "image": {
+        "src": "/img/acts/chantil-dukart-grand-piano.jpg"
+       }
+      }
+     }
+    ]
+   }
+  }
+ ]
+}
